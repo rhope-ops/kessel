@@ -199,7 +199,7 @@ export function searchEntries(g, { query = '', unit = 0 } = {}) {
   return g.entries.filter(e => (!unit || e.unit === unit) && (!t || e.term.toLowerCase().includes(t) || e.aliases.some(a => a.toLowerCase().includes(t)) || e.short.toLowerCase().includes(t)));
 }
 
-// Bookmarks: one list of entry ids (icf:glossaryBookmarks). SAVE replaced them; app.migrateBookmarks moves a
+// Bookmarks: one list of entry ids (kessel:glossaryBookmarks). SAVE replaced them; app.migrateBookmarks moves a
 // saved list once into Manual. Unknown or repeated ids are dropped.
 // A card term change renames its entry id; a saved list naming the old id keeps the card (for example
 // B4-U4-Q020's card "Domain Name System (DNS) name hierarchy example" became Subdomain).

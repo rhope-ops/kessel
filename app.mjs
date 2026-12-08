@@ -80,7 +80,7 @@ shared.flags=read('flags', {});
 if (!shared.flags || typeof shared.flags !== 'object' || Array.isArray(shared.flags) || Object.values(shared.flags).some(f => !f || typeof f.questionId !== 'string' || typeof f.version !== 'string' || !Array.isArray(f.answerIds) || f.answerIds.some(id => typeof id !== 'string') || typeof f.note !== 'string' || !f.assessment)) { shared.flags = {}; notice('Review notes could not be restored.'); }
 
 try { shared.understanding=restoreUnderstanding(read('understanding',{})); } catch { shared.understanding={};notice('Understanding history could not be restored. New decisions will be kept on this device.'); }
-// Question pool: Random or Smart in icf:poolKind; an older save kept Smart Mode as a boolean in icf:smart.
+// Question pool: Random or Smart in kessel:poolKind; an older save kept Smart Mode as a boolean in kessel:smart.
 
 { const r=inspectStats(read('stats',null));shared.stats=r.stats;
   if(r.reset)notice('Question stats could not be read and were reset. Other progress is unchanged.');
@@ -91,7 +91,7 @@ shared.poolKind=toPoolKind(read('poolKind',null),read('smart',false));
 shared.examNavOpen=false;
 shared.glossary=null;shared.glossQuery='';shared.glossSection=0;shared.glossEntry=null;shared.termPop=null;shared.glossGroup='unit';shared.glossReturn=null;
 shared.targetedPoolSize='all';
-// Scholar (the index scholar.json loads after the first screen, a block's file when its Scholar opens; the app works without them). scholarState: the saved place (icf:scholar).
+// Scholar (the index scholar.json loads after the first screen, a block's file when its Scholar opens; the app works without them). scholarState: the saved place (kessel:scholar).
 // scholarReturn: {to:'glossary', entry} or {to:'flash-card'} when an item was opened from there (a way back).
 // lastPlace: 'quiz' | 'scholar', the one the user was in last (the nav context button).
 shared.scholar=null;shared.scholarState=null;shared.scholarReturn=null;shared.lastPlace=null;
@@ -132,8 +132,8 @@ shared.cardSetsRead=false;
   try { shared.cardSets = restoreCardSets(raw ?? undefined); shared.cardSetsRead = true; if (raw && raw.schema !== shared.cardSets.schema) persist('cardSets', shared.cardSets); }
   catch { shared.cardSets = restoreCardSets(); notice('Saved card sets could not be read. Other progress is unchanged.'); } }
 shared.missedReview=null;shared.quizScope='all';
-// Exam Mode: the live or last submitted exam (icf:exam), its history (icf:examHistory) and the form cycle (icf:examCycle).
-// The old question mix (icf:examMix, icf:examHard) is no longer read: exams are drawn by form.
+// Exam Mode: the live or last submitted exam (kessel:exam), its history (kessel:examHistory) and the form cycle (kessel:examCycle).
+// The old question mix (kessel:examMix, kessel:examHard) is no longer read: exams are drawn by form.
 // resultsKind: which results the Results tab opens (the latest finished study session or exam).
 shared.reviewOpen=new Set();shared.exam=null;shared.examOpen=new Set();shared.examHistory=[];shared.examCycles={schema:1,blocks:{}};shared.examFilter='missed';shared.resultsKind='study';shared.examAnnounced=null;
 // Source excerpts: modules and the excerpt asset load only on demand (a resolved question or a review).
@@ -195,7 +195,6 @@ function openDiagnosticsDialog() {
 }
 
 function openSettingsDialog() {
-  requestOfflineStatus();
   const dark = document.documentElement.dataset.theme === 'dark';
   const body = `
     <div class="settings-dialog-list">
@@ -213,6 +212,7 @@ function openSettingsDialog() {
       <button type="button" id="dlg-reset" class="danger">Delete Local Data</button>
     </div>`;
   showDialog('Settings', body, () => {
+    requestOfflineStatus();
     $('#settings-dark').onchange = e => {
       shared.theme = e.target.checked ? 'dark' : 'light';
       window.kesselTheme.set(shared.theme);
@@ -386,7 +386,7 @@ try {
     if(shared.exam.submitted){finalizeExam();shared.resultsKind=sessionDone()&&!wasLive?'study':'exam';if(wasLive){shared.step='exam-results';shared.examFilter='missed';shared.groupId=shared.exam.block;shared.sections=allSections();}}
     else{shared.step='exam';shared.groupId=shared.exam.block;shared.sections=allSections();}
   }
-  $('#app-version').textContent=`${APP.name} v${APP_VERSION} · 8 Dec 2026`;
+  $('#app-version').textContent = `${APP.name} · v${APP_VERSION}`;
   render();loadExtras().catch(()=>{});  // optional data never stops the app
 } catch (error) {
   // Offline is the likely cause only when the browser reports it; Diagnostics needs a bank.

@@ -189,7 +189,7 @@ export function renderExamHub() {
 export function renderDrill() {
   const block = currentGroup();
   const entries = shared.glossary?.entries || [];
-  if (!shared.drillState || shared.drillState.blockId !== block.id) {
+  if (!shared.drillState || shared.drillState.blockId !== block.id || (shared.drillState.queue.length === 0 && shared.drillState.index === 0 && entries.length > 0)) {
     const built = buildDrillQueue(entries, block.id, { includeAll: false });
     shared.drillState = { blockId: block.id, includeAll: false, queue: built.queue, index: 0, flipped: false };
   }

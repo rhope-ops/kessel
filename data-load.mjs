@@ -99,7 +99,7 @@ export async function loadExtras(){
   if(shared.cardData)migrateBookmarks();
   const raw=read('scholar',null),held=Number.isInteger(raw?.block)&&Boolean(shared.scholar?.index[String(raw.block)]);
   if(held)shared.scholarPending=raw;else{shared.scholarState=restoreScholarState(raw,shared.scholar);if(raw!==null&&!shared.scholarState&&shared.scholar)persist('scholar',null);}
-  redrawLate(['blocks','units','cards-setup','saved-card-sets',...EXCERPT_SCREENS]);
+  redrawLate(['blocks','units','learn','drill','cards-setup','saved-card-sets',...EXCERPT_SCREENS]);
   if(held&&await loadScholarGroup(raw.block)&&shared.scholarPending===raw){shared.scholarPending=null;shared.scholarState=restoreScholarState(raw,shared.scholar);if(!shared.scholarState)persist('scholar',null);}
   if(shared.scholarState&&!blockLoaded(shared.scholar,shared.scholarState.block))await loadScholarGroup(shared.scholarState.block);syncScreens();  // Resume Scholar
 }

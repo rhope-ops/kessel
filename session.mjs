@@ -20,7 +20,7 @@ import { sessionSnapshot } from './storage.mjs';
 export const currentGroup = () => shared.bank.blocks.find(block => block.id === shared.groupId);
 // True when the block ID is a whole number and the bank catalog serves that block.
 export const servedGroup = id => Number.isInteger(id) && shared.bank.blocks.some(b => b.id === id);
-// Save the block as the last studied one (icf:lastBlock) when it is served and has changed.
+// Save the block as the last studied one (kessel:lastBlock) when it is served and has changed.
 export function noteGroup(id){ if (servedGroup(id) && id !== shared.lastGroup) { shared.lastGroup = id; persist('lastBlock', id); } }
 // The unit IDs of the open block.
 export const allSections = () => currentGroup().units.map(unit => unit.id);
@@ -51,7 +51,7 @@ export function bindPoolKind(){main.querySelectorAll('[name="pool-kind"]').forEa
 export function bindDynamic(){if($('#dynamic-cards'))$('#dynamic-cards').onchange=event=>{shared.dynamicCards=event.target.checked;persist('dynamicCards',shared.dynamicCards);};}
 // Save the open session (a compact snapshot) so a reload resumes it.
 export function save() { if (shared.session) persist('session',sessionSnapshot(shared.session)); }
-// SAVE replaced the glossary bookmark. Saved bookmarks (icf:glossaryBookmarks, a list of entry ids) move once into
+// SAVE replaced the glossary bookmark. Saved bookmarks (kessel:glossaryBookmarks, a list of entry ids) move once into
 // Manual as the cards of their source questions, then the key is removed. Damaged card sets or a failed write keep the key.
 export function migrateBookmarks(){
   if(!FEATURES.legacyMigrations)return;

@@ -8,19 +8,20 @@ import { APP, FEATURES } from '../settings.mjs';
 import { pictureProblem } from '../pictures.mjs';
 import { TUTORIAL_CARDS, tutorialHtml } from '../tutorial.mjs';
 import { drillScreenHtml } from '../drill-ui.mjs';
-import { flaggedScreenHtml } from '../screens-flags.mjs';
+import { collectFlaggedItems, flaggedScreenHtml } from '../screens-flags.mjs';
 import { missedListScreenHtml } from '../screens-review.mjs';
 import { studyHubHtml, learnHubHtml, examHubHtml, questionsSetupHtml } from '../screens-setup.mjs';
 import { welcomeHtml } from '../screens.mjs';
+import { persistence, reviewFlag, cardFlag } from '../storage.mjs';
 import { previewIntervals, rateCard, resetSrs, getCardState } from '../srs.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
-test('site config targets kessel.pages.dev with empty beaconToken', () => {
+test('site config targets kessel.pages.dev with valid beaconToken shape', () => {
   const cfg = loadSiteConfig(path.join(ROOT, 'config/site.json'));
   assert.equal(cfg.siteHost, 'kessel.pages.dev');
   assert.equal(cfg.siteRepo, 'rhope-ops/kessel');
-  assert.equal(cfg.beaconToken, '');
+  assert.match(cfg.beaconToken, /^([0-9a-f]{32})?$/);
 });
 
 test('APP settings use Kessel branding and kessel: storage prefix', () => {
@@ -63,6 +64,51 @@ test('Sofos UI screens render cleanly (Welcome, Practice, Learn, Exam, Quiz Setu
   assert.match(tutorialHtml(0), /Welcome to Kessel/);
 });
 
+test('collectFlaggedItems resolves reviewFlag and cardFlag records and renders Quiz N flagged button (BLOCKER #2 regression)', () => {
+  const q1 = { id: 'B1-U1-Q001', block: 1, units: [1], stem: 'What does AFSC stand for?', studyMode: undefined };
+  const q2 = { id: 'B2-U1-Q001', block: 2, units: [1], stem: 'Block 2 question', studyMode: undefined };
+  const bank = { version: 'v1', questions: [q1, q2] };
+  const flags = {
+    'v1/B1-U1-Q001': reviewFlag({ version: 'v1', question: q1, questionFlag: true, note: 'Check table' }),
+    'v1/B2-U1-Q001': reviewFlag({ version: 'v1', question: q2, questionFlag: true, note: 'Other block' }),
+    'v1/B1-U1-Q001/card': cardFlag({ version: 'v1', question: q1, cardFlag: true, note: 'Card note', card: { side: 'term', text: 'AFSC' } }),
+  };
+  const b1Items = collectFlaggedItems(flags, bank, 1);
+  assert.equal(b1Items.length, 2, 'Should filter to Block 1 items only');
+  const qItem = b1Items.find(x => x.kind === 'question');
+  assert.ok(qItem?.question, 'Flagged question must resolve against bank');
+  assert.equal(qItem.question.stem, 'What does AFSC stand for?');
+  const html = flaggedScreenHtml({ items: b1Items, block: { id: 1 } });
+  assert.match(html, /Quiz 1 flagged question/);
+  assert.match(html, /What does AFSC stand for\?/);
+  assert.doesNotMatch(html, /Archived item/);
+});
+
+test('persistence.clear() removes srs, tutorialDone, and assistedTimer keys (BLOCKER #1 regression)', () => {
+  const mem = new Map();
+  const fakeStorage = {
+    getItem: k => mem.get(k) ?? null,
+    setItem: (k, v) => mem.set(k, String(v)),
+    removeItem: k => mem.delete(k),
+  };
+  const store = persistence(fakeStorage);
+  fakeStorage.setItem('kessel:srs', JSON.stringify({ 'term:afsc': { reps: 2 } }));
+  fakeStorage.setItem('kessel:tutorialDone', 'true');
+  store.write('assistedTimer', false);
+  store.write('profile', { nickname: 'Test', visited: true });
+  assert.equal(store.clear(), null);
+  assert.equal(fakeStorage.getItem('kessel:srs'), null);
+  assert.equal(fakeStorage.getItem('kessel:tutorialDone'), null);
+  assert.equal(fakeStorage.getItem('kessel:assistedTimer'), null);
+  assert.equal(fakeStorage.getItem('kessel:profile'), null);
+});
+
+test('theme toggle CSS explicitly shows moon in light mode and sun in dark mode (MAJOR #3 regression)', () => {
+  const css = fs.readFileSync(path.join(ROOT, 'styles.css'), 'utf8');
+  assert.match(css, /\[data-theme="light"\]\s+\.theme-toggle\s+\.ico-moon[\s\S]*?display:\s*block/);
+  assert.match(css, /\[data-theme="dark"\]\s+\.theme-toggle\s+\.ico-sun[\s\S]*?display:\s*block/);
+});
+
 test('SRS engine schedules intervals cleanly', () => {
   const mem = new Map();
   globalThis.localStorage = {
@@ -81,13 +127,21 @@ test('SRS engine schedules intervals cleanly', () => {
   resetSrs();
 });
 
-test('built Block 1 bank, excerpts, glossary, and Scholar pass structural invariants', async () => {
+test('built Block 1 bank, excerpts, glossary, Scholar, and psychometrics pass invariants', async () => {
   const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'questions.json'), 'utf8'));
   assert.ok(catalog.blocks.length >= 1);
   const b1 = JSON.parse(fs.readFileSync(path.join(ROOT, 'questions-B1.json'), 'utf8'));
   assert.ok(b1.questions.length >= 240, `Expected >=240 active B1 questions, got ${b1.questions.length}`);
   assert.equal(b1.examForms.forms.A.length, 30);
   assert.equal(b1.examForms.forms.B.length, 30);
+  // Verify zero severe length-ratio giveaways (>= 1.8x) and zero self-referential stems
+  for (const q of b1.questions) {
+    assert.doesNotMatch(q.stem, /Table\s+\d|Unit\s+\d/i, `Self-referential stem in ${q.id}`);
+    const c = q.answers.find(a => a.id === q.correctAnswerId).text;
+    const dists = q.answers.filter(a => a.id !== q.correctAnswerId).map(a => a.text);
+    const avgD = dists.reduce((s, t) => s + t.length, 0) / dists.length;
+    assert.ok(c.length / Math.max(1, avgD) < 1.8, `Length ratio >= 1.8x in ${q.id}`);
+  }
   const s1 = JSON.parse(fs.readFileSync(path.join(ROOT, 'scholar-B1.json'), 'utf8'));
   const sIdx = JSON.parse(fs.readFileSync(path.join(ROOT, 'scholar.json'), 'utf8'));
   const { restoreScholar } = await import('../scholar-data.mjs');

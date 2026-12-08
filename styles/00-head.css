@@ -1,4 +1,4 @@
-/* ICF Companion. Generated: the partials of the source folder, joined in name order by the site build; edit the partials.
+/* Kessel. Generated: the partials of the source folder, joined in name order by the site build; edit the partials.
    Layers: tokens, base, components, screens, utilities. Each selector is written once;
    phone rules (max-width:640px) nest inside their selector. Breakpoints (the same in settings.mjs BREAKPOINTS):
    375 small phone (max-width:374.98px), 640 phone (max-width:640px; wider: min-width:641px), 960 wide; one content fit below 360 (.drop-count).

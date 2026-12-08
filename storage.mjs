@@ -33,7 +33,7 @@ export function persistence(storage) {
       catch { return 'Storage is unavailable or full. Progress is temporary; export review notes before closing.'; }
     },
     // Remove every key the app saves; returns null on success, else an error message.
-    clear() { try { ['profile','session','flags','understanding','missedReview','device','theme','stats','smart','cardSets','highlights','dynamicCards','saveTarget','pinQuestion','exam','examHistory','examHard','examMix','examCycle','poolKind','glossaryBookmarks','lastBlock','scholar'].forEach(k => storage.removeItem(APP.storagePrefix + k)); return null; } catch { return 'Local data could not be cleared.'; } }
+    clear() { try { ['profile','session','flags','understanding','missedReview','device','theme','stats','smart','cardSets','highlights','dynamicCards','saveTarget','pinQuestion','assistedTimer','srs','tutorialDone','exam','examHistory','examHard','examMix','examCycle','poolKind','glossaryBookmarks','lastBlock','scholar'].forEach(k => storage.removeItem(APP.storagePrefix + k)); return null; } catch { return 'Local data could not be cleared.'; } }
   };
 }
 // Save IDs/version once, rather than duplicating all static content every second.

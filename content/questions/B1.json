@@ -133,7 +133,7 @@
       "answers": [
         {
           "id": "B1-U1-Q001-A1",
-          "text": "Department of the Air Force Enlisted Classification Directory (DAFECD)",
+          "text": "Enlisted Classification Directory (DAFECD)",
           "rationale": "The DAFECD defines the enlisted occupational structure, allowing specialization while meeting shifting mission needs."
         },
         {
@@ -1113,7 +1113,7 @@
         },
         {
           "id": "B1-U1-Q021-A4",
-          "text": "Inspecting equipment at specified intervals, replacing defective components, performing operational checks, and updating maintenance data records",
+          "text": "Scheduled inspections, part replacement, op checks, and records",
           "rationale": "Preventive maintenance includes scheduled interval inspections, defective part replacement, operational checks, and updating maintenance data collection records."
         }
       ],
@@ -1358,7 +1358,7 @@
         },
         {
           "id": "B1-U2-Q004-A4",
-          "text": "Secure them with a band or cord so they cannot fall onto energized equipment",
+          "text": "Secure them with a strap so they cannot drop into live circuits",
           "rationale": "Metal eyeglasses must be secured by a band or cord to prevent them from dropping onto energized components and causing a short or shock."
         }
       ],
@@ -1478,7 +1478,7 @@
       "units": [
         2
       ],
-      "stem": "According to office safety guidelines in Unit 2, how should shelves and filing cabinets be loaded?",
+      "stem": "According to office safety guidelines, how should shelves and filing cabinets be loaded?",
       "keywords": [
         {
           "text": "office safety",
@@ -1487,13 +1487,13 @@
         },
         {
           "text": "shelves",
-          "start": 60,
-          "end": 67
+          "start": 50,
+          "end": 57
         },
         {
           "text": "cabinets",
-          "start": 79,
-          "end": 87
+          "start": 69,
+          "end": 77
         }
       ],
       "difficulty": "Easy",
@@ -2141,7 +2141,7 @@
         },
         {
           "id": "B1-U2-Q020-A2",
-          "text": "AF Form 457, Hazard Report",
+          "text": "AF Form 457",
           "rationale": "AF Form 457 (Hazard Report) is readily available in work centers to promptly document hazards, unsafe conditions, and radiation overexposure incidents."
         },
         {
@@ -2669,7 +2669,7 @@
         },
         {
           "id": "B1-U3-Q009-A2",
-          "text": "Engineering notation restricts exponents to zero or multiples of 3, with coefficients between 1 and less than 1000",
+          "text": "Exponents are multiples of 3 with coefficients 1 to <1000",
           "rationale": "Engineering notation uses exponents of ..., -9, -6, -3, 0, 3, 6, 9, ... and coefficients from 1 to 999.9 so values map directly to metric prefixes."
         },
         {
@@ -3221,7 +3221,7 @@
       "units": [
         3
       ],
-      "stem": "What factor separates each adjacent engineering metric prefix in Table 3-2 (for example, between kilo and Mega, or milli and micro)?",
+      "stem": "What factor separates each adjacent engineering metric prefix (for example, between kilo and Mega, or milli and micro)?",
       "keywords": [
         {
           "text": "adjacent",
@@ -3514,7 +3514,7 @@
         },
         {
           "id": "B1-H-U1-Q004-A3",
-          "text": "Part II, Section B (COL and training standards) and Part II, Section E (MAJCOM-unique requirements)",
+          "text": "Part II, Sections B (COL/standards) and E (command requirements)",
           "rationale": "Part II Section B holds the COL and training standards for verifying requirements, and Part II Section E lists MAJCOM-unique training requirements."
         },
         {
@@ -3622,7 +3622,7 @@
         },
         {
           "id": "B1-H-U1-Q006-A3",
-          "text": "A prefix denotes a qualification or ability not limited to one AFSC, whereas a suffix ties positions to specific equipment or functions within a single specialty",
+          "text": "Prefix marks cross-AFSC qualification; suffix marks specific equipment",
           "rationale": "Prefixes apply across multiple AFSCs (e.g., T for instructor), while suffixes narrow a single specialty to specific equipment or functions (e.g., R for RF Transmissions)."
         },
         {
@@ -3813,7 +3813,7 @@
       "answers": [
         {
           "id": "B1-H-U1-Q010-A1",
-          "text": "System checking procedures, required test equipment, voltage and waveform measurements, schematic diagrams, and equipment operating characteristics",
+          "text": "Check procedures, test gear, waveforms, and schematics",
           "rationale": "Malfunction isolation uses system checking procedures, test equipment, voltage/waveform analysis, schematics, and operating characteristics, followed by testing repaired components on bench mockups."
         },
         {
@@ -3931,7 +3931,7 @@
         },
         {
           "id": "B1-H-U1-Q012-A4",
-          "text": "In the Career Field Education and Training Plan (CFETP)",
+          "text": "In the CFETP",
           "rationale": "The Specialty Summary states that DCWF work roles associated with the specialty are listed in the CFETP."
         }
       ],
@@ -3980,7 +3980,7 @@
         },
         {
           "id": "B1-H-U2-Q001-A3",
-          "text": "Seek immediate medical attention because serious internal nerve and bone injuries or delayed respiratory/cardiac effects can occur without severe external damage",
+          "text": "Seek immediate medical care for possible internal or delayed injury",
           "rationale": "Any individual receiving an electric shock needs immediate medical attention; internal nerve/bone damage and nerve-center paralysis can persist even when external damage looks minor."
         },
         {
@@ -4019,7 +4019,7 @@
       "answers": [
         {
           "id": "B1-H-U2-Q002-A1",
-          "text": "Do not rely on the interlock alone; use a second qualified technician or CPR-qualified safety observer along with required PPE and special tools",
+          "text": "Use a second qualified technician or safety observer with required PPE",
           "rationale": "Built-in safety devices and interlocks must be checked but never relied upon because they may fail; live work requires two qualified techs (or one plus a CPR-qualified observer), PPE, and special tools."
         },
         {
@@ -4078,7 +4078,7 @@
         },
         {
           "id": "B1-H-U2-Q003-A2",
-          "text": "Record the equipment settings so Bioenvironmental Engineering (BE) can investigate, document the incident on AF Form 457, and ensure a mandatory medical exam within 72 hours",
+          "text": "Log settings for BE, file AF Form 457, and get medical exam within 72 hours",
           "rationale": "Normally the supervisor stops operations and leaves settings intact for BE; if mission-critical operations prevent stopping, the supervisor records the settings for BE, files AF Form 457, and ensures the 72-hour medical exam."
         },
         {
@@ -4122,7 +4122,7 @@
       "answers": [
         {
           "id": "B1-H-U2-Q004-A1",
-          "text": "Absorption depends on frequency and body shape, so damaging heat can build in deep tissue and organs with little or no sensation of skin heating",
+          "text": "Deep tissue heats with little or no skin sensation",
           "rationale": "Because RF energy absorption varies with frequency and body geometry, personnel can absorb damaging heat internally without feeling skin warmth."
         },
         {
@@ -4338,7 +4338,7 @@
         },
         {
           "id": "B1-H-U2-Q008-A2",
-          "text": "Because RM continues throughout the life cycle, and controls must be sustained and periodically reevaluated to ensure they remain effective and mission supportive",
+          "text": "Controls must be sustained and reevaluated throughout the life cycle",
           "rationale": "Step 5 ensures leaders and supervisors sustain controls and periodically reevaluate them throughout the life cycle of the system, mission, or activity."
         },
         {
@@ -5088,7 +5088,7 @@
         },
         {
           "id": "B1-H-U3-Q011-A2",
-          "text": "2 kΩ (2 × 10^3 Ω)",
+          "text": "2 kΩ",
           "rationale": "Convert to a common exponent: (1.5 × 10^3) + (0.5 × 10^3) = 2.0 × 10^3 Ω = 2 kΩ."
         },
         {
@@ -5112,7 +5112,7 @@
       "units": [
         3
       ],
-      "stem": "How is the number 750 converted into a prefixed value using the Unit 3 two-step engineering notation procedure?",
+      "stem": "How is the number 750 converted into a prefixed value using the two-step engineering notation procedure?",
       "keywords": [
         {
           "text": "750",
@@ -5121,8 +5121,8 @@
         },
         {
           "text": "two-step engineering notation",
-          "start": 71,
-          "end": 100
+          "start": 64,
+          "end": 93
         }
       ],
       "difficulty": "Hard",
@@ -5181,7 +5181,7 @@
       "answers": [
         {
           "id": "B1-X-U1-Q001-A1",
-          "text": "Department of the Air Force Enlisted Classification Directory",
+          "text": "Enlisted Classification Directory",
           "rationale": "The DAFECD establishes the enlisted occupational structure so personnel can specialize while meeting mission needs."
         },
         {
@@ -5240,7 +5240,7 @@
         },
         {
           "id": "B1-X-U1-Q002-A3",
-          "text": "Career Field Subdivision",
+          "text": "Career Subdivision",
           "rationale": "Combining the first three characters (1D7) identifies the Career Field Subdivision (Operations, Cyberspace, Defense)."
         },
         {
@@ -5490,7 +5490,7 @@
         },
         {
           "id": "B1-X-U1-Q007-A4",
-          "text": "Rank of CMSgt, prior completion of 9-level requirements, and attendance at the CMSgt Leadership Course",
+          "text": "CMSgt rank, 9-level completion, and CMSgt Leadership Course",
           "rationale": "The 0-level code (1D700) is awarded to CMSgts who completed 9-level requirements and attended the CMSgt Leadership Course."
         }
       ],
@@ -5578,7 +5578,7 @@
         },
         {
           "id": "B1-X-U1-Q009-A2",
-          "text": "Qualification Training (On-the-Job Training)",
+          "text": "Qualification Training (OJT)",
           "rationale": "Qualification Training (OJT) provides hands-on task performance training to qualify an Airman in a specific duty position."
         },
         {
@@ -7436,7 +7436,7 @@
         },
         {
           "id": "B1-U4-Q018-A2",
-          "text": "An insulating material called a dielectric",
+          "text": "A dielectric insulator",
           "rationale": "A dielectric insulates the two plates and enables electrostatic energy storage."
         },
         {
@@ -7494,7 +7494,7 @@
         },
         {
           "id": "B1-U4-Q019-A4",
-          "text": "Capacitance decreases because plate distance is inversely proportional to capacitance",
+          "text": "Capacitance decreases inversely",
           "rationale": "Greater distance weakens electrostatic attraction between the plates, lowering C."
         }
       ],
@@ -7908,7 +7908,7 @@
         },
         {
           "id": "B1-H-U4-Q002-A3",
-          "text": "It quadruples (4 times the original inductance)",
+          "text": "It quadruples (4×)",
           "rationale": "In L = (N^2 * A * mu) / l, doubling N multiplies N^2 by 4."
         },
         {
@@ -8966,7 +8966,7 @@
         },
         {
           "id": "B1-U5-Q001-A4",
-          "text": "Through internal chemical reactions creating excess electrons at the negative terminal and a shortage at the positive terminal",
+          "text": "Chemical reactions separating terminal charges",
           "rationale": "Chemical reactions establish the terminal charge difference that drives DC electron flow."
         }
       ],
@@ -9575,7 +9575,7 @@
         },
         {
           "id": "B1-U5-Q014-A3",
-          "text": "Distributes multiple regulated DC voltages (such as 3.3 VDC, 5 VDC, 6.5 VDC, and 13 VDC) to internal circuitry",
+          "text": "Distributes regulated DC voltages to internal circuits",
           "rationale": "The radio power supply steps and regulates battery power into the DC rails needed by internal components like Vcc."
         },
         {
@@ -9757,7 +9757,7 @@
         },
         {
           "id": "B1-U5-Q018-A3",
-          "text": "The measured electrical values of a circuit, such as voltage, current, and resistance",
+          "text": "Measured voltage, current, and resistance values",
           "rationale": "Parameters include resistor values, resistor voltage drops, and circuit current."
         },
         {
@@ -9896,7 +9896,7 @@
         },
         {
           "id": "B1-U5-Q021-A3",
-          "text": "Because current is a result (product) of voltage and resistance, so it only changes when voltage or resistance changes",
+          "text": "Current only changes when voltage or resistance changes",
           "rationale": "Ohm's Law shows I = E/R; current responds to changes in E or R rather than initiating them."
         },
         {
@@ -11224,7 +11224,7 @@
       "answers": [
         {
           "id": "B1-X-U5-Q010-A1",
-          "text": "By adding all individual branch powers or multiplying total current by applied voltage",
+          "text": "Sum individual branch powers or multiply IT by ET",
           "rationale": "Total power calculation is identical in series and parallel: PT = P1 + P2 + P3 = IT x EA."
         },
         {
@@ -11272,7 +11272,7 @@
       "answers": [
         {
           "id": "B1-U6-Q001-A1",
-          "text": "The stator is the stationary magnetic field, and the rotor rotates inside it",
+          "text": "Stator holds the fixed field while the rotor turns inside it",
           "rationale": "A prime mover spins the rotor coils across the stationary magnetic stator to induce AC."
         },
         {
@@ -11565,7 +11565,7 @@
         },
         {
           "id": "B1-U6-Q007-A3",
-          "text": "A rectangular wave is non-symmetrical with unequal positive and negative alternation durations (and optionally unequal voltages)",
+          "text": "Non-symmetrical wave with unequal alternation durations",
           "rationale": "Square waves have equal positive and negative durations, whereas rectangular waves are non-symmetrical."
         },
         {
@@ -11709,7 +11709,7 @@
         },
         {
           "id": "B1-U6-Q010-A4",
-          "text": "The amount of AC voltage that performs the same amount of work as a DC voltage",
+          "text": "AC voltage doing the same work as a DC voltage",
           "rationale": "RMS (Effective) voltage allows direct comparison between AC and DC work capability."
         }
       ],
@@ -12169,7 +12169,7 @@
         },
         {
           "id": "B1-U6-Q020-A2",
-          "text": "It acts as a transducer converting AC current and voltage oscillations into electromagnetic fields traveling at ~186,000 miles per second",
+          "text": "Converts AC oscillations into radiated EM fields",
           "rationale": "An antenna converts electrical AC oscillations into radiated electromagnetic waves (and reverses the process on receive)."
         },
         {
@@ -12323,7 +12323,7 @@
         },
         {
           "id": "B1-U6-Q023-A3",
-          "text": "Inductive reactance (XL) increases, current decreases, and at high enough frequency it acts like an open switch",
+          "text": "Reactance rises, current drops, approaching an open switch",
           "rationale": "Since XL = 2*pi*f*L, higher frequency raises XL and opposes current until current stops."
         },
         {
@@ -12371,7 +12371,7 @@
         },
         {
           "id": "B1-U6-Q024-A2",
-          "text": "Capacitive reactance (XC) decreases, current increases, and at high enough frequency it acts like a closed switch",
+          "text": "XC decreases, current rises, approaching a closed switch",
           "rationale": "Since XC = 1/(2*pi*f*C), higher frequency shortens charge time, lowering XC and passing more current."
         },
         {
@@ -12409,7 +12409,7 @@
       "answers": [
         {
           "id": "B1-U6-Q025-A1",
-          "text": "The total opposition a circuit offers to alternating current, combining resistance (R), capacitive reactance (XC), and inductive reactance (XL)",
+          "text": "Total opposition to AC combining R, XL, and XC",
           "rationale": "Impedance Z combines R with the opposing reactances XL and XC via the Pythagorean formula."
         },
         {
@@ -12472,7 +12472,7 @@
         },
         {
           "id": "B1-U6-Q026-A4",
-          "text": "They are completely independent: changing frequency does not change input voltage, and changing voltage does not change frequency",
+          "text": "Completely independent of each other",
           "rationale": "Like tuning an FM radio station (frequency) versus adjusting volume (voltage), the two parameters are independent."
         }
       ],
@@ -12884,7 +12884,7 @@
         },
         {
           "id": "B1-H-U6-Q008-A4",
-          "text": "Because XC and XL oppose each other's reactive effect, so one always reduces the net opposition of the other",
+          "text": "XC and XL oppose each other, reducing net reactance",
           "rationale": "While resistance R stays constant, XL and XC act in opposite directions and subtract inside the Pythagorean impedance formula."
         }
       ],
@@ -12982,7 +12982,7 @@
         },
         {
           "id": "B1-H-U6-Q010-A2",
-          "text": "IT remains 3 A because purely resistive circuits do not change opposition with frequency",
+          "text": "IT remains 3 A",
           "rationale": "RT = 2 + 3 + 5 = 10 ohms; IT = 30 VAC / 10 ohms = 3 A. Resistors have constant resistance regardless of frequency."
         },
         {
@@ -13684,7 +13684,7 @@
       "units": [
         2
       ],
-      "stem": "Which set lists items identified as Personal Protective Equipment (PPE) in Unit 2?",
+      "stem": "Which set lists items classified as Personal Protective Equipment (PPE) for RF maintenance?",
       "keywords": [
         {
           "text": "Personal Protective Equipment",
@@ -13733,17 +13733,12 @@
       "units": [
         2
       ],
-      "stem": "What are the two categories of radiation described in Unit 2?",
+      "stem": "What are the two broad categories of electromagnetic radiation in RF safety?",
       "keywords": [
         {
-          "text": "two categories",
-          "start": 13,
-          "end": 27
-        },
-        {
           "text": "radiation",
-          "start": 31,
-          "end": 40
+          "start": 53,
+          "end": 62
         }
       ],
       "difficulty": "Exam",

@@ -1,7 +1,7 @@
 @layer screens{
 /* Welcome and Blocks */
 .hero{display:grid;gap:14px;padding-top:8px;& h1 em{font-style:normal;color:var(--blue)}}
-/* Kessel uses the header K compass tile; no ICF comm badge. */
+/* Kessel uses the header K compass tile; no legacy comm badge. */
 .lede{font-size:var(--t5);color:var(--muted)}
 .welcome-form{gap:16px}
 .first-lede{margin:0}

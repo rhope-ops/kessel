@@ -80,8 +80,11 @@ export function diagnostics() {
 export function resetLocalData() {
   // A failed clear stops here: the data is still on the device, so the app must not look reset.
   const failed = store.clear(); if (failed) { notice(failed, true); return; }
-  shared.theme=window.icfTheme.defaultChoice;window.icfTheme.set(shared.theme);syncThemeSwitch();
-  shared.pinQuestion=true;document.documentElement.dataset.pinQuestion='true';$('#settings-pin-question').checked=true;
+  if (window.kesselTheme) { shared.theme = window.kesselTheme.defaultChoice; window.kesselTheme.set(shared.theme); }
+  syncThemeSwitch();
+  shared.pinQuestion = true; document.documentElement.dataset.pinQuestion = 'true';
+  const pinEl = $('#settings-pin-question'); if (pinEl) pinEl.checked = true;
+  shared.assistedTimer = true; shared.drillState = null; shared.tutorialStep = 0;
   shared.profile={nickname:'',visited:false};shared.flags={};shared.session=null;shared.understanding={};shared.stats=restoreStats(null);shared.poolKind='random';shared.missedReview=null;shared.modalWasRunning=false;shared.hiddenWasRunning=false;shared.menuWasRunning=false;shared.termWasRunning=false;shared.crossTabPaused=false;
   shared.cardSets=restoreCardSets();shared.flashPreview=null;shared.flashSetId=null;shared.flashMessage='';shared.dynamicCards=true;shared.pickSetId=null;shared.pendingCard=null;shared.missedWaiting.clear();shared.setsView=null;shared.setsReturn='blocks';
   shared.glossReturn=null;shared.glossEntry=null;shared.glossQuery='';shared.glossSection=0;shared.glossGroup='unit';closeTermPop();
