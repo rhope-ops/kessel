@@ -1,0 +1,19 @@
+/* Block list: each block is a details row; open shows figures and actions. Margins, not gap, inside
+   details. */
+details.block-card{gap:0;& >summary{min-height:48px;justify-content:space-between;& .step-head{flex:1;min-width:0}}& >.block-figures{margin-top:12px}& >.block-actions{margin-top:12px}}
+
+/* Small-screen and spacing fixes: */
+@layer screens{
+/* L8: dialog titles 1.75rem (28 px), as the screen-head rule specifies. */
+dialog .dialog-head h2{font-size:1.75rem}
+/* Hint at the left of the card row, also alone on the card front. */
+.tool-row>.card-hint:only-child{margin-left:0}
+/* Below 375 px the drop-down labels take 11 px, so "KEY TERMS 6" fits at 360 px. */
+.source-row .drop-toggle .label{@media (max-width:374.98px){font-size:.6875rem;letter-spacing:.02em}}
+/* L13: Key terms list entries get a full-row hit area; inline term links in prose stay inline. */
+.term-list .term-link{display:flex;align-items:center;min-height:44px;width:100%}
+/* M6/M7: headings focused by script show no ring (the main region rule). */
+:is(h1,h2)[tabindex="-1"]:focus{outline:none}
+/* M9: on phones the exam navigator folds under its figures row. */
+.exam-nav-box{& .legend{margin-top:10px}&>summary{display:none}@media (max-width:640px){&>summary{display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:0 12px;border:2px solid var(--control);border-radius:var(--r2);font:700 var(--t3)/1 var(--f-display);letter-spacing:.06em;text-transform:uppercase;cursor:pointer;list-style:none;&::-webkit-details-marker{display:none}&::after{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}}&[open]>summary{margin-bottom:8px;&::after{transform:rotate(-135deg) translateY(-2px)}}}}
+}

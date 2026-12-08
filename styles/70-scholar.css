@@ -1,0 +1,73 @@
+/* Scholar: teal tone; hub entry after the tiles, term list, term page, guided questions. */
+@layer screens{
+.scholar-entry h2{color:var(--scholar)}
+/* Scholar list: each unit button shows its done/total under the unit number; a done unit offers the next one. */
+.scholar-unit-seg label{gap:2px;padding-block:4px}.scholar-unit-done{font:600 var(--t1)/1 var(--f-display);letter-spacing:.02em}
+.scholar-find{margin-top:12px}.scholar-unit-complete,.scholar-empty{margin:8px 0}
+.context-link{&[data-tone]{color:var(--tone);border-bottom-color:transparent}& .ctx-arrow{margin-right:1px}html[data-exam="live"] &{display:none}}
+.scholar-units{& .seg{flex-wrap:wrap}}
+.scholar-list{list-style:none;margin:0;padding:0;display:grid;gap:6px;& .card{padding:10px 14px;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;& >*{grid-column:1/-1}
+  /* one entry height on every unit and width: term on one line (a long term
+     shows its glossary short form); three body lines below (the glossary definition, or "Also" + 2 lines of it), cut with an
+     ellipsis, with the progress tag at their right; the full texts stay on the term page. */
+  & >strong{max-width:100%;margin-bottom:2px;font-size:var(--t4);text-transform:none;letter-spacing:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  & >span{font-size:var(--t2)}
+  & >span:not(.tag){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden;min-height:3lh}
+  & >span.scholar-also{-webkit-line-clamp:1;line-clamp:1;min-height:1lh}
+  & >span.scholar-also + span{-webkit-line-clamp:2;line-clamp:2;min-height:2lh}
+  & >.scholar-also{font-weight:600}
+  & >.tag{grid-column:2;grid-row:2/span 3;justify-self:end;align-self:center}
+  &:has(>.tag) >span:not(.tag){grid-column:1}}}
+.scholar-item{gap:14px;grid-template-columns:minmax(0,1fr);overflow-wrap:break-word;& .scholar-summary{font-size:var(--t5);font-weight:600;line-height:1.3}}
+.scholar-todo .lbl{white-space:normal;text-wrap:balance}
+/* Term-page sections: each one a collapsible with the Source / Key terms pill and panel. */
+.scholar-accordion{border:1px solid var(--control);border-left:4px solid var(--scholar);border-radius:var(--r2);background:var(--sheet);
+  /* Phones: the sections run to the panel edge (the panel keeps the one teal bar), so the pictures get about 40 px more width.
+     -13px is the side padding of .panel on phones (30-components.css); change the two together. */
+  @media (max-width:640px){margin-inline:-13px;border-inline:0;border-radius:0}}
+.scholar-drop{& + .scholar-drop{border-top:1px solid var(--rule)}
+  & >summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;padding:0 14px;list-style:none;cursor:pointer;&:focus-visible{outline-offset:-3px}&::-webkit-details-marker{display:none}& >.label{color:var(--scholar)}}
+  & >.scholar-drop-body{display:grid;gap:10px;padding:2px 14px 16px;& >p{line-height:1.45}@media (max-width:640px){padding:2px 10px 14px;& .pic-frame{padding:2px}}}
+  /* The guided question takes a panel's padding, so the question screen's header (question-focus) fits as it does there. */
+  &[data-section="questions"]>.scholar-drop-body{padding:18px 20px;@media (max-width:640px){padding:12px 8px}}}
+.scholar-q{display:grid;gap:16px;& .question-focus{position:static}& .stem:focus{outline:none}}
+.scholar-hint,.scholar-see,.scholar-takeaway{line-height:1.45;& >.label{color:var(--scholar);margin-right:6px}}
+.scholar-takeaway{padding:10px 12px;border-left:4px solid var(--scholar);border-radius:var(--r1);background:var(--scholar-soft)}
+/* Term nav : Previous term left, Next term right, All terms under Previous. */
+/* Term nav and question nav (Next is always on the right; All terms takes
+   Previous term's place on the first term). */
+.scholar-nav{grid-template-columns:repeat(2,minmax(0,1fr));& #scholar-next{grid-column:2;grid-row:1}& >:first-child{grid-column:1;grid-row:1}
+  /* 320 px screens: a long label wraps inside its button, never past the screen edge. */
+  & >button{min-width:0;white-space:normal;line-height:1.15;text-wrap:balance}}
+.scholar-q-nav{grid-template-columns:repeat(2,minmax(0,1fr));& >button{width:100%;min-width:0;white-space:normal;line-height:1.15;padding:6px 10px;@media (max-width:640px){padding:6px 6px;letter-spacing:.04em}}& .lbl{white-space:normal;text-wrap:balance}& #scholar-next-q{grid-column:2}& #scholar-prev-q{grid-column:1}&:empty{display:none}}
+/* No inner box around the guided question; answer heights as in quizzes (the
+   .answers:has(.back) hold); Hint at the left of the tool row as on the question screen, Check at the right. */
+.scholar-q{& .scholar-task{color:var(--scholar);margin:0 0 4px}& .stem{margin:0}}
+.scholar-revealed{margin:0;color:var(--scholar)}
+.scholar-row.is-revealed{border-color:var(--scholar);background:var(--sheet)}
+.scholar-reset{margin:0;text-align:center;& .link-button{color:var(--muted);font-size:var(--t2)}}
+.scholar-tools{justify-content:space-between;& >#scholar-hint:only-child{margin-left:0}& >#scholar-check{margin-left:auto}}
+/* Hands-on rows (order, sort): a row per step or item; a check marks each row right or wrong. */
+.scholar-rows{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+/* min-height: the row hold (every row the tallest answered row on every width), set by app.mjs holdScholarHeights. */
+.scholar-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 10px;align-items:center;align-content:start;min-height:var(--row-hold,0px);padding:8px 10px;border:2px solid var(--control);border-radius:var(--r2);background:var(--sheet);
+  &.is-right{border-color:var(--good-quiet-line);background:var(--good-quiet);& .feedback-label{color:var(--good)}}
+  &.is-wrong{border-color:var(--bad-quiet-line);background:var(--bad-quiet);& .feedback-label{color:var(--bad)}}
+  & .scholar-row-text{display:grid;gap:2px;font-weight:600;line-height:1.3;padding:0;& .feedback-label{font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:var(--t1)}& .back{font-weight:400;font-style:italic;font-size:var(--t2);color:var(--muted);line-height:1.38;& em{font-style:inherit}}}
+  & fieldset{grid-column:1/-1;border:0;margin:0;padding:0;display:grid;gap:8px;min-width:0}
+  @media (max-width:640px){padding:8px 6px}}
+.scholar-pos{width:1.75rem;height:1.75rem;display:grid;place-items:center;border:1px solid var(--rule);border-radius:var(--r1);font-size:var(--t2);color:var(--muted)}
+.scholar-move{display:flex;gap:6px;& button{min-width:44px;min-height:44px;padding:0;display:grid;place-items:center}@media (max-width:640px){flex-direction:column;gap:4px;& button{min-height:40px}}}
+.scholar-sort-seg{--tone:var(--scholar);width:100%;& label{flex:1 1 0;min-width:0;min-height:44px;display:grid;place-items:center;text-align:center;padding:6px 6px;font-size:var(--t2);line-height:1.2;letter-spacing:.03em;white-space:normal;overflow-wrap:anywhere}}
+/* Branch: decisions one under another; a finished one keeps its tiles and whys. */
+.scholar-decision{display:grid;gap:8px;& .scholar-prompt{margin:0;font-weight:600;line-height:1.35;& >.label{display:block;color:var(--scholar);margin-bottom:2px}}}
+/* Tap board: the targets of the answers take a pointer; after a pick, wrong targets go red and the key green. */
+.scholar-tap{& [data-tap]{cursor:pointer}&.is-done [data-tap]{cursor:default}
+  & [data-tap-state="wrong"] :is(.pic-shape,line:not(.pic-hit),rect){stroke:var(--bad-mark);stroke-width:3}& [data-tap-state="right"] :is(.pic-shape,line:not(.pic-hit),rect){stroke:var(--good-mark);stroke-width:3}
+  @media (hover:hover){&:not(.is-done) [data-tap]:not([data-tap-state]):hover :is(.pic-shape,line:not(.pic-hit),rect){stroke:var(--scholar);stroke-width:3}
+    &:not(.is-done) .pic-trunk[data-tap]:not([data-tap-state]):hover line:not(.pic-hit):not(.pic-trunk-core){stroke-width:6}&:not(.is-done) .pic-trunk[data-tap]:not([data-tap-state]):hover .pic-trunk-core{stroke:var(--paper);stroke-width:2}
+    &:not(.is-done) .pic-cable[data-tap]:not([data-tap-state]):hover line:not(.pic-hit):not(.pic-plug){stroke-width:5}&:not(.is-done) .pic-cable[data-tap]:not([data-tap-state]):hover .pic-plug{stroke-width:10}}
+  & .pic-trunk[data-tap] line:not(.pic-hit):not(.pic-trunk-core){stroke-width:6}& .pic-trunk[data-tap] .pic-trunk-core{stroke:var(--paper);stroke-width:2}
+  & .pic-cable[data-tap] line:not(.pic-hit):not(.pic-plug){stroke-width:5}& .pic-cable[data-tap] .pic-plug{stroke-width:10}}
+.scholar-tap-help{margin:-8px 0 0;font-size:var(--t2)}
+}

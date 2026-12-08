@@ -1,0 +1,77 @@
+name: Lint, Build, and Test
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Node 22
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22"
+
+      - name: Lint content and hygiene
+        run: npm run lint
+
+      - name: Build site assets
+        run: npm run build
+
+      - name: Run unit tests
+        run: npm test
+
+      - name: Check zero build drift on pull requests
+        if: github.event_name == 'pull_request'
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "Build drift detected. Run 'npm run build' locally and commit the updated site assets."
+            git status --short
+            exit 1
+          fi
+
+  publish-assets:
+    needs: build-and-test
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && !startsWith(github.event.head_commit.message, 'chore(build):')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Set up Node 22
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22"
+
+      - name: Build site assets
+        run: npm run build
+
+      - name: Commit rebuilt site assets on push to main
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "Administrator"
+            git config user.email "administrator@users.noreply.github.com"
+            git add -A
+            git commit -m "chore(build): rebuild site assets from content"
+            git push origin HEAD:main
+          fi

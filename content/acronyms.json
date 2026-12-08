@@ -1,0 +1,531 @@
+{
+  "AC": {
+    "expansion": "Alternating Current",
+    "blocks": {
+      "1": {
+        "entry": "alternating-current-and-generators",
+        "see": []
+      }
+    }
+  },
+  "AF": {
+    "expansion": "Air Force",
+    "blocks": {
+      "1": {
+        "entry": "af-form-457",
+        "see": [
+          "afsc",
+          "frequency-spectrum-classifications"
+        ]
+      }
+    }
+  },
+  "AFI": {
+    "expansion": "Air Force Instruction",
+    "blocks": {
+      "1": {
+        "entry": "risk-management",
+        "see": []
+      }
+    }
+  },
+  "AFJQS": {
+    "expansion": "Air Force Job Qualification Standard",
+    "blocks": {
+      "1": {
+        "entry": "afjqs-afqtp",
+        "see": [
+          "col",
+          "sts"
+        ]
+      }
+    }
+  },
+  "AFQTP": {
+    "expansion": "Air Force Qualification Training Package",
+    "blocks": {
+      "1": {
+        "entry": "afjqs-afqtp",
+        "see": [
+          "col",
+          "sts"
+        ]
+      }
+    }
+  },
+  "AFSC": {
+    "expansion": "Air Force Specialty Code",
+    "blocks": {
+      "1": {
+        "entry": "afsc",
+        "see": [
+          "dafecd",
+          "afsc-prefix-suffix"
+        ]
+      }
+    }
+  },
+  "BE": {
+    "expansion": "Bioenvironmental Engineering",
+    "blocks": {
+      "1": {
+        "entry": "emrh-program",
+        "see": [
+          "af-form-457"
+        ]
+      }
+    }
+  },
+  "C-E": {
+    "expansion": "Communication-Electronics",
+    "blocks": {
+      "1": {
+        "entry": "emrh-program",
+        "see": [
+          "dafman-91-203"
+        ]
+      }
+    }
+  },
+  "CEM": {
+    "expansion": "Chief Enlisted Manager",
+    "blocks": {
+      "1": {
+        "entry": "skill-levels",
+        "see": [
+          "afsc"
+        ]
+      }
+    }
+  },
+  "CFETP": {
+    "expansion": "Career Field Education and Training Plan",
+    "blocks": {
+      "1": {
+        "entry": "cfetp",
+        "see": [
+          "sts",
+          "col"
+        ]
+      }
+    }
+  },
+  "CMSgt": {
+    "expansion": "Chief Master Sergeant",
+    "blocks": {
+      "1": {
+        "entry": "skill-levels",
+        "see": []
+      }
+    }
+  },
+  "COL": {
+    "expansion": "Course Objectives List",
+    "blocks": {
+      "1": {
+        "entry": "col",
+        "see": [
+          "cfetp",
+          "sts"
+        ]
+      }
+    }
+  },
+  "CPR": {
+    "expansion": "Cardiopulmonary Resuscitation",
+    "blocks": {
+      "1": {
+        "entry": "energized-equipment",
+        "see": [
+          "electric-shock"
+        ]
+      }
+    }
+  },
+  "DAFECD": {
+    "expansion": "Department of the Air Force Enlisted Classification Directory",
+    "blocks": {
+      "1": {
+        "entry": "dafecd",
+        "see": [
+          "afsc"
+        ]
+      }
+    }
+  },
+  "DAFMAN": {
+    "expansion": "Department of the Air Force Manual",
+    "blocks": {
+      "1": {
+        "entry": "dafman-91-203",
+        "see": []
+      }
+    }
+  },
+  "DC": {
+    "expansion": "Direct Current",
+    "blocks": {
+      "1": {
+        "entry": "direct-current-dc",
+        "see": []
+      }
+    }
+  },
+  "DCWF": {
+    "expansion": "DoD Cyber Workforce Framework",
+    "blocks": {
+      "1": {
+        "entry": "cfetp",
+        "see": [
+          "rf-transmission-operations"
+        ]
+      }
+    }
+  },
+  "DMM": {
+    "expansion": "Digital Multimeter",
+    "blocks": {
+      "1": {
+        "entry": "digital-multimeter-dmm",
+        "see": []
+      }
+    }
+  },
+  "EED": {
+    "expansion": "Electro-Explosive Device",
+    "blocks": {
+      "1": {
+        "entry": "emrh-program",
+        "see": []
+      }
+    }
+  },
+  "EMA": {
+    "expansion": "Electromagnetic Activities",
+    "blocks": {
+      "1": {
+        "entry": "rf-transmission-operations",
+        "see": [
+          "afsc",
+          "spectrum-operations"
+        ]
+      }
+    }
+  },
+  "EMF": {
+    "expansion": "Electromotive Force",
+    "blocks": {
+      "1": {
+        "entry": "voltage-and-emf",
+        "see": []
+      }
+    }
+  },
+  "EMI": {
+    "expansion": "Electromagnetic Interference",
+    "blocks": {
+      "1": {
+        "entry": "spectrum-operations",
+        "see": [
+          "rf-transmission-operations"
+        ]
+      }
+    }
+  },
+  "EMRH": {
+    "expansion": "Electromagnetic Radiation Hazards",
+    "blocks": {
+      "1": {
+        "entry": "emrh-program",
+        "see": [
+          "non-ionizing-radiation",
+          "dummy-load"
+        ]
+      }
+    }
+  },
+  "HF": {
+    "expansion": "High Frequency",
+    "blocks": {
+      "1": {
+        "entry": "rf-transmission-operations",
+        "see": []
+      }
+    }
+  },
+  "HUB": {
+    "expansion": "Hold Up Battery",
+    "blocks": {
+      "1": {
+        "entry": "hold-up-battery-hub",
+        "see": []
+      }
+    }
+  },
+  "Hz": {
+    "expansion": "Hertz",
+    "blocks": {
+      "1": {
+        "entry": "frequency-period-and-phase",
+        "see": []
+      }
+    }
+  },
+  "IAW": {
+    "expansion": "In Accordance With",
+    "blocks": {
+      "1": {
+        "entry": "cfetp",
+        "see": []
+      }
+    }
+  },
+  "KCL": {
+    "expansion": "Kirchhoff's Current Law",
+    "blocks": {
+      "1": {
+        "entry": "kirchhoffs-laws",
+        "see": []
+      }
+    }
+  },
+  "KVL": {
+    "expansion": "Kirchhoff's Voltage Law",
+    "blocks": {
+      "1": {
+        "entry": "kirchhoffs-laws",
+        "see": []
+      }
+    }
+  },
+  "LOS": {
+    "expansion": "Line of Sight",
+    "blocks": {
+      "1": {
+        "entry": "rf-transmission-operations",
+        "see": []
+      }
+    }
+  },
+  "LOTO": {
+    "expansion": "Lock-Out / Tag-Out",
+    "blocks": {
+      "1": {
+        "entry": "loto",
+        "see": [
+          "energized-equipment"
+        ]
+      }
+    }
+  },
+  "MAJCOM": {
+    "expansion": "Major Command",
+    "blocks": {
+      "1": {
+        "entry": "cfetp",
+        "see": []
+      }
+    }
+  },
+  "MSgt": {
+    "expansion": "Master Sergeant",
+    "blocks": {
+      "1": {
+        "entry": "skill-levels",
+        "see": []
+      }
+    }
+  },
+  "OI": {
+    "expansion": "Operating Instruction",
+    "blocks": {
+      "1": {
+        "entry": "dafman-91-203",
+        "see": [
+          "ppe"
+        ]
+      }
+    }
+  },
+  "OJT": {
+    "expansion": "On-the-Job Training",
+    "blocks": {
+      "1": {
+        "entry": "qualification-training",
+        "see": [
+          "skill-levels"
+        ]
+      }
+    }
+  },
+  "PEL": {
+    "expansion": "Permissible Exposure Level",
+    "blocks": {
+      "1": {
+        "entry": "emrh-program",
+        "see": [
+          "non-ionizing-radiation"
+        ]
+      }
+    }
+  },
+  "PPE": {
+    "expansion": "Personal Protective Equipment",
+    "blocks": {
+      "1": {
+        "entry": "ppe",
+        "see": [
+          "dafman-91-203",
+          "energized-equipment"
+        ]
+      }
+    }
+  },
+  "RF": {
+    "expansion": "Radio Frequency",
+    "blocks": {
+      "1": {
+        "entry": "rf-transmission-operations",
+        "see": [
+          "non-ionizing-radiation",
+          "frequency-spectrum-classifications"
+        ]
+      }
+    }
+  },
+  "RIEP": {
+    "expansion": "Resistance, Current, Voltage, and Power",
+    "blocks": {
+      "1": {
+        "entry": "dc-power-and-riep-chart",
+        "see": []
+      }
+    }
+  },
+  "RM": {
+    "expansion": "Risk Management",
+    "blocks": {
+      "1": {
+        "entry": "risk-management",
+        "see": [
+          "af-form-457"
+        ]
+      }
+    }
+  },
+  "RMS": {
+    "expansion": "Root-Mean-Square",
+    "blocks": {
+      "1": {
+        "entry": "rms-effective-voltage",
+        "see": []
+      }
+    }
+  },
+  "SATCOM": {
+    "expansion": "Satellite Communications",
+    "blocks": {
+      "1": {
+        "entry": "rf-transmission-operations",
+        "see": []
+      }
+    }
+  },
+  "SMSgt": {
+    "expansion": "Senior Master Sergeant",
+    "blocks": {
+      "1": {
+        "entry": "skill-levels",
+        "see": []
+      }
+    }
+  },
+  "SSgt": {
+    "expansion": "Staff Sergeant",
+    "blocks": {
+      "1": {
+        "entry": "skill-levels",
+        "see": []
+      }
+    }
+  },
+  "STS": {
+    "expansion": "Specialty Training Standard",
+    "blocks": {
+      "1": {
+        "entry": "sts",
+        "see": [
+          "cfetp",
+          "col"
+        ]
+      }
+    }
+  },
+  "TO": {
+    "expansion": "Technical Order",
+    "blocks": {
+      "1": {
+        "entry": "dafman-91-203",
+        "see": [
+          "emrh-program"
+        ]
+      }
+    }
+  },
+  "TR": {
+    "expansion": "Training Reference",
+    "blocks": {
+      "1": {
+        "entry": "sts",
+        "see": [
+          "cfetp"
+        ]
+      }
+    }
+  },
+  "UV": {
+    "expansion": "Ultraviolet",
+    "blocks": {
+      "1": {
+        "entry": "non-ionizing-radiation",
+        "see": []
+      }
+    }
+  },
+  "VAC": {
+    "expansion": "Volts Alternating Current",
+    "blocks": {
+      "1": {
+        "entry": "ac-voltage-measurements",
+        "see": []
+      }
+    }
+  },
+  "VDC": {
+    "expansion": "Volts Direct Current",
+    "blocks": {
+      "1": {
+        "entry": "direct-current-dc",
+        "see": []
+      }
+    }
+  },
+  "XC": {
+    "expansion": "Capacitive Reactance",
+    "blocks": {
+      "1": {
+        "entry": "capacitive-reactance-xc",
+        "see": []
+      }
+    }
+  },
+  "XL": {
+    "expansion": "Inductive Reactance",
+    "blocks": {
+      "1": {
+        "entry": "inductive-and-capacitive-reactance",
+        "see": []
+      }
+    }
+  }
+}

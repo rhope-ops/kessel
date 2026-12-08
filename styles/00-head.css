@@ -1,0 +1,24 @@
+/* ICF Companion. Generated: the partials of the source folder, joined in name order by the site build; edit the partials.
+   Layers: tokens, base, components, screens, utilities. Each selector is written once;
+   phone rules (max-width:640px) nest inside their selector. Breakpoints (the same in settings.mjs BREAKPOINTS):
+   375 small phone (max-width:374.98px), 640 phone (max-width:640px; wider: min-width:641px), 960 wide; one content fit below 360 (.drop-count).
+   --paper page  --sheet card/panel  --ink text  --muted secondary text  --rule dividers/tracks  --control borders of controls (>=3:1 on sheet and paper)  --focus focus ring
+   --shadow: floating menu, dialog, term popover and SAVE toast only (no other shadows; every fill is flat)
+   --blue nav current + primary action + selected choice   --violet Exam only   --gold Hard only   --scholar (teal) Scholar only
+   --good / --bad answer states (+ -soft fills)   --warn status and storage notices (the gold hue; each notice also has its own icon, so colour is not the only cue)
+   --tone/--tone-soft/--tone-ink: blue by default; [data-tone="blue|violet|gold|scholar|good|bad|warn"] on a card, panel, tag,
+   button, seg or dialog retints it and everything inside   --blue-ink: text on any tone fill
+   --t1..--t8 type scale .8125/.875/1/1.125/1.25/1.5/2/3 rem (body --t4 400)   --r1 4 --r2 8 --r3 12 --rp 999 radii
+   --f-display Barlow Condensed 500/600/700 (+500 italic): headings, buttons, labels, tags   --f-body Fira Sans Condensed 400/500/600/700 (+400 italic), system-ui stack as fallback: running text (line-height 1.55, p at most 65ch)
+   tabular-nums: one utilities rule, so no font: shorthand resets it
+   --header-height measured by app.mjs   --header-cover visible header (sticky offsets)   --top-row phone top bar height   --col 46rem work column */
+@layer tokens,base,components,screens,utilities;
+@font-face{font-family:"Barlow Condensed";font-weight:500;font-display:swap;src:url("./font-display-500.woff2") format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:600;font-display:swap;src:url("./font-display-600.woff2") format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:700;font-display:swap;src:url("./font-display-700.woff2") format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:italic;font-weight:500;font-display:swap;src:url("./font-display-italic-500.woff2") format("woff2")}
+@font-face{font-family:"Fira Sans Condensed";font-weight:400;font-display:swap;src:url("./font-body-400.woff2") format("woff2")}
+@font-face{font-family:"Fira Sans Condensed";font-weight:500;font-display:swap;src:url("./font-body-500.woff2") format("woff2")}
+@font-face{font-family:"Fira Sans Condensed";font-weight:600;font-display:swap;src:url("./font-body-600.woff2") format("woff2")}
+@font-face{font-family:"Fira Sans Condensed";font-weight:700;font-display:swap;src:url("./font-body-700.woff2") format("woff2")}
+@font-face{font-family:"Fira Sans Condensed";font-style:italic;font-weight:400;font-display:swap;src:url("./font-body-italic-400.woff2") format("woff2")}

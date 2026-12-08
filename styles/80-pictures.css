@@ -1,0 +1,65 @@
+/* A wide invisible line over each link, so a thin link can be tapped (tap board). Outside the layers on purpose: it
+   must win over every layered link stroke, forced colours included. */
+:is(.pic,.scholar-tap) .pic-link .pic-hit{stroke:transparent;stroke-width:18;fill:none;stroke-dasharray:none}
+/* Scholar pictures: drawn from tokens only. Lit parts take the teal; with any part lit, the
+   others fade to 70% (a dimmed line keeps 3:1 contrast; 40% gave 1.8:1). Captions share one grid cell, so the box keeps the tallest caption's height. */
+@layer screens{
+.pic-body{display:grid;gap:8px}
+.pic-frame{border:1px solid var(--rule);border-radius:var(--r2);background:var(--paper);padding:6px}
+.pic{display:block;width:100%;height:auto;font-family:var(--f-display);--pic-ease:cubic-bezier(.2,.7,.3,1);
+  & .pic-shape{fill:var(--sheet);stroke:var(--ink);stroke-width:1.5}
+  & .pic-line{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linecap:round}
+  & .pic-port{fill:var(--muted)}
+  & .pic-label{fill:var(--ink);font-size:11px;font-weight:600}
+  & :is(.pic-label,.pic-mono){paint-order:stroke;stroke:var(--paper);stroke-width:3px;stroke-linejoin:round}& .pic-packet-text{stroke:none}
+  & .pic-small{font-size:9.5px}
+  & .pic-note{fill:var(--muted);font-weight:600}
+  & .pic-mono{fill:var(--ink);font-size:10px;font-weight:500}& .pic-head{fill:var(--muted);font-weight:700}
+  & .pic-row-bg{fill:transparent}
+  /* Line masks (spec F-19 plates): white keeps the line, black cuts it; luminance, not a colour shown. */
+  & mask rect{fill:white}& mask .pic-cut{fill:black}
+  & .pic-link line{stroke:var(--muted);stroke-width:2}
+  & .pic-trunk line{stroke:var(--ink);stroke-width:6}& .pic-trunk .pic-trunk-core{stroke:var(--paper);stroke-width:2}
+  & .pic-cable line{stroke:var(--ink);stroke-width:4}& .pic-cable .pic-plug{stroke-width:9;stroke-linecap:butt}
+  & .pic-band .pic-shape{fill:var(--sheet)}& .pic-band.is-on .pic-shape{fill:var(--scholar-soft)}& .pic-mark.is-on .pic-shape{fill:var(--scholar)}
+  & .pic-group rect{fill:var(--scholar-soft);stroke:var(--scholar);stroke-width:1.2}
+  & .pic-group-label{fill:var(--scholar);stroke:var(--scholar-soft)}
+  & .pic-seg-tag .pic-shape,& .pic-seg-header .pic-shape,& .pic-seg-trailer .pic-shape{fill:var(--scholar-soft)}
+  & .pic-packet rect{fill:var(--scholar);stroke:none}& .pic-dir{fill:none;stroke:var(--scholar);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}& .pic-packet-text{fill:var(--blue-ink)}
+  & .is-on :is(.pic-shape,line,rect){stroke:var(--scholar);stroke-width:3}& .is-on .pic-row-bg{fill:var(--scholar-soft);stroke:none}
+  & .is-on.pic-trunk .pic-trunk-core{stroke:var(--paper);stroke-width:2}
+  & .is-on.pic-cable line{stroke-width:5}& .is-on.pic-cable .pic-plug{stroke-width:10}& .is-on.pic-trunk line{stroke-width:6}
+  &.has-light :is(.pic-node,.pic-link,.pic-group,.pic-row,.pic-seg,.pic-band,.pic-mark):not(.is-on):not(.is-off):not(:has(.is-on)){opacity:.7}
+  /* A hidden part fades out and back (display:none cannot fade); it takes no taps while hidden. */
+  & .is-off{opacity:0;visibility:hidden;pointer-events:none}
+  /* Animation. scholar-ui.mjs moves the drawing on the page from step to step, so each part fades its dimming, colour
+     and line width to the new step (0.15 s, the owner's fade time, 2026-11-24) on the glide's curve (--pic-ease); a packet that
+     enters fades and grows in at its place, and one that leaves fades out. The global reduced-motion rule stops all of
+     it, and a still drawing has no glide. */
+  & :is(.pic-node,.pic-link,.pic-group,.pic-row,.pic-seg,.pic-band,.pic-mark){transition:opacity .15s var(--pic-ease),visibility .15s}
+  & :is(.pic-shape,.pic-line,line,rect,.pic-row-bg){transition:stroke .15s var(--pic-ease),fill .15s var(--pic-ease),stroke-width .15s var(--pic-ease)}
+  & .pic-packet.is-new{animation:pic-in .15s var(--pic-ease) both;transform-box:fill-box;transform-origin:center}
+  & .pic-packet.is-leaving{opacity:0;transition:opacity .15s var(--pic-ease)}
+  & [data-pic-id]{cursor:pointer}
+  /* Phones draw the 400-unit picture at about 340 px (390 px screen): larger labels keep them at 10-11.5 px on screen. */
+  @media (max-width:640px){& .pic-label{font-size:13.5px}& .pic-small{font-size:12px}& .pic-mono{font-size:11.5px}}}
+/* Picture controls: rewind and forward icon buttons on the left, the play/pause at the right, all
+   Flag-sized. Part buttons (equal widths on phones): an equal-width grid on a line of
+   its own under the play/pause, 2 columns on phones and up to 4 on wider screens; a label may wrap, a row shares one height. */
+.pic-controls{display:flex;align-items:center;gap:8px;& .pic-nav{margin-left:0}& .pic-play{margin-left:auto}& .flag-btn:disabled{opacity:.4}
+  &:has(.pic-parts){flex-wrap:wrap;& .pic-parts{flex:1 0 100%}}}
+.pic-step{color:var(--tone);margin-right:4px}
+.pic-parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;
+  & .pic-part{text-transform:none;letter-spacing:0;font-weight:600;width:100%;height:100%;padding:6px 8px;line-height:1.2;white-space:normal;text-align:center}
+  & [aria-pressed="true"]{border-color:var(--scholar);background:var(--scholar-soft);color:var(--ink)}}
+@media (min-width:641px){.pic-parts{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
+.scholar-also{margin:0;color:var(--muted);& .label{color:var(--scholar);margin-right:4px}& .link-button{font-weight:600;min-height:44px;padding:0}}
+/* Related terms, Study in Scholar, next term, unit review */
+.scholar-related{margin:0;color:var(--muted);& .label{color:var(--scholar);margin-right:4px}& .link-button{font-weight:600;min-height:44px;padding:0}}
+.pop-scholar{margin:8px 0 0;& .link-button{color:var(--scholar);font-weight:700;min-height:44px}}
+.scholar-todo,.scholar-review-start{margin:0 0 8px;display:flex;& button{flex:1 1 auto;max-width:100%;white-space:normal;line-height:1.2;min-height:48px}}
+.scholar-review-start button{border-color:var(--scholar);color:var(--scholar)}
+.scholar-review-term{margin:0 0 4px;& .link-button{color:var(--scholar);min-height:44px;padding:0;text-transform:none;letter-spacing:0}}
+.pic-captions{display:grid;& >.pic-caption{grid-area:1/1;visibility:hidden;line-height:1.45}& >.is-now{visibility:visible}}
+}
+@keyframes pic-in{from{opacity:0;transform:scale(.85)}}

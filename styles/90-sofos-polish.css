@@ -1,0 +1,285 @@
+/* Sofos UI upgrades ported to Kessel: header tools, 4-pillar tones, SRS Drill, Flagged/Review, Tutorial, mobile CTA & 24px polish. */
+
+.header-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  min-height: 40px;
+  padding: 6px;
+  border-radius: 10px;
+  border: 1px solid var(--line, rgba(128, 128, 128, 0.25));
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.icon-btn svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+[data-theme="dark"] .theme-toggle .ico-moon,
+[data-theme="light"] .theme-toggle .ico-sun {
+  display: none;
+}
+
+header .screens button[data-tone="scholar"][aria-current="page"] {
+  border-bottom-color: var(--scholar, #14b8a6);
+  color: var(--scholar, #14b8a6);
+}
+
+header .screens button[data-tone="violet"][aria-current="page"] {
+  border-bottom-color: var(--violet, #8b5cf6);
+  color: var(--violet, #8b5cf6);
+}
+
+/* Full-width rationales and 24px vertical rhythm */
+.rationale,
+.answer-rationale,
+.why {
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+}
+
+.settings-dialog-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.settings-dialog-list .menu-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+}
+
+.settings-dialog-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.settings-dialog-actions button,
+.settings-dialog-actions a.menu-link {
+  min-height: 44px;
+  justify-content: center;
+  text-align: center;
+}
+
+/* SRS Drill */
+.srs-summary {
+  margin-bottom: 20px;
+}
+
+.srs-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.srs-bar {
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(128, 128, 128, 0.2);
+  overflow: hidden;
+}
+
+.srs-bar span {
+  display: block;
+  height: 100%;
+  background: var(--scholar, #14b8a6);
+  transition: width 0.25s ease;
+}
+
+.srs-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+}
+
+.srs-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.srs-term {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.srs-answer {
+  padding-top: 14px;
+  border-top: 1px solid var(--line, rgba(128, 128, 128, 0.2));
+  line-height: 1.6;
+}
+
+.srs-ratings {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.srs-rate {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: 52px;
+  padding: 8px;
+}
+
+.srs-rate small {
+  opacity: 0.78;
+  font-size: 0.8rem;
+}
+
+.srs-again { border-color: #ef4444; }
+.srs-hard { border-color: #f59e0b; }
+.srs-good { border-color: #3b82f6; }
+.srs-easy { border-color: #10b981; }
+
+.srs-hint {
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+/* Flagged & Missed Review */
+.flag-list,
+.review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.flag-row-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.flag-note-input {
+  width: 100%;
+  min-height: 56px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--line, rgba(128, 128, 128, 0.3));
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  resize: vertical;
+}
+
+.empty-state {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Onboarding Tutorial */
+.tutorial-card {
+  max-width: 680px;
+  margin: 24px auto;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tutorial-points {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  line-height: 1.55;
+}
+
+.tutorial-dots {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  padding: 4px 0;
+}
+
+.tutorial-dots .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(128, 128, 128, 0.35);
+}
+
+.tutorial-dots .dot.active {
+  background: var(--accent, #3b82f6);
+  transform: scale(1.25);
+}
+
+.tutorial-actions {
+  justify-content: space-between;
+}
+
+/* Assisted timer toggle row */
+.assisted-timer-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+}
+
+/* SVG camera pan polish */
+.picture-stage svg {
+  touch-action: pan-x pan-y;
+}
+
+/* Mobile CTA widths (Sofos build 19) */
+@media (max-width: 640px) {
+  .srs-ratings {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .actions button,
+  .navrow button,
+  .tutorial-actions button {
+    width: 100%;
+    min-height: 44px;
+  }
+  .actions,
+  .navrow {
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .srs-bar span,
+  .tutorial-dots .dot {
+    transition: none;
+  }
+}

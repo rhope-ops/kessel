@@ -1,0 +1,388 @@
+#!/usr/bin/env node
+// Zero-dependency Node 22 content, Scholar animation, Exam-form, and privacy linter for Kessel (rhope-ops/kessel).
+// Usage: node scripts/lint.mjs
+// Network: none. Credentials: none.
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { discoverBlocks, loadSiteConfig } from './build.mjs';
+import { pictureProblem } from '../pictures.mjs';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const BLOCKS = discoverBlocks(path.join(ROOT, 'content'));
+const REQUIRED_ASSETSIGNORE = ['content/', 'scripts/', 'styles/', 'tests/', 'config/', '.github/', '*.md', 'package.json'];
+const LEGACY_FACET_PATTERNS = [
+  /\bOSI Layer Count$/i,
+  /\bAPCO Parent Agency$/i,
+  /\bMaximum Distance$/i,
+];
+
+const errors = [];
+if (!BLOCKS.length) errors.push('content/questions: no B<N>.json block files found');
+const fail = msg => errors.push(msg);
+const readJson = rel => {
+  const full = path.join(ROOT, rel);
+  try {
+    return JSON.parse(fs.readFileSync(full, 'utf8'));
+  } catch (err) {
+    fail(`${rel}: invalid JSON (${err.message})`);
+    return null;
+  }
+};
+
+// 1. Site config
+let siteCfg = null;
+try {
+  siteCfg = loadSiteConfig(path.join(ROOT, 'config/site.json'));
+} catch (err) {
+  fail(`config/site.json: ${err.message}`);
+}
+
+// 2. Disabled switchboard
+const disabled = readJson('content/disabled.json');
+if (!disabled || typeof disabled !== 'object' || !Array.isArray(disabled.questions) || !Array.isArray(disabled.terms) || !Array.isArray(disabled.scholar)) {
+  fail('content/disabled.json: must be { "questions": [], "terms": [], "scholar": [] }');
+}
+const offQ = new Set(disabled?.questions || []);
+const offT = new Set(disabled?.terms || []);
+const offS = new Set(disabled?.scholar || []);
+
+// 3. Glossary & Acronyms
+const glossary = readJson('content/glossary.json');
+const acronyms = readJson('content/acronyms.json');
+const entryById = new Map();
+const activeEntriesByBlock = new Map(BLOCKS.map(b => [b, new Set()]));
+
+if (!glossary || !Array.isArray(glossary.entries) || typeof glossary.docs !== 'object') {
+  fail('content/glossary.json: missing docs or entries array');
+} else {
+  for (const e of glossary.entries) {
+    if (!e?.id || !e.term || !Number.isInteger(e.block) || !Number.isInteger(e.unit)) {
+      fail(`content/glossary.json: malformed entry ${JSON.stringify(e?.id)}`);
+      continue;
+    }
+    if (entryById.has(e.id)) fail(`content/glossary.json: duplicate entry id ${e.id}`);
+    entryById.set(e.id, e);
+    if (!offT.has(e.id)) {
+      activeEntriesByBlock.get(e.block)?.add(e.id);
+      if (LEGACY_FACET_PATTERNS.some(rx => rx.test(e.term))) {
+        fail(`content/glossary.json: legacy facet pseudo-term detected: "${e.term}" (${e.id})`);
+      }
+    }
+  }
+}
+
+if (!acronyms || typeof acronyms !== 'object' || Array.isArray(acronyms)) {
+  fail('content/acronyms.json: expected JSON object');
+} else {
+  for (const [acr, rec] of Object.entries(acronyms)) {
+    if (!rec || typeof rec.expansion !== 'string' || !rec.expansion.trim() || typeof rec.blocks !== 'object') {
+      fail(`content/acronyms.json: invalid record for "${acr}"`);
+    }
+  }
+  // Block-scoped acronyms validated generically above.
+}
+
+// 4. Questions, Reserves, Excerpts, and 30+30 Exam Forms (B1..B5)
+const allServedIds = new Set();
+const allQuestionIds = new Set();
+
+function checkQuestionShape(q, fileLabel, unitSet, expectedBlock) {
+  if (!q?.id || !q.stem || q.block !== expectedBlock || !Array.isArray(q.units) || !q.units.length) {
+    fail(`${fileLabel}: malformed question ${q?.id}`);
+    return;
+  }
+  if (q.units.some(u => !unitSet.has(u))) {
+    fail(`${fileLabel}: ${q.id} references unknown unit ${JSON.stringify(q.units)}`);
+  }
+  if (!Array.isArray(q.answers) || q.answers.length !== 4) {
+    fail(`${fileLabel}: ${q.id} must have exactly 4 answers`);
+  } else {
+    const aIds = new Set(q.answers.map(a => a.id));
+    const aTexts = new Set(q.answers.map(a => a.text.trim().toLowerCase()));
+    if (aIds.size !== 4) fail(`${fileLabel}: ${q.id} has duplicate answer IDs`);
+    if (aTexts.size !== 4) fail(`${fileLabel}: ${q.id} has duplicate answer texts`);
+    if (!aIds.has(q.correctAnswerId)) fail(`${fileLabel}: ${q.id} correctAnswerId not in answers`);
+    if (q.answers.some(a => !a.text?.trim() || !a.rationale?.trim())) {
+      fail(`${fileLabel}: ${q.id} has empty answer text or rationale`);
+    }
+  }
+  if (!Array.isArray(q.keywords) || !q.keywords.length) {
+    fail(`${fileLabel}: ${q.id} missing keywords`);
+  } else {
+    for (const k of q.keywords) {
+      if (!Number.isInteger(k.start) || !Number.isInteger(k.end) || q.stem.slice(k.start, k.end) !== k.text) {
+        fail(`${fileLabel}: ${q.id} keyword span mismatch for "${k.text}"`);
+      }
+    }
+  }
+  if (q.reviewCue !== undefined && (typeof q.reviewCue !== 'string' || !q.reviewCue.trim() || q.reviewCue.split(/\s+/).length > 25)) {
+    fail(`${fileLabel}: ${q.id} reviewCue exceeds 25 words or is empty`);
+  }
+}
+
+for (const b of BLOCKS) {
+  const qFile = `content/questions/B${b}.json`;
+  const eFile = `content/excerpts/B${b}.json`;
+  const qData = readJson(qFile);
+  const eData = readJson(eFile);
+  if (!qData || !qData.block || !Array.isArray(qData.questions)) {
+    fail(`${qFile}: missing block metadata or questions array`);
+    continue;
+  }
+  const unitSet = new Set((qData.block.units || []).map(u => u.id));
+  const byId = new Map();
+
+  for (const q of qData.questions) {
+    if (allQuestionIds.has(q.id)) fail(`${qFile}: duplicate question ID ${q.id}`);
+    allQuestionIds.add(q.id);
+    checkQuestionShape(q, qFile, unitSet, b);
+    if (!offQ.has(q.id)) {
+      allServedIds.add(q.id);
+      byId.set(q.id, q);
+    }
+  }
+
+  // Reserves check
+  const reserves = Array.isArray(qData.reserves) ? qData.reserves : [];
+  for (const r of reserves) {
+    if (allQuestionIds.has(r.id)) fail(`${qFile}: duplicate reserve ID ${r.id}`);
+    allQuestionIds.add(r.id);
+    checkQuestionShape(r, `${qFile} (reserves)`, unitSet, b);
+  }
+  const reserveUnits = new Set(reserves.flatMap(r => r.units || []));
+  for (const u of unitSet) {
+    if (!reserveUnits.has(u)) {
+      fail(`${qFile}: unit ${u} has 0 Exam reserve questions`);
+    }
+  }
+
+  // 30+30 Disjoint Exam forms check
+  const ef = qData.examForms;
+  if (!ef || JSON.stringify(ef.order) !== JSON.stringify(['A', 'B'])) {
+    fail(`${qFile}: examForms.order must be ["A", "B"]`);
+  } else {
+    const formA = (ef.forms?.A || []).filter(id => !offQ.has(id));
+    const formB = (ef.forms?.B || []).filter(id => !offQ.has(id));
+    if (formA.length !== 30 || formB.length !== 30) {
+      fail(`${qFile}: Exam forms must be 30+30 (got A=${formA.length}, B=${formB.length})`);
+    }
+    const overlap = formA.filter(id => formB.includes(id));
+    if (overlap.length) fail(`${qFile}: Exam forms A and B overlap on ${overlap.join(', ')}`);
+
+    for (const [formName, ids] of [['A', formA], ['B', formB]]) {
+      for (const id of ids) {
+        const item = byId.get(id);
+        if (!item || item.studyMode !== 'Exam' || item.block !== b) {
+          fail(`${qFile}: Exam form ${formName} references invalid Exam ID ${id}`);
+        }
+      }
+      // Same-form giveaway check (preserving "Name (ACR)" intact)
+      const items = ids.map(id => byId.get(id)).filter(Boolean);
+      for (const a of items) {
+        const keyAns = a.answers.find(x => x.id === a.correctAnswerId)?.text?.trim() || '';
+        if (keyAns.length < 5 || keyAns.split(/\s+/).length > 5) continue;
+        const escaped = keyAns.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const rx = new RegExp(`(?<![A-Za-z0-9])${escaped}(?![A-Za-z0-9])`, 'i');
+        for (const other of items) {
+          if (other.id === a.id) continue;
+          if (rx.test(other.stem)) {
+            fail(`${qFile}: Exam form ${formName} same-form giveaway: "${keyAns}" (${a.id}) appears in stem of ${other.id}`);
+          }
+        }
+      }
+    }
+  }
+
+  // Excerpts check
+  if (!eData || typeof eData.documents !== 'object' || typeof eData.links !== 'object') {
+    fail(`${eFile}: missing documents or links`);
+  } else {
+    for (const id of byId.keys()) {
+      const rows = eData.links[id];
+      if (!Array.isArray(rows) || !rows.length) {
+        fail(`${eFile}: missing excerpt rows for active question ${id}`);
+      } else {
+        for (const row of rows) {
+          if (!Object.hasOwn(eData.documents, row.doc)) {
+            fail(`${eFile}: ${id} references unknown doc "${row.doc}"`);
+          }
+        }
+      }
+    }
+  }
+}
+
+// Verify selfReferentialIds in config/site.json exist
+for (const id of siteCfg?.selfReferentialIds || []) {
+  if (!allServedIds.has(id)) {
+    fail(`config/site.json: selfReferentialId ${id} not found in active questions`);
+  }
+}
+
+// 5. Scholar 100% Glossary coverage + SVG & animation integrity
+let totalScholarItems = 0;
+let totalFrozenTransitions = 0;
+let totalDirectionalPackets = 0;
+
+for (const b of BLOCKS) {
+  const sFile = `content/scholar/B${b}.json`;
+  const sData = readJson(sFile);
+  if (!sData || !Array.isArray(sData.items)) {
+    fail(`${sFile}: missing items array`);
+    continue;
+  }
+
+  const covered = new Set();
+  for (const item of sData.items) {
+    if (offS.has(item.entry) || offT.has(item.entry)) continue;
+    totalScholarItems++;
+    const gloss = entryById.get(item.entry);
+    if (!gloss || gloss.block !== b) {
+      fail(`${sFile}: orphan Scholar entry "${item.entry}" (not a Block ${b} Glossary term)`);
+      continue;
+    }
+    if (covered.has(item.entry)) fail(`${sFile}: duplicate Scholar coverage for "${item.entry}"`);
+    covered.add(item.entry);
+
+    for (const cov of item.covers || []) {
+      if (offT.has(cov.entry) || offS.has(cov.entry)) continue;
+      const cg = entryById.get(cov.entry);
+      if (!cg || cg.block !== b) {
+        fail(`${sFile}: ${item.entry} covers orphan term "${cov.entry}"`);
+      } else {
+        if (covered.has(cov.entry)) fail(`${sFile}: "${cov.entry}" covered more than once`);
+        covered.add(cov.entry);
+      }
+    }
+
+    // Picture SVG & animation checks (exact runtime validator + directional arrow & glide checks)
+    const pic = item.picture;
+    if (!pic || typeof pic !== 'object') {
+      fail(`${sFile}: ${item.entry} missing picture`);
+      continue;
+    }
+    const picErr = pictureProblem(pic);
+    if (picErr) {
+      fail(`${sFile}: ${item.entry} picture invalid: ${picErr}`);
+      continue;
+    }
+    const scene = pic.scene || {};
+    const links = Array.isArray(scene.links) ? scene.links : [];
+    const linkMap = new Map(links.map(l => [l.id, l]));
+
+    const steps = Array.isArray(pic.steps) ? pic.steps : [];
+    let prevPackets = null;
+    for (let si = 0; si < steps.length; si++) {
+      const step = steps[si];
+      const pkts = Array.isArray(step.packets) ? step.packets : [];
+      for (const p of pkts) {
+        const link = linkMap.get(p.on);
+        if (!link) {
+          fail(`${sFile}: ${item.entry} step ${si} packet references unknown link "${p.on}"`);
+          continue;
+        }
+        if (p.toward !== undefined) {
+          totalDirectionalPackets++;
+          if (p.toward !== link.from && p.toward !== link.to) {
+            fail(`${sFile}: ${item.entry} step ${si} packet toward "${p.toward}" is not an endpoint of link "${p.on}" (${link.from}..${link.to})`);
+          }
+        }
+      }
+      if (prevPackets && pkts.length && prevPackets.length) {
+        for (const p of pkts) {
+          const prev = prevPackets.find(x => x.on === p.on && (x.label || '') === (p.label || ''));
+          if (prev && prev.at === p.at && prev.toward === p.toward && prev.from === p.from) {
+            if (pkts.length === 1 && prevPackets.length === 1) {
+              totalFrozenTransitions++;
+              fail(`${sFile}: ${item.entry} step ${si - 1}->${si} frozen same_link_no_glide on "${p.on}"`);
+            }
+          }
+        }
+      }
+      prevPackets = pkts;
+    }
+  }
+
+  for (const termId of activeEntriesByBlock.get(b) || []) {
+    if (!covered.has(termId)) {
+      fail(`${sFile}: Block ${b} Glossary term "${termId}" has no Scholar item or covers mapping`);
+    }
+  }
+}
+
+// 6. .assetsignore & privacy hygiene
+const assetsIgnorePath = path.join(ROOT, '.assetsignore');
+if (!fs.existsSync(assetsIgnorePath)) {
+  fail('.assetsignore is missing');
+} else {
+  const ignoreLines = fs.readFileSync(assetsIgnorePath, 'utf8').split(/\r?\n/).map(s => s.trim());
+  for (const req of REQUIRED_ASSETSIGNORE) {
+    if (!ignoreLines.includes(req)) fail(`.assetsignore must exclude "${req}"`);
+  }
+}
+
+const FORBIDDEN_PATTERNS = [
+  { name: 'Blackboard URL', rx: /blackboard\./i },
+  { name: 'raw PDF reference', rx: /\.pdf\b/i },
+  { name: '7z archive reference', rx: /\.7z\b/i },
+  { name: 'Claude artifact URL', rx: /claude\.ai\/artifact/i },
+  { name: 'PII_DENYLIST reference', rx: /\bPII_DENYLIST\b/ },
+  { name: 'icf-source reference', rx: /\bicf-source\b/ },
+  { name: 'icf-companion reference', rx: /\bicf-companion\b/i },
+  { name: 'CUI banner', rx: /\bCUI\b/ },
+  { name: 'OPR 338TRS reference', rx: /338\s*TRS/i },
+  { name: 'AETC course code', rx: /E3ABR1D732R01AD/i },
+];
+
+const scanDirs = ['config', 'content', 'scripts', 'styles', '.github'];
+const scanFiles = [];
+function walk(dir) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) walk(full);
+    else if (/\.(json|mjs|js|css|html|yml|yaml)$/.test(entry.name)) scanFiles.push(full);
+  }
+}
+for (const d of scanDirs) {
+  const full = path.join(ROOT, d);
+  if (fs.existsSync(full)) walk(full);
+}
+for (const f of fs.readdirSync(ROOT)) {
+  if (/\.(mjs|js|html)$/.test(f)) scanFiles.push(path.join(ROOT, f));
+}
+
+const EMAIL_RX = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g;
+const ALLOWED_EMAILS = new Set(['administrator@users.noreply.github.com']);
+
+for (const file of scanFiles) {
+  if (path.resolve(file) === fileURLToPath(import.meta.url)) continue;
+  const rel = path.relative(ROOT, file);
+  const text = fs.readFileSync(file, 'utf8');
+  for (const pat of FORBIDDEN_PATTERNS) {
+    if (pat.rx.test(text)) fail(`${rel}: contains forbidden ${pat.name}`);
+  }
+  for (const m of text.matchAll(EMAIL_RX)) {
+    const email = m[0].toLowerCase();
+    if (!ALLOWED_EMAILS.has(email) && !email.endsWith('@example.com') && !email.endsWith('@example.mil')) {
+      fail(`${rel}: contains non-noreply email address "${m[0]}"`);
+    }
+  }
+}
+
+if (errors.length) {
+  console.error(`LINT FAILED (${errors.length} issue${errors.length === 1 ? '' : 's'}):`);
+  for (const e of errors.slice(0, 50)) console.error(`  - ${e}`);
+  if (errors.length > 50) console.error(`  ... and ${errors.length - 50} more`);
+  process.exit(1);
+}
+
+console.log(JSON.stringify({
+  status: 'PASS',
+  servedQuestions: allServedIds.size,
+  glossaryEntries: entryById.size - offT.size,
+  scholarItems: totalScholarItems,
+  directionalPackets: totalDirectionalPackets,
+  frozenTransitions: totalFrozenTransitions,
+  filesScanned: scanFiles.length,
+}));

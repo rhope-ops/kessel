@@ -1,0 +1,160 @@
+@layer screens{
+/* Welcome and Blocks */
+.hero{display:grid;gap:14px;padding-top:8px;& h1 em{font-style:normal;color:var(--blue)}}
+/* Kessel uses the header K compass tile; no ICF comm badge. */
+.lede{font-size:var(--t5);color:var(--muted)}
+.welcome-form{gap:16px}
+.first-lede{margin:0}
+.first-blocks{display:contents}
+.first-block{border:1px solid var(--rule);border-left:4px solid var(--tone);display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;text-align:left;font:inherit;letter-spacing:0;text-transform:none;white-space:normal;color:var(--ink);cursor:pointer;& .step-head{flex:1;min-width:0;min-height:48px;align-content:center}&::after{content:"";flex:none;width:9px;height:9px;border-right:2px solid var(--tone);border-top:2px solid var(--tone);transform:rotate(45deg)}}
+.first-title{grid-column:1;font-weight:700;font-size:var(--t6);line-height:1.05;letter-spacing:.01em;text-transform:uppercase;text-wrap:balance}
+.first-links{margin:0;display:flex;flex-wrap:wrap;gap:4px 24px}
+.welcome-actions{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:12px;& button{width:100%}@media (max-width:640px){grid-auto-flow:row}}
+.privacy-note{font-size:var(--t2);color:var(--muted)}
+.hub-head{grid-template-columns:minmax(0,1fr) auto;column-gap:16px;& .comm-badge{grid-column:2;grid-row:1/span 2;align-self:center;width:140px}@media (max-width:640px){& .comm-badge{width:96px}}}
+.block-figures{display:flex;flex-wrap:wrap;margin:2px 0 4px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);& div{padding:8px 16px 8px 0;margin-right:16px;border-right:1px solid var(--rule);&:last-child{border-right:0;margin-right:0}}
+  & dd{font-size:var(--t7);line-height:1.05;& small{font-size:var(--t3)}}
+  & [data-tone] :is(dt,dd){color:var(--tone)}}
+/* Exam setup figures (Questions · Time limit · Pass) and block figures (Units · Standard · Hard · Exams) on phones: one row
+   from 360 px (no wrapped cell, no empty border). */
+:is(.exam-figures,.block-figures){@media (max-width:640px){flex-wrap:nowrap;& div{flex:0 1 auto;min-width:0;padding-right:10px;margin-right:10px}& dd{font-size:var(--t6);white-space:nowrap;& small{font-size:var(--t2)}}}}
+/* Single-action rule (both layouts): a button that stands alone in a box takes the right column of a
+   two-column grid, the width and place of Next in .navrow (Blocks Mode, Resume, Take exam). */
+.block-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;& >button{grid-column:2;width:100%}}
+.block-actions >[data-weak-block]{grid-column:1;white-space:normal;line-height:1.15}
+/* Phones: the row's halves are too narrow for "Study weak units" on one line, so that button takes the width of its label and Mode the rest; on a screen under 360 px the label can wrap. */
+@media (max-width:640px){.block-actions:has(>[data-weak-block]){grid-template-columns:minmax(0,max-content) minmax(96px,1fr)}}
+.readiness{display:grid;gap:8px;& p{margin:0}}
+.readiness-figures{margin:0;border-top:0}
+.readiness-next .label{margin-right:8px}
+.practice-section{border-style:dashed}
+.resume-panel{grid-template-columns:1fr 1fr;column-gap:10px;align-items:center;& >#resume{grid-column:2;width:100%}@media (max-width:640px){& >div{grid-column:1/-1}}}
+/* For Review: labelled groups, two columns on desktop and two rows on phones; equal buttons,
+   two per row on phones. */
+.review-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;@media (max-width:640px){grid-template-columns:1fr}}
+.review-group{display:grid;gap:10px;align-content:start;& >.label{margin:0}& >button{width:100%}
+  @media (max-width:640px){grid-template-columns:repeat(2,minmax(0,1fr));& >.label{grid-column:1/-1}}}
+/* Mode hub: three tiles, then the Exam entry (violet). */
+.type-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:10px;
+  & .card{min-height:112px;padding:14px 16px;gap:4px;border-color:var(--tone);border-left-width:4px;& >strong{color:var(--tone)}
+    @media (hover:hover){&:hover:not(:disabled){background:var(--tone-soft)}}}
+  & [data-study="glossary"]{--tone:var(--scholar);--tone-soft:var(--scholar-soft);--tone-ink:var(--scholar-ink)}
+  @media (max-width:640px){grid-template-columns:repeat(2,minmax(0,1fr));& [data-study="glossary"]{grid-column:1/-1}& .card{min-height:96px;padding:12px}}}
+.exam-divider{display:flex;align-items:center;gap:12px;color:var(--muted);font:600 var(--t2)/1 var(--f-display);letter-spacing:.12em;text-transform:uppercase;&::before,&::after{content:"";flex:1;border-top:1px solid var(--rule)}}
+.exam-entry{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:12px 10px;padding:16px 18px;cursor:default;& h2{color:var(--violet);font-size:var(--t5);letter-spacing:.02em}& >button{grid-column:2;width:100%}@media (max-width:640px){padding:14px;& >.exam-entry-text{grid-column:1/-1}}}
+.exam-entry-text{display:grid;gap:4px;min-width:0}
+.exam-entry-sub{color:var(--muted);font-size:var(--t3)}
+/* Study top row: End Session | status tag | mode control */
+.study-top{display:grid;grid-template-columns:minmax(max-content,1fr) minmax(0,auto) minmax(max-content,1fr);align-items:center;gap:8px;& >.study-end{justify-self:start}& .meta{justify-self:end;display:flex;gap:8px}& .tag{justify-self:center}
+  @media (max-width:640px){& button{min-height:44px;font-size:var(--t3)}}}
+.study-mode:disabled{opacity:1;cursor:default}
+/* Question sheet */
+.q-sheet{gap:16px}
+.question-focus{display:grid;gap:12px;background:var(--sheet);border-bottom:1px solid var(--rule);margin:-18px -20px 0;padding:14px 20px;border-radius:var(--r3) var(--r3) 0 0;@media (max-width:640px){gap:8px;margin:-14px -13px 0;padding:10px 13px 12px}}
+/* Only a question sheet pins its header; the Scholar guided question never does (its task label covered the controls). */
+/* Pinned question: at most 28% of the window high (a longer one scrolls inside), so the answers stay in view; on a
+   window 560 px high or less the pin is off, as the bar would cover most of the answers. */
+html[data-pin-question="true"]:not([data-exam="live"]) .q-sheet > .question-focus{position:sticky;top:var(--header-cover);z-index:3;max-height:28vh;overflow-y:auto;overscroll-behavior:contain;
+  @media (max-height:560px){position:static;max-height:none;overflow-y:visible}}
+.question-heading{display:flex;gap:12px;align-items:baseline;justify-content:space-between;flex-wrap:wrap;@media (max-width:640px){flex-wrap:nowrap;align-items:center}}
+.qnum{font-size:var(--t7);font-weight:700;line-height:1;& small{font-size:var(--t3);color:var(--muted);font-weight:500}@media (max-width:640px){font-size:var(--t6)}}
+.unit-label,.flash-unit{font-weight:600;font-size:var(--t2);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.stem{font-family:var(--f-body);text-wrap:pretty;font-size:var(--t5);line-height:1.4;font-weight:600;text-transform:none;letter-spacing:0;scroll-margin-top:calc(var(--header-cover) + 12px);@media (max-width:640px){font-size:var(--t4);line-height:1.35}}
+.track{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;& .clock{font-size:var(--t2);line-height:1;min-width:2.6em}}
+.track-body{display:grid;gap:4px;padding-top:3px}
+.track-bar{position:relative;height:6px;border-radius:3px;background:var(--rule)}
+.track-fill{position:absolute;inset:0 auto 0 0;border-radius:3px;background:var(--blue);transition:width .2s linear}
+.tick{position:absolute;top:-2px;width:1.5px;height:10px;background:var(--ink);transform:translateX(-50%)}
+.marks{position:relative;height:14px;& span{position:absolute;top:0;transform:translateX(-50%);font-size:var(--t1);line-height:14px;font-weight:700;opacity:.6;transition:opacity .2s;&.hit{opacity:1}}
+  & .mk-terms{letter-spacing:.08em;text-transform:uppercase;color:var(--good)}& .mk-x{color:var(--bad)}& .mk-ok{color:var(--good)}}
+.excerpt{display:grid;gap:14px;overflow-wrap:anywhere;& figure{display:grid;gap:6px;&+figure{padding-top:14px;border-top:1px solid var(--rule)}}& blockquote{line-height:1.4;display:grid;gap:4px;& ul{margin:0;padding-left:1.15em;display:grid;gap:2px;& ul{margin-top:2px;list-style:circle}}}& figcaption{font-size:var(--t2);color:var(--muted);letter-spacing:.03em}}
+.correction-note{font-size:var(--t2);color:var(--muted)}
+section.source-excerpt{color:var(--muted);font-size:var(--t3);border:1px solid var(--rule);border-radius:var(--r2);padding:12px 14px}
+/* Flash cards */
+.flash-study{display:grid;gap:16px;& :is(.card-back .drop,.card-back .flag-btn:not(.save-btn),#card-open-gloss,#card-open-scholar){transition:opacity .18s ease-out}&.is-flipping :is(.card-back .drop,.card-back .flag-btn:not(.save-btn),#card-open-gloss,#card-open-scholar){opacity:0;pointer-events:none}}
+.flash-card{position:relative;width:100%;min-height:15rem;display:grid;grid-template-rows:auto 1fr auto;align-content:stretch;justify-content:stretch;gap:12px;text-align:left;padding:24px;border:2px solid var(--control);border-radius:var(--r3);background:var(--sheet);font:inherit;letter-spacing:0;text-transform:none;white-space:normal;color:var(--ink);transform:perspective(1200px) rotateY(0);transition:transform .18s ease-out;
+  &.flip-out{transform:perspective(1200px) rotateY(90deg);transition-timing-function:ease-in}&.flip-in{transform:perspective(1200px) rotateY(-90deg);transition:none}
+  &[data-side="definition"] .flash-content{font-weight:500;font-size:var(--t5);line-height:1.4;text-transform:none}}
+.flash-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;min-width:0}
+/* In Missed: the card is in Missed Questions. Beside the unit on the card and the question heading. */
+.flash-meta{display:flex;flex-wrap:wrap;justify-content:end;align-items:center;gap:6px 10px;min-width:0}
+.unit-label.with-tag{display:inline-flex;align-items:center;gap:10px}
+/* The unit text and the tag are trimmed to their
+   capitals (text-box), so centring the two boxes puts the pill midpoint on the unit capitals' midpoint, and equal 6 px
+   padding centres the tag's capitals in its pill. The label-line lift (translate -.09em) does not apply here.
+   Browsers without text-box (Firefox) keep box centring, within about 1 px. */
+.unit-label>.in-missed{flex:none;padding:6px 9px;translate:none;text-box:trim-both cap alphabetic}
+.unit-label.with-tag>.unit-text{text-box:trim-both cap alphabetic}
+.flash-content{align-self:center;font-weight:700;font-size:var(--t8);line-height:1.05;text-transform:uppercase;overflow-wrap:anywhere;@media (max-width:640px){font-size:var(--t7)}}
+.flash-affordance{color:var(--muted);& .on-touch{display:none}@media (hover:none) and (pointer:coarse){& .on-touch{display:inline}& .on-pointer{display:none}}}
+.flash-cue{&:empty{display:none}&:not(:empty){padding:12px 14px;border-radius:var(--r2);background:var(--paper);border-left:4px solid var(--ink)}& p{margin:2px 0 0}}
+.flash-message:empty{display:none}
+.card-back{display:grid;gap:10px}
+/* Card sets head: Saved + Card sets stay in col 1 while Manage sets spans rows 1-2 in col 2 (no blank top row). */
+.card-set-pick{& .step-head{& .num{grid-column:1}& >button{grid-row:1/span 2;align-self:center}}& .card.row .tag{translate:none}}
+/* Saved sets by block: the block filter and one heading per block in a set's card list. */
+.sets-block{margin-bottom:12px}.sets-filter .sets-block{margin:0}
+.set-block{margin:12px 0 4px}
+.set-cards{& summary{color:var(--blue);font-weight:600}& ul{list-style:none;margin:0;padding:0;max-height:300px;overflow:auto}& li{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;border-top:1px solid var(--rule);& >span{min-width:0;overflow-wrap:anywhere}}}
+/* Results */
+.results-nav,.review-toolbar{margin-top:4px;@media (max-width:640px){flex-wrap:nowrap;& >button{min-width:0;padding:0 10px;font-size:var(--t3)}}}
+/* Blocks is now the only exit, and the
+   tool-row rule moves a lone button right; here it stays left, where it sat beside Latest session results. */
+.review-exit{margin-top:-8px;& >button:only-child{margin-left:0}}
+/* Glossary screen */
+.gloss-tools{display:grid;grid-template-columns:1fr;gap:10px 14px;align-items:start;& :is(input,select){min-height:48px}}
+.unit-chips{border:0;margin:0;padding:0;min-width:0;& legend{padding:0;margin-bottom:6px}& .chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:6px}
+  & label{position:relative;min-height:44px;display:grid;place-items:center;border:2px solid var(--control);border-radius:var(--r2);background:var(--sheet);font:700 var(--t3)/1 var(--f-display);letter-spacing:.06em;text-transform:uppercase;cursor:pointer;
+    &:has(input:checked){border-color:var(--tone);background:var(--tone-soft);color:var(--tone)}&:has(input:focus-visible){outline:3px solid var(--focus);outline-offset:2px}}
+  & input{position:absolute;opacity:0;pointer-events:none}}
+.az{display:flex;flex-wrap:wrap;gap:2px 6px;& a{font:700 var(--t3)/1 var(--f-display);min-width:38px;min-height:44px;display:inline-grid;place-items:center;text-decoration:none}}
+.gloss-list{display:grid;gap:14px}
+.gloss-letter{& h2{font-size:var(--t5);color:var(--muted);margin-bottom:6px;scroll-margin-top:calc(var(--header-cover) + 12px)}& ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}& .card{padding:10px 14px;& >strong{font-size:var(--t4);text-transform:none;letter-spacing:0}& >span{font-size:var(--t2)}}}
+.gloss-unit h2{display:flex;align-items:center;gap:8px;color:var(--ink)}
+.gloss-short{font-size:var(--t4)}
+.gloss-scholar{justify-content:flex-end}
+/* Exam: setup, live screen, submit check, results. Violet is the exam's tone; blue stays "your answer". */
+.exam-form{display:grid;gap:8px}
+.form-status{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px;& li{display:flex;align-items:center;gap:8px;font-size:var(--t3)}}
+.exam-rules{margin:0;padding-left:1.2em;display:grid;gap:4px;font-size:var(--t3)}
+.exam-last,.exam-note{font-size:var(--t3)}
+.exam-top{position:sticky;top:var(--header-height);z-index:4;padding:8px 10px;border-radius:var(--r3);border:1px solid var(--rule);border-left:4px solid var(--violet);background:var(--sheet);& .exam-clock-cell{justify-self:start}& >button{justify-self:end}@media (max-width:640px){padding:6px 8px}}
+.exam-clock{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border:2px solid transparent;border-radius:var(--r2);background:var(--violet-soft);color:var(--violet);font:600 var(--t4)/1 var(--f-display);letter-spacing:.04em;&.low{background:var(--bad-soft);color:var(--bad)}}
+.exam-ledger{gap:10px;& .legend{& .answered{background:var(--violet)}& .blank{background:var(--sheet);border:1px solid var(--rule)}& .now{background:transparent;box-shadow:inset 0 0 0 2px var(--violet)}
+  & .flagged{position:relative;width:0;height:0;border-style:solid;border-width:0 10px 10px 0;border-color:transparent var(--ink) transparent transparent;border-radius:0;background:none}}@media (max-width:640px){& .legend{display:flex;gap:10px}}}
+.exam-time{height:6px;border-radius:3px;background:var(--violet-soft);overflow:hidden;& i{display:block;height:100%;background:var(--violet);transition:width .2s linear}}
+.exam-nav{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:6px;@media (max-width:640px){grid-template-columns:repeat(6,minmax(0,1fr))}}
+.exam-cell{position:relative;min-height:44px;padding:0;border:2px solid var(--control);border-radius:var(--r2);background:var(--sheet);color:var(--ink);font-size:var(--t3);letter-spacing:0;&.answered{background:var(--violet);border-color:var(--violet);color:var(--blue-ink)}
+  &.flagged::after{content:"";position:absolute;top:-1px;right:-1px;border-style:solid;border-width:0 12px 12px 0;border-color:transparent var(--ink) transparent transparent;border-top-right-radius:6px}&.now{z-index:1;box-shadow:0 0 0 2px var(--sheet),0 0 0 4px var(--violet)}}
+.exam-flag-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.exam-flag{gap:8px;& .flag-ico{width:18px;height:18px}&[aria-pressed="true"]{border-color:var(--ink);color:var(--ink)}}
+.exam-tools{align-items:center;justify-content:flex-start;& >button:only-child{margin-left:0}}
+.submit-figures{margin-top:4px}
+.jump-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.jump-list{display:flex;flex-wrap:wrap;gap:8px}
+.exam-jump{display:inline-grid;place-items:center;min-height:44px;min-width:44px;padding:0 6px;border:2px solid var(--control);border-radius:var(--r2);text-decoration:none;font:700 var(--t3)/1 var(--f-display);color:var(--violet);&:hover{border-color:var(--violet)}}
+.exam-verdict{gap:8px}
+.verdict-row{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.verdict-score{font-weight:700;font-size:var(--t8);line-height:1}
+.verdict-tag{font-size:var(--t4);padding:6px 14px}
+.exam-changes{& dd:is(.correct-label,.incorrect-label){font-weight:700}@media (max-width:640px){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px;& >div{border:0;padding:0}}}
+.exam-bars{grid-template-columns:fit-content(46%) minmax(3rem,1fr) 2.75rem 2.75rem;& .barrow .b{overflow:visible;& i{background:var(--violet)}}@media (max-width:640px){& .bar-name{flex-wrap:wrap}& .tag{flex-basis:100%;max-width:max-content;margin-left:0}}}
+.study-tick{position:absolute;top:-3px;width:3px;height:16px;border-radius:1px;background:var(--ink);transform:translateX(-50%)}
+.bar-head .label{font-size:var(--t1);letter-spacing:.08em;text-align:right}
+.bar-key{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:var(--t1);color:var(--muted)}
+.key-exam{display:inline-block;width:12px;height:8px;border-radius:2px;background:var(--violet)}
+.key-study{display:inline-block;width:3px;height:12px;border-radius:1px;background:var(--ink);margin-left:8px}
+.exam-chart{display:grid;gap:4px}
+.exam-plot{position:relative;height:140px;display:flex;align-items:flex-end;gap:6px;border-bottom:1px solid var(--rule);padding-right:36px}
+.exam-col{flex:1 1 0;max-width:40px;border-radius:var(--r1) var(--r1) 0 0;min-height:2px;&.pass{background:var(--good)}&.fail{background:var(--bad)}&.current{box-shadow:0 0 0 2px var(--sheet),0 0 0 4px var(--violet)}}
+.pass-line{position:absolute;left:0;right:0;border-top:2px dashed var(--muted);pointer-events:none;& span{position:absolute;right:0;top:-.75rem;font:600 var(--t1)/1 var(--f-display);color:var(--muted);background:var(--sheet);padding:2px 0 2px 4px}}
+.exam-axis{display:flex;gap:6px;padding-right:36px;& span{flex:1 1 0;max-width:40px;text-align:center;font:600 var(--t1)/1 var(--f-display);color:var(--muted)}}
+.exam-history-list>div{font-size:var(--t3)}
+.review-filter .seg{max-width:100%;overflow-x:auto;& label{min-width:0;padding:0 10px;font-size:var(--t3)}@media (max-width:640px){width:100%;& label{flex:1 1 auto;padding:0 4px;font-size:var(--t2);letter-spacing:.02em}}}
+.review-status{display:none}
+.exam-item[open] .review-compact-stem{display:none}
+.exam-item[open] .review-status{display:flex;gap:6px;align-items:center;flex-wrap:wrap;min-width:0}
+/* An open exam row matches a Quiz review item: 16 px under the header, 10 px between blocks, question at the review-item size.
+   Margins, not gap: a details element's content does not take the grid gap. */
+.exam-item .review-question{font-size:var(--t4);line-height:1.4}
+}

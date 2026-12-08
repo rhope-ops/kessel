@@ -1,0 +1,66 @@
+@layer utilities{
+/* Figures line up everywhere: a later layer than every font: shorthand, which would reset this to normal. */
+:where(*,*::before,*::after){font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+.skip{position:absolute;left:-999px;top:0;&:focus{left:16px;top:8px;z-index:20;background:var(--sheet);padding:10px 14px}}
+.sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:-1px;padding:0;border:0}
+/* A score shown as 100% (2.13.0; the owner, 2026-11-24): a prismatic shine on the digits, the one exception to the
+   flat-fill rule. In the utilities layer, so a screen rule that sets a text colour (the exam axis) cannot hide it.
+   Every colour of each gradient has 4.5:1 or more on the paper and the sheet of its theme. Motion stops for reduced
+   motion, where the still text shows the whole spectrum; forced colours show the plain text. */
+.perfect{--prism:#B0124F,#B23A00,#7A5C00,#1F6B2C,#00666F,#1F4FB0,#6A2FA0,#B0124F;background:linear-gradient(100deg,var(--prism)) 0 0/300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:prism 6s linear infinite;
+  :root[data-theme="dark"] &{--prism:#FF8FB8,#FFB070,#F2D36B,#8FE3A0,#7FE0E6,#9DB8FF,#CDA2FF,#FF8FB8}
+  @media (prefers-color-scheme:dark){:root:not([data-theme]) &{--prism:#FF8FB8,#FFB070,#F2D36B,#8FE3A0,#7FE0E6,#9DB8FF,#CDA2FF,#FF8FB8}}
+  @media (prefers-reduced-motion:reduce){animation:none;background-size:100% 100%}}
+@keyframes prism{to{background-position:300% 0}}
+/* Forced colors (Windows contrast themes): the OS replaces every color and drops shadows, so states that were a
+   fill, tint or shadow get system colors and a shape. One meaning per color: Highlight = selected or current;
+   CanvasText solid = done, correct, passed or elapsed; thick CanvasText outline, hollow = missed or failed;
+   GrayText = not yet, queued for retry, or a track outline; Mark = warning; a corner notch = flagged. */
+@media (forced-colors:active){
+.mark-tile{fill:Canvas;stroke:CanvasText;stroke-width:20}.mark-eps{fill:CanvasText;stroke:CanvasText}
+.mark-halo,.mark-halo-arc,.mark-compass,.mark-compass-arc,.mark-letter-halo{display:none}
+.comm-badge{background:CanvasText}
+/* Text on a system-color fill: no backplate (the OS paints Canvas behind text otherwise). */
+:is(.seg label:has(input:checked),.item.picked .letter,.exam-cell.answered,.exam-clock.low){forced-color-adjust:none}
+[data-screen-link]{border-color:Canvas;&[aria-current="page"]{color:Highlight;border-color:Highlight}}
+.knob{background:GrayText;& svg{stroke:Canvas}}
+.perfect{background:none;color:CanvasText}
+.sw-input:checked+.track-sw{border-color:Highlight;& .knob{background:Highlight}}
+.card:has(input:checked){border-color:Highlight;& >strong{color:Highlight;&::after{content:" \2713"/""}}}
+.seg label:has(input:checked){background:Highlight;color:HighlightText;&.pool-fit{background:Mark;color:MarkText}}
+.item.picked{border-color:Highlight;& .letter{background:Highlight;border-color:Highlight;color:HighlightText}& .feedback-label{color:Highlight}}
+:is(.cell,.legend i:not(.flagged)){background:Canvas;border:1px solid GrayText;opacity:1}
+:is(.cell,.legend i).ok{background:CanvasText;border-color:CanvasText}
+:is(.cell,.legend i).miss{border:2px solid CanvasText}
+:is(.cell,.legend i).retry{background:GrayText;border-color:GrayText}
+.cell.now{outline:2px solid Highlight;outline-offset:1px}
+:is(.cell.now:not(.ok):not(.miss):not(.retry),.ledger .legend .now){background:Highlight;border-color:Highlight}
+.exam-cell.answered,.exam-ledger .legend .answered{background:CanvasText;border-color:CanvasText;color:Canvas}
+.exam-cell.now{outline:3px solid Highlight;outline-offset:2px;&:focus-visible{outline-style:double;outline-width:7px}}
+.exam-ledger .legend .now{border:2px solid Highlight}
+:is(.exam-cell.flagged::after,.exam-ledger .legend .flagged){forced-color-adjust:none;border-color:transparent CanvasText transparent transparent;background:none}
+.exam-cell.answered.flagged::after{border-color:transparent Canvas transparent transparent}
+.exam-clock.low{background:Mark;border-color:Mark;color:MarkText}
+:is(.track-bar,.barrow .b,.exam-time){background:Canvas;outline:1px solid GrayText}
+:is(.track-fill,.barrow .b i,.exam-time i,.key-exam,.exam-col.pass){background:CanvasText}
+:is(.tick,.study-tick,.key-study){background:CanvasText;outline:1px solid Canvas}
+.exam-col.fail{background:Canvas;border:2px solid CanvasText;border-bottom:0}
+.exam-col.current{outline:2px solid Highlight;outline-offset:2px}
+.stats{background:CanvasText;border-color:CanvasText}
+.context-link{border-color:Highlight}
+/* Chromium does not force SVG fill and stroke: every picture paint is a system color here. Shape bodies take Canvas, so
+   their inner lines show; label halos take the color behind them. */
+.pic{& :is(.pic-shape,.pic-line,.pic-link line){stroke:CanvasText}& .pic-shape{fill:Canvas}& .pic-port{fill:CanvasText}& .pic-trunk .pic-trunk-core{stroke:Canvas}
+  & :is(.pic-label,.pic-mono,.pic-group-label){fill:CanvasText;stroke:Canvas}& .is-on .pic-port{fill:Highlight}& .is-on .pic-mono{stroke:Highlight}
+  & .pic-group rect{fill:Canvas;stroke:CanvasText}& .pic-packet rect{fill:Highlight}& .pic-dir{stroke:Highlight}& .pic-packet-text{fill:HighlightText;stroke:none}
+  & .is-on :is(.pic-shape,line,rect){stroke:Highlight}& .is-on .pic-row-bg{fill:Highlight}& .is-on .pic-mono{fill:HighlightText}}
+.pic-parts [aria-pressed="true"]{border-color:Highlight;color:Highlight}
+/* Tap board: the key solid in Highlight, a wrong pick short dashes with gaps three times as long (butt caps, so the gaps
+   stay open at any width), so the result is a shape as well as a hue. Rest dashes have shorter gaps: 4 3 and 6 3, and
+   2 3 on the third VLAN group, where the wrong mark also differs by its wider stroke. */
+.scholar-tap{& [data-tap-state="right"] :is(.pic-shape,line:not(.pic-hit),rect){stroke:Highlight;stroke-dasharray:none}
+  & [data-tap-state="wrong"] :is(.pic-shape,line:not(.pic-hit),rect){stroke:CanvasText;stroke-dasharray:2 6;stroke-linecap:butt}
+  @media (hover:hover){&:not(.is-done) [data-tap]:not([data-tap-state]):hover :is(.pic-shape,line:not(.pic-hit),rect){stroke:Highlight}}}
+}
+}

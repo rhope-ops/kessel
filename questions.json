@@ -1,0 +1,50 @@
+{
+  "schema": 2,
+  "version": "sha256:b4d7efa32aa1371a9b8e9481505e9b0826cbe6e6a1f05b5c120ee4d55ae6a717",
+  "approval": "Authorized testing subset and novice revision; publication separate",
+  "blocks": [
+    {
+      "id": 1,
+      "title": "Career Field Fundamentals",
+      "units": [
+        {
+          "id": 1,
+          "title": "RF Transmission Operations Career Field"
+        },
+        {
+          "id": 2,
+          "title": "Safety and Risk Management"
+        },
+        {
+          "id": 3,
+          "title": "Metric Notation"
+        },
+        {
+          "id": 4,
+          "title": "Basic Electronics"
+        },
+        {
+          "id": 5,
+          "title": "DC Theory and Operations"
+        },
+        {
+          "id": 6,
+          "title": "AC Theory and Operations"
+        }
+      ],
+      "questionCount": 276,
+      "standardCount": 144,
+      "hardCount": 72,
+      "examCount": 60,
+      "examFormOrder": [
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "hardMode": {
+    "status": "approved",
+    "questionCount": 72
+  },
+  "questions": []
+}

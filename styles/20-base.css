@@ -1,0 +1,24 @@
+/* body stays outside the layers: an unlayered host style (an embedding page may wrap the app in
+   a body rule with a white background, black text and a 14px font) beats every layered rule and turned the page white with black text. */
+body{margin:0;padding:0;min-height:100vh;background:var(--paper);color:var(--ink);font:400 var(--t4)/1.55 var(--f-body);overflow-anchor:none;-webkit-text-size-adjust:100%}
+@layer base{
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(var(--header-cover) + 12px);scrollbar-gutter:stable}
+:is(h1,h2,h3){font-family:var(--f-display);font-weight:700;line-height:1.05;letter-spacing:.01em;text-transform:uppercase;text-wrap:balance;margin:0}
+h1{font-size:var(--t8);@media (max-width:640px){font-size:var(--t7)}}
+h2{font-size:var(--t6)}
+h3{font-size:var(--t5)}
+p,dl,figure,blockquote{margin:0}
+/* Running text: at most 65 characters a line. Labels, buttons, tags and figures keep the display face. */
+p{max-width:65ch}
+:is(dt,dd,legend,.label,.unit-label,header strong,.card>strong,.stat strong,.first-title){font-family:var(--f-display)}
+dt{font-weight:600;font-size:var(--t1);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+dd{margin:0;font-weight:700;line-height:1;& small{font-size:var(--t2);color:var(--muted);font-weight:600}}
+a{color:var(--blue)}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{padding:0;font-weight:600;margin-bottom:8px}
+mark{background:var(--good-soft);color:var(--good);border-radius:var(--r1);padding:0 .15em;margin:0 -.15em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+main:focus-visible{outline:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+}
