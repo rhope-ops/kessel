@@ -17,15 +17,15 @@ import { previewIntervals, rateCard, resetSrs, getCardState } from '../srs.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
-test('site config targets kessel.pages.dev with valid beaconToken shape', () => {
+test('site config targets kesseler.pages.dev with valid beaconToken shape', () => {
   const cfg = loadSiteConfig(path.join(ROOT, 'config/site.json'));
-  assert.equal(cfg.siteHost, 'kessel.pages.dev');
+  assert.equal(cfg.siteHost, 'kesseler.pages.dev');
   assert.equal(cfg.siteRepo, 'rhope-ops/kessel');
   assert.match(cfg.beaconToken, /^([0-9a-f]{32})?$/);
 });
 
-test('APP settings use Kessel branding and kessel: storage prefix', () => {
-  assert.equal(APP.name, 'Kessel');
+test('APP settings use Kesseler branding and kessel: storage prefix', () => {
+  assert.equal(APP.name, 'Kesseler');
   assert.equal(APP.storagePrefix, 'kessel:');
   assert.equal(FEATURES.hard, true);
   assert.equal(FEATURES.examForms, true);
