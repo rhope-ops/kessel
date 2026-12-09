@@ -196,18 +196,37 @@ function openDiagnosticsDialog() {
 function openSettingsDialog() {
   const dark = document.documentElement.dataset.theme === 'dark';
   const body = `
-    <div class="settings-dialog-list">
-      <label class="menu-toggle" for="settings-dark"><span>Dark theme</span><input type="checkbox" id="settings-dark" role="switch" class="sw-input"${dark ? ' checked' : ''}><span class="track-sw" aria-hidden="true"><span class="knob"></span></span></label>
-      <label class="menu-toggle" for="settings-pin-question"><span>Pin question while scrolling</span><input type="checkbox" id="settings-pin-question" role="switch" class="sw-input"${shared.pinQuestion ? ' checked' : ''}><span class="track-sw" aria-hidden="true"><span class="knob"></span></span></label>
-    </div>
-    <p id="offline-status" class="menu-status muted" role="status"></p>
-    <div class="settings-dialog-actions">
-      <button type="button" id="dlg-tutorial">Replay onboarding tutorial</button>
-      <button type="button" id="dlg-help">How to use</button>
-      <button type="button" id="dlg-reviews">Diagnostics</button>
-      <button type="button" id="offline-fill">Download all for offline</button>
-      <a id="refresh-app" class="menu-link" href="./refresh.html">Refresh app files</a>
-      <button type="button" id="dlg-reset" class="danger">Delete Local Data</button>
+    <div class="settings-modal">
+      <section class="settings-group" aria-label="Preferences">
+        <p class="label">Preferences</p>
+        <label class="settings-switch-row" for="settings-dark">
+          <span class="settings-switch-label">Dark theme</span>
+          <input type="checkbox" id="settings-dark" role="switch" class="sw-input"${dark ? ' checked' : ''}>
+          <span class="track-sw" aria-hidden="true"><span class="knob"></span></span>
+        </label>
+        <label class="settings-switch-row" for="settings-pin-question">
+          <span class="settings-switch-label">Pin question while scrolling</span>
+          <input type="checkbox" id="settings-pin-question" role="switch" class="sw-input"${shared.pinQuestion ? ' checked' : ''}>
+          <span class="track-sw" aria-hidden="true"><span class="knob"></span></span>
+        </label>
+      </section>
+      <section class="settings-group" aria-label="Tools and offline">
+        <p class="label">Tools &amp; Offline</p>
+        <div class="settings-btn-grid">
+          <button type="button" class="small" id="dlg-tutorial">Replay tutorial</button>
+          <button type="button" class="small" id="dlg-help">How to use</button>
+          <button type="button" class="small" id="dlg-reviews">Diagnostics</button>
+          <a id="refresh-app" class="settings-link-btn" href="./refresh.html">Refresh app</a>
+        </div>
+        <div class="settings-offline-row">
+          <p id="offline-status" class="muted settings-offline-text" role="status">Checking offline copy…</p>
+          <button type="button" class="small" id="offline-fill">Download all</button>
+        </div>
+      </section>
+      <section class="settings-group settings-danger-zone" aria-label="Local data">
+        <p class="muted settings-danger-note">Progress, flags, and SRS history stay on this device.</p>
+        <button type="button" id="dlg-reset" class="small danger">Delete local data</button>
+      </section>
     </div>`;
   showDialog('Settings', body, () => {
     requestOfflineStatus();
