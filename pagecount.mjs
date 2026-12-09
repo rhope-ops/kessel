@@ -18,7 +18,7 @@ export const PAGECOUNT_CONFIG = Object.freeze({
   siteHost: 'kesseler.pages.dev',
   sitePath: '/',
   beaconUrl: 'https://static.cloudflareinsights.com/beacon.min.js',
-  beaconToken: '',
+  beaconToken: '260e888c9dcb42c29db761e559c6a528',
 });
 
 // True when this address is the public Site and a beaconToken is configured.

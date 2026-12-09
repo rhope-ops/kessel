@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "siteUrl": "https://kesseler.pages.dev/",
   "siteHost": "kesseler.pages.dev",
   "sitePath": "/",
-  "beaconToken": "",
+  "beaconToken": "260e888c9dcb42c29db761e559c6a528",
   "siteRepo": "rhope-ops/kessel",
   "selfReferentialIds": []
 }

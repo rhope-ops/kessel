@@ -142,9 +142,12 @@ test('built Block 1 bank, excerpts, glossary, Scholar, and psychometrics pass in
   }
   const s1 = JSON.parse(fs.readFileSync(path.join(ROOT, 'scholar-B1.json'), 'utf8'));
   const sIdx = JSON.parse(fs.readFileSync(path.join(ROOT, 'scholar.json'), 'utf8'));
-  const { restoreScholar } = await import('../scholar-data.mjs');
+  const { restoreScholar, addScholarBlock } = await import('../scholar-data.mjs');
   const restored = restoreScholar(sIdx);
   assert.ok(restored, 'scholar.json must pass restoreScholar()');
+  const merged = addScholarBlock(restored, s1);
+  assert.ok(merged, 'scholar-B1.json must pass addScholarBlock()');
+  assert.equal(Object.keys(merged.blocks['1']).length, 6, 'All 6 Block 1 units must load in Scholar');
   const items = Object.values(s1.units).flat();
   assert.ok(items.length >= 30, `Expected >=30 Scholar items, got ${items.length}`);
   for (const item of items) {
