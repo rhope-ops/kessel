@@ -121,7 +121,7 @@
             "packets": [
               {
                 "on": "l1",
-                "at": 0.35,
+                "at": 0.25,
                 "label": "Rules",
                 "toward": "core"
               }
@@ -141,7 +141,7 @@
             "packets": [
               {
                 "on": "l1",
-                "at": 0.78,
+                "at": 0.48,
                 "label": "Rules",
                 "toward": "core"
               }
@@ -483,7 +483,7 @@
             {
               "id": "p2",
               "type": "stack",
-              "x": 145,
+              "x": 155,
               "y": 65,
               "w": 110,
               "label": "Part II (Unit)",
@@ -541,7 +541,7 @@
             "packets": [
               {
                 "on": "l1",
-                "at": 0.35,
+                "at": 0.28,
                 "label": "Standards",
                 "toward": "p2"
               }
@@ -557,7 +557,7 @@
             "packets": [
               {
                 "on": "l1",
-                "at": 0.78,
+                "at": 0.55,
                 "label": "Standards",
                 "toward": "p2"
               }
@@ -2694,7 +2694,7 @@
             "packets": [
               {
                 "on": "l1",
-                "at": 0.35,
+                "at": 0.25,
                 "label": "4000",
                 "toward": "sci"
               }
@@ -2710,7 +2710,7 @@
             "packets": [
               {
                 "on": "l1",
-                "at": 0.78,
+                "at": 0.48,
                 "label": "4000",
                 "toward": "sci"
               }
@@ -7676,7 +7676,7 @@
             "packets": [
               {
                 "on": "l3",
-                "at": 0.65,
+                "at": 0.25,
                 "label": "Effective",
                 "toward": "calc"
               }

@@ -351,6 +351,16 @@ header .screens button[data-tone="violet"][aria-current="page"]:hover {
   justify-content: space-between;
 }
 
+/* Scholar & link-button wrapping (prevents mobile clipping/overflow on long term names) */
+.link-button,
+.scholar-related button,
+.scholar-todo button {
+  white-space: normal;
+  text-align: left;
+  height: auto;
+  overflow-wrap: anywhere;
+}
+
 /* SVG camera pan polish */
 .picture-stage svg {
   touch-action: pan-x pan-y;

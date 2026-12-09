@@ -887,6 +887,15 @@ header .screens button[data-tone="violet"][aria-current="page"]:hover {
   justify-content: space-between;
 }
 
+.link-button,
+.scholar-related button,
+.scholar-todo button {
+  white-space: normal;
+  text-align: left;
+  height: auto;
+  overflow-wrap: anywhere;
+}
+
 .picture-stage svg {
   touch-action: pan-x pan-y;
 }
