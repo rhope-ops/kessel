@@ -15,7 +15,7 @@
  * - beaconToken: the Site's token (32 hex characters), from the Cloudflare dashboard (Web Analytics, "Manage site").
  */
 export const PAGECOUNT_CONFIG = Object.freeze({
-  siteHost: 'kessel.pages.dev',
+  siteHost: 'kesseler.pages.dev',
   sitePath: '/',
   beaconUrl: 'https://static.cloudflareinsights.com/beacon.min.js',
   beaconToken: '',

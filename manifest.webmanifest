@@ -1,6 +1,6 @@
 {
-  "name": "Kessel",
-  "short_name": "Kessel",
+  "name": "Kesseler",
+  "short_name": "Kesseler",
   "description": "Device-local RF Transmission Operations practice, Scholar lessons, Glossary, Flashcards, SRS Drill, and Exams.",
   "start_url": "./",
   "scope": "./",

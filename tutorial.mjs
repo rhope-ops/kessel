@@ -11,8 +11,8 @@ export const TUTORIAL_CARDS = Object.freeze([
   {
     id: 'welcome',
     tone: 'blue',
-    title: 'Welcome to Kessel',
-    summary: 'Kessel helps you master RF Transmission Operations with original practice questions, animated Scholar lessons, Glossary, Flashcards, SRS Drill, and timed Exams.',
+    title: 'Welcome to Kesseler',
+    summary: 'Kesseler helps you master RF Transmission Operations with original practice questions, animated Scholar lessons, Glossary, Flashcards, SRS Drill, and timed Exams.',
     points: [
       'Use the four top tabs — Home, Practice, Learn, and Exam — to jump anywhere in one click.',
       'Switch between light and dark themes anytime from the sun/moon button in the header.',

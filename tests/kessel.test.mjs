@@ -39,7 +39,7 @@ test('dynamic block discovery finds Block 1', () => {
 
 test('index.html has 4-pillar nav, 1-click theme toggle, Settings button, PWA links, and zero ICF branding', () => {
   const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
-  assert.match(html, /<title>Kessel<\/title>/);
+  assert.match(html, /<title>Kesseler<\/title>/);
   assert.match(html, /data-screen-link="blocks"[^>]*>Home</);
   assert.match(html, /data-screen-link="units"[^>]*>Practice</);
   assert.match(html, /data-screen-link="learn"[^>]*>Learn</);
@@ -52,7 +52,7 @@ test('index.html has 4-pillar nav, 1-click theme toggle, Settings button, PWA li
 
 test('Sofos UI screens render cleanly (Welcome, Practice, Learn, Exam, Quiz Setup, SRS Drill, Flagged, Missed, Tutorial)', () => {
   const block = { id: 1, title: 'Career Field Fundamentals', units: [{ id: 1, title: 'Career Field' }] };
-  assert.match(welcomeHtml({ nickname: '', open: false }), /<h1>Kessel<\/h1>/);
+  assert.match(welcomeHtml({ nickname: '', open: false }), /<h1>Kesseler<\/h1>/);
   assert.match(studyHubHtml({ block, missedCount: 2, flaggedCount: 1 }), /SRS Drill/);
   assert.match(learnHubHtml({ block, scholar: true, glossaryCount: 50 }), /Open Scholar/);
   assert.match(examHubHtml({ block, examSetup: '<div>Exam</div>', hasExamResults: true }), /Last exam results/);

@@ -590,23 +590,22 @@ html[data-theme="dark"] .theme-toggle .ico-moon {
   display: block;
 }
 
-header .screens button,
-header .screens button:hover:not([aria-disabled="true"]),
-header .screens button[aria-current="page"],
-header .screens button[aria-current="page"]:hover {
-  border-bottom-color: transparent;
-}
-
-header .screens button[data-tone="blue"][aria-current="page"] {
+header .screens button[data-tone="blue"][aria-current="page"],
+header .screens button[data-tone="blue"][aria-current="page"]:hover {
   color: var(--blue);
+  border-bottom-color: var(--blue);
 }
 
-header .screens button[data-tone="scholar"][aria-current="page"] {
+header .screens button[data-tone="scholar"][aria-current="page"],
+header .screens button[data-tone="scholar"][aria-current="page"]:hover {
   color: var(--scholar, #14b8a6);
+  border-bottom-color: var(--scholar, #14b8a6);
 }
 
-header .screens button[data-tone="violet"][aria-current="page"] {
+header .screens button[data-tone="violet"][aria-current="page"],
+header .screens button[data-tone="violet"][aria-current="page"]:hover {
   color: var(--violet, #8b5cf6);
+  border-bottom-color: var(--violet, #8b5cf6);
 }
 
 .rationale,
