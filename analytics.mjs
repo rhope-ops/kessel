@@ -6,7 +6,7 @@
 // Writes: none (pure functions on plain objects; storage.mjs does the saving).
 // Credentials: none.
 import { LABEL } from './settings.mjs';
-// Question pool kinds (Random / Smart). An older save kept Smart Mode as a boolean in icf:smart: true maps to Smart.
+// Question pool kinds (Random / Smart). An older save kept Smart Mode as a boolean in kessel:smart: true maps to Smart.
 export const POOL_KINDS = Object.freeze(['random', 'smart']);
 export const POOL_LABEL = Object.freeze({ random: 'Random', smart: 'Smart' });
 // Return the pool kind to use: the stored kind when valid, else Smart for an old boolean true, else Random.

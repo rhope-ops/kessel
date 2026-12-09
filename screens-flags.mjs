@@ -9,13 +9,15 @@ export function collectFlaggedItems(flags = {}, bank = null, blockId = null) {
   const items = [];
   for (const [key, entry] of Object.entries(flags || {})) {
     if (!entry || typeof entry !== 'object') continue;
-    const q = entry.question ? byId.get(entry.question) : null;
+    const qid = entry.questionId || entry.question || null;
+    const q = qid ? byId.get(qid) : null;
     if (blockId != null && q && q.block !== blockId) continue;
+    const isCard = entry.target === 'card' || Boolean(entry.card);
     items.push({
       key,
       entry,
       question: q,
-      kind: entry.card ? 'card' : 'question',
+      kind: isCard ? 'card' : 'question',
       note: entry.note || '',
       updatedAt: entry.at || entry.updatedAt || '',
     });
@@ -43,9 +45,9 @@ export function flaggedScreenHtml({ items = [], block = null }) {
   }
 
   const rows = items.map(item => {
-    const title = item.question
-      ? item.question.stem
-      : (item.entry.card?.text || item.entry.question || item.key);
+    const title = item.kind === 'card'
+      ? (item.entry.card?.text || item.question?.stem || item.entry.questionId || item.key)
+      : (item.question?.stem || item.entry.questionId || item.entry.question || item.key);
     const meta = item.question
       ? `Block ${item.question.block} · Unit ${(item.question.units || [])[0] ?? 1} · ${item.question.studyMode || 'Standard'}`
       : (item.kind === 'card' ? 'Flashcard' : 'Archived item');

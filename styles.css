@@ -552,11 +552,11 @@ dialog .dialog-head h2{font-size:1.75rem}
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 40px;
-  min-height: 40px;
-  padding: 6px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px;
   border-radius: 10px;
-  border: 1px solid var(--line, rgba(128, 128, 128, 0.25));
+  border: 1px solid var(--rule, rgba(128, 128, 128, 0.25));
   background: transparent;
   color: inherit;
   cursor: pointer;
@@ -575,6 +575,11 @@ dialog .dialog-head h2{font-size:1.75rem}
 [data-theme="dark"] .theme-toggle .ico-moon,
 [data-theme="light"] .theme-toggle .ico-sun {
   display: none;
+}
+
+[data-theme="light"] .theme-toggle .ico-moon,
+[data-theme="dark"] .theme-toggle .ico-sun {
+  display: block;
 }
 
 header .screens button[data-tone="scholar"][aria-current="page"] {
@@ -619,8 +624,18 @@ header .screens button[data-tone="violet"][aria-current="page"] {
 
 .settings-dialog-actions button,
 .settings-dialog-actions a.menu-link {
-  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
   justify-content: center;
+  min-height: 44px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--rule, rgba(128, 128, 128, 0.3));
+  background: var(--control, transparent);
+  color: inherit;
+  text-decoration: none;
+  font: inherit;
+  font-weight: 500;
   text-align: center;
 }
 
@@ -672,7 +687,7 @@ header .screens button[data-tone="violet"][aria-current="page"] {
 
 .srs-answer {
   padding-top: 14px;
-  border-top: 1px solid var(--line, rgba(128, 128, 128, 0.2));
+  border-top: 1px solid var(--rule, rgba(128, 128, 128, 0.2));
   line-height: 1.6;
 }
 
@@ -728,7 +743,7 @@ header .screens button[data-tone="violet"][aria-current="page"] {
   min-height: 56px;
   padding: 10px 12px;
   border-radius: 8px;
-  border: 1px solid var(--line, rgba(128, 128, 128, 0.3));
+  border: 1px solid var(--rule, rgba(128, 128, 128, 0.3));
   background: transparent;
   color: inherit;
   font: inherit;
@@ -775,7 +790,7 @@ header .screens button[data-tone="violet"][aria-current="page"] {
 }
 
 .tutorial-dots .dot.active {
-  background: var(--accent, #3b82f6);
+  background: var(--blue, #3b82f6);
   transform: scale(1.25);
 }
 
@@ -805,9 +820,11 @@ header .screens button[data-tone="violet"][aria-current="page"] {
     width: 100%;
     min-height: 44px;
   }
-  .actions,
-  .navrow {
+  .actions {
     flex-direction: column;
+  }
+  .navrow {
+    grid-template-columns: 1fr;
   }
 }
 

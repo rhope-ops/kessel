@@ -93,7 +93,7 @@ export function cardsSetupHtml({block, library, pickSetId, catalog, units, count
   return `<div class="page-head"><p class="label">${LABEL.Group} ${block.id} · ${escape(block.title)}</p><h1>Flash cards</h1></div>
       ${library.sets.every(set => !cardsInSet(set, catalog, block.id).length) ? `<section class="panel card-set-pick card-set-none"><p class="muted">No saved cards yet. Missed questions and cards you SAVE show up here.</p><button class="small" id="manage-sets">Manage sets</button></section>` : `<section class="panel card-set-pick"><div class="step-head"><span class="num">Saved</span><h2>Card sets</h2><button class="small" id="manage-sets">Manage sets</button></div><div class="setlist" role="radiogroup" aria-label="Saved card sets">${setRows}</div></section>`}
       <section class="panel unit-panel${pickSetId?' is-dimmed':''}"><div class="step-head"><span class="num">${LABEL.Group} ${block.id}</span><h2>${escape(block.title)}</h2></div><fieldset><legend class="sr-only">${LABEL.Sections}</legend>${unitChoices(block,pickSetId?[]:units,'unit',counts)}</fieldset><p id="eligible-count" class="status count" role="status"></p></section>
-      <div class="navrow actions"><button id="back">${backLabel('Mode')}</button><button class="primary" id="units-next">${nextLabel('Study')}</button></div>`;
+      <div class="navrow actions"><button id="back">${backLabel('Practice')}</button><button class="primary" id="units-next">${nextLabel('Study')}</button></div>`;
 }
 
 // Status line under the units: the card count or the saved set in use.
@@ -103,7 +103,7 @@ export function cardCountText({pickName, n}) {
 
 // Exam setup (from the hub's Take exam): the Exam panel, Back to study, Start exam.
 export function examSetupScreenHtml({blockId, examSetup}) {
-  return `<div class="page-head"><p class="label">${LABEL.Group} ${blockId} · Exam</p><h1>Take exam</h1></div>${examSetup}<p id="mode-availability" class="status" role="status"></p><div class="navrow actions"><button id="back">${backLabel('Mode')}</button><button class="primary" data-tone="violet" id="mode-next">${nextLabel('Start exam')}</button></div>`;
+  return `<div class="page-head"><p class="label">${LABEL.Group} ${blockId} · Exam</p><h1>Take exam</h1></div>${examSetup}<p id="mode-availability" class="status" role="status"></p><div class="navrow actions"><button id="back">${backLabel('Practice')}</button><button class="primary" data-tone="violet" id="mode-next">${nextLabel('Start exam')}</button></div>`;
 }
 
 // The line under the mode cards: only Hard can lack questions for these units.

@@ -155,7 +155,7 @@ function sampleByCells(pool, random = Math.random, size = EXAM.size) {
 export const formsFor = (bank, block) => bank?.examForms?.[String(block)] || null;
 // Form order for a block: from loaded examForms, else the compact catalog's examFormOrder.
 const formOrderFor = (bank, block) => formsFor(bank, block)?.order || bank?.blocks?.find(b => b.id === Number(block))?.examFormOrder || null;
-// Cycle state (icf:examCycle, schema 1): per block { cycle, taken: [form names this cycle], counted: [exam ids] }.
+// Cycle state (kessel:examCycle, schema 1): per block { cycle, taken: [form names this cycle], counted: [exam ids] }.
 // counted keeps a submitted exam from counting twice (results are finalized again on every load).
 export const CYCLE_SCHEMA = 1;
 const COUNTED_MAX = 50;

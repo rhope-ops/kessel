@@ -38,16 +38,17 @@ export function renderGlossary() {
   // the entry's card Flag at the far right of the Source row, as on the card back (same flag key and dialog).
   const flagSource=card?shared.bank.questions.find(q=>q.id===card.questionId):null;
   const flag=flagSource?flagButton({id:'flag-card',question:flagSource.id,label:'Flag card',card:true,flagged:Boolean(shared.flags[`${shared.bank.version}/${flagSource.id}/card`])}):'';
-  // Back to the card the entry was opened from (Card N), while that card session is still open.
-  if(shared.glossReturn&&!shared.flashPreview)shared.glossReturn=null;
-  const toCard=shared.glossReturn?`Card ${shared.flashPreview.index+1}`:'';
+  // Back to the card or SRS Drill the entry was opened from.
+  const returnToDrill = shared.glossReturn === 'drill';
+  if (shared.glossReturn && !returnToDrill && !shared.flashPreview) shared.glossReturn = null;
+  const toCard = returnToDrill ? 'SRS Drill' : shared.glossReturn ? `Card ${shared.flashPreview.index + 1}` : '';
   // Build the arguments passed to screens.glossaryHtml for initial render and in-place search updates.
   const glossArgs=()=>({block:currentGroup(), replacing:sessionOpen(), g:shared.glossary, list:searchEntries(shared.glossary,{query:shared.glossQuery,unit:shared.glossSection}).filter(e=>e.block===shared.groupId), query:shared.glossQuery, unit:shared.glossSection, entry, questionCount:e=>{const qs=glossQuestions(e);return {standard:questionsForMode(qs,'Unassisted').length,hard:questionsForMode(qs,'Hard').length};}, save, flag, toCard, group:shared.glossGroup, scholar:Boolean(entry&&itemForEntry(shared.scholar,shared.groupId,entry.id))});
   main.innerHTML=screens.glossaryHtml(glossArgs());
   // Open the entry with this id and move focus to its term heading.
   const openEntry=id=>{shared.glossEntry=id;render();window.scrollTo({top:0,behavior:'instant'});focusHeading($('#gloss-term'));};
   main.querySelectorAll('[data-entry]').forEach(b=>b.onclick=()=>openEntry(b.dataset.entry));
-  if($('#gloss-card'))$('#gloss-card').onclick=()=>{shared.glossEntry=null;shared.glossReturn=null;navigate('flash-card');};
+  if($('#gloss-card'))$('#gloss-card').onclick=()=>{const dest=shared.glossReturn==='drill'?'drill':'flash-card';shared.glossEntry=null;shared.glossReturn=null;navigate(dest);};
   if(entry){
     // Key terms: a glossary entry opens here; an acronym without an entry opens the term popover.
     main.querySelectorAll('.gloss-entry .term-link').forEach(b=>b.onclick=()=>shared.glossary.byId.has(b.dataset.term)?openEntry(b.dataset.term):openTermPop(b,{phase:'review',block:entry.block}));
@@ -69,7 +70,7 @@ export function renderGlossary() {
     const az=main.querySelector('nav.az'),tAz=tpl.content.querySelector('nav.az');if(az&&tAz)az.innerHTML=tAz.innerHTML;};
   main.querySelectorAll('[name="gloss-unit"]').forEach(r=>r.onchange=()=>{shared.glossSection=Number(r.value);keepScroll(render);main.querySelector(`[name="gloss-unit"][value="${shared.glossSection}"]`)?.focus({preventScroll:true});});
   main.querySelectorAll('[name="gloss-group"]').forEach(r=>r.onchange=()=>{shared.glossGroup=r.value;keepScroll(render);main.querySelector(`[name="gloss-group"][value="${shared.glossGroup}"]`)?.focus({preventScroll:true});});
-  if($('#back'))$('#back').onclick=()=>navigate('units');
+  if($('#back'))$('#back').onclick=()=>navigate('learn');
 }
 // Reviews (Quiz review, Exam review): every part is resolved, so stems, answers and rationales link in full.
 export function reviewGloss(){
