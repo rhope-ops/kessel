@@ -1,22 +1,24 @@
 /* Sofos UI upgrades ported to Kessel: header tools, 4-pillar tones, SRS Drill, Flagged/Review, Tutorial, mobile CTA & 24px polish. */
 
 .header-tools {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 8px;
-  margin-left: auto;
+  gap: 6px;
+  flex: none;
 }
 
 .icon-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  flex: none;
+  width: 44px;
   min-width: 44px;
   min-height: 44px;
-  padding: 8px;
-  border-radius: 10px;
-  border: 1px solid var(--rule, rgba(128, 128, 128, 0.25));
-  background: transparent;
+  padding: 0;
+  border-radius: var(--r2, 10px);
+  border: 2px solid var(--control, rgba(128, 128, 128, 0.25));
+  background: var(--sheet, transparent);
   color: inherit;
   cursor: pointer;
 }
@@ -26,7 +28,7 @@
   height: 20px;
   fill: none;
   stroke: currentColor;
-  stroke-width: 2;
+  stroke-width: 1.8;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
@@ -41,13 +43,22 @@
   display: block;
 }
 
+header .screens button,
+header .screens button:hover:not([aria-disabled="true"]),
+header .screens button[aria-current="page"],
+header .screens button[aria-current="page"]:hover {
+  border-bottom-color: transparent;
+}
+
+header .screens button[data-tone="blue"][aria-current="page"] {
+  color: var(--blue);
+}
+
 header .screens button[data-tone="scholar"][aria-current="page"] {
-  border-bottom-color: var(--scholar, #14b8a6);
   color: var(--scholar, #14b8a6);
 }
 
 header .screens button[data-tone="violet"][aria-current="page"] {
-  border-bottom-color: var(--violet, #8b5cf6);
   color: var(--violet, #8b5cf6);
 }
 
