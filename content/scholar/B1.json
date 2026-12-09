@@ -3822,6 +3822,11 @@
               "text": "Atom 2",
               "why": "Atom 2 receives the free electron and becomes negatively charged.",
               "at": "a2"
+            },
+            {
+              "text": "Energy → Atom 1 path",
+              "why": "This represents the energy → atom 1 path in the diagram, not the target element asked for.",
+              "at": "l1"
             }
           ],
           "cites": [
@@ -4050,6 +4055,11 @@
               "text": "Insulator",
               "why": "Insulators include rubber, glass, plastic, enamel, dry wood, and mica.",
               "at": "ins"
+            },
+            {
+              "text": "Source",
+              "why": "This represents the source in the diagram, not the target element asked for.",
+              "at": "src"
             }
           ],
           "cites": [
@@ -4242,6 +4252,11 @@
               "text": "Conductor",
               "why": "The conductor provides the path, while the positive terminal attracts the electrons.",
               "at": "wire"
+            },
+            {
+              "text": "Negative (-) → Conductor path",
+              "why": "This represents the negative (-) → conductor path in the diagram, not the target element asked for.",
+              "at": "l1"
             }
           ],
           "cites": [
@@ -4435,6 +4450,11 @@
               "text": "Output",
               "why": "The output receives the resulting current.",
               "at": "out"
+            },
+            {
+              "text": "Input → Conductor (R/G) path",
+              "why": "This represents the input → conductor (r/g) path in the diagram, not the target element asked for.",
+              "at": "l1"
             }
           ],
           "cites": [
@@ -4662,6 +4682,11 @@
               "text": "Source",
               "why": "The source provides voltage or current rather than defining C = kA / d.",
               "at": "src"
+            },
+            {
+              "text": "Circuit",
+              "why": "This represents the circuit in the diagram, not the target element asked for.",
+              "at": "load"
             }
           ],
           "cites": [
@@ -4840,6 +4865,11 @@
               "text": "Load (P=IxE)",
               "why": "The load is the component where collisions occur; Heat (W) shows the dissipated wattage.",
               "at": "load"
+            },
+            {
+              "text": "Source (E) → Load (P=IxE) path",
+              "why": "This represents the source (e) → load (p=ixe) path in the diagram, not the target element asked for.",
+              "at": "l1"
             }
           ],
           "cites": [
@@ -5050,6 +5080,11 @@
               "text": "Load (R)",
               "why": "The load draws current to do work.",
               "at": "load"
+            },
+            {
+              "text": "Supply (E)",
+              "why": "This represents the supply (e) in the diagram, not the target element asked for.",
+              "at": "pwr"
             }
           ],
           "cites": [
@@ -5279,6 +5314,11 @@
               "text": "Branch 1",
               "why": "Branch 1 carries only IR1 after the current has already split.",
               "at": "b1"
+            },
+            {
+              "text": "Branch 2",
+              "why": "This represents the branch 2 in the diagram, not the target element asked for.",
+              "at": "b2"
             }
           ],
           "cites": [
@@ -5467,6 +5507,11 @@
               "text": "DC Load",
               "why": "The load consumes electrical energy.",
               "at": "load"
+            },
+            {
+              "text": "Battery (VDC) → Conductor path",
+              "why": "This represents the battery (vdc) → conductor path in the diagram, not the target element asked for.",
+              "at": "l1"
             }
           ],
           "cites": [
@@ -5660,6 +5705,11 @@
               "text": "12 VDC",
               "why": "12 VDC is the applied source voltage.",
               "at": "src"
+            },
+            {
+              "text": "12 VDC → R1 (2 ohm) path",
+              "why": "This represents the 12 vdc → r1 (2 ohm) path in the diagram, not the target element asked for.",
+              "at": "l1"
             }
           ],
           "cites": [
@@ -5885,6 +5935,11 @@
               "text": "6k (2 mA)",
               "why": "6 k-ohms is the largest resistance and draws the smallest current (2 mA).",
               "at": "b3"
+            },
+            {
+              "text": "12 VDC",
+              "why": "This represents the 12 vdc in the diagram, not the target element asked for.",
+              "at": "src"
             }
           ],
           "cites": [
@@ -6125,6 +6180,11 @@
               "text": "Reciprocal",
               "why": "While Reciprocal works, Product Over Sum is specifically best for two branches.",
               "at": "rec"
+            },
+            {
+              "text": "Parallel R",
+              "why": "This represents the parallel r in the diagram, not the target element asked for.",
+              "at": "in"
             }
           ],
           "cites": [
@@ -6332,6 +6392,11 @@
               "text": "Memory",
               "why": "Memory is the load backed up by the HUB.",
               "at": "mem"
+            },
+            {
+              "text": "Battery Pack",
+              "why": "This represents the battery pack in the diagram, not the target element asked for.",
+              "at": "pack"
             }
           ],
           "cites": [
@@ -6557,6 +6622,11 @@
               "text": "P3 (0.96 W)",
               "why": "0.96 W is only Branch 3's wattage.",
               "at": "r3"
+            },
+            {
+              "text": "P2 (1.92 W)",
+              "why": "This represents the p2 (1.92 w) in the diagram, not the target element asked for.",
+              "at": "r2"
             }
           ],
           "cites": [
@@ -6775,6 +6845,11 @@
               "text": "Resistance (R)",
               "why": "Changing circuit resistance is an independent input cause.",
               "at": "res"
+            },
+            {
+              "text": "I = E / R",
+              "why": "This represents the i = e / r in the diagram, not the target element asked for.",
+              "at": "law"
             }
           ],
           "cites": [
@@ -7002,6 +7077,11 @@
               "text": "Branch 2",
               "why": "Branch 2's own current stays unchanged.",
               "at": "b2"
+            },
+            {
+              "text": "Source",
+              "why": "This represents the source in the diagram, not the target element asked for.",
+              "at": "src"
             }
           ],
           "cites": [
@@ -7194,6 +7274,11 @@
               "text": "AC Output",
               "why": "AC Output receives the induced current after generation.",
               "at": "out"
+            },
+            {
+              "text": "Prime Mover → Rotor / Stator path",
+              "why": "This represents the prime mover → rotor / stator path in the diagram, not the target element asked for.",
+              "at": "l1"
             }
           ],
           "cites": [
@@ -7434,6 +7519,11 @@
               "text": "Square/Rect",
               "why": "Square and rectangular waves have instantaneous vertical transitions.",
               "at": "sq"
+            },
+            {
+              "text": "AC Source",
+              "why": "This represents the ac source in the diagram, not the target element asked for.",
+              "at": "gen"
             }
           ],
           "cites": [
@@ -7646,6 +7736,11 @@
               "text": "Peak (100 V)",
               "why": "Oscilloscopes measure Peak voltage.",
               "at": "pk"
+            },
+            {
+              "text": "DC Equiv.",
+              "why": "This represents the dc equiv. in the diagram, not the target element asked for.",
+              "at": "calc"
             }
           ],
           "cites": [
@@ -7830,6 +7925,11 @@
               "text": "Rotary Dial",
               "why": "The rotary dial is a control on the meter rather than the whole instrument.",
               "at": "dial"
+            },
+            {
+              "text": "Rotary Dial → Fluke 87V path",
+              "why": "This represents the rotary dial → fluke 87v path in the diagram, not the target element asked for.",
+              "at": "l1"
             }
           ],
           "cites": [
@@ -8042,6 +8142,11 @@
               "text": "1000 / x",
               "why": "1000/x is the conversion operator between frequency and period.",
               "at": "inv"
+            },
+            {
+              "text": "Freq (f) → 1000 / x path",
+              "why": "This represents the freq (f) → 1000 / x path in the diagram, not the target element asked for.",
+              "at": "l1"
             }
           ],
           "cites": [
@@ -8254,6 +8359,11 @@
               "text": "EM Wave",
               "why": "EM Wave is the radiated field traveling through space.",
               "at": "em"
+            },
+            {
+              "text": "RX Antenna",
+              "why": "This represents the rx antenna in the diagram, not the target element asked for.",
+              "at": "rx"
             }
           ],
           "cites": [
@@ -8488,6 +8598,11 @@
               "text": "Open Switch",
               "why": "Open Switch is the high-frequency behavior of an inductor.",
               "at": "open"
+            },
+            {
+              "text": "Freq Up",
+              "why": "This represents the freq up in the diagram, not the target element asked for.",
+              "at": "fup"
             }
           ],
           "cites": [
@@ -8725,6 +8840,11 @@
               "text": "AC Filter",
               "why": "Filters are an application built using impedance.",
               "at": "flt"
+            },
+            {
+              "text": "XL (+f)",
+              "why": "This represents the xl (+f) in the diagram, not the target element asked for.",
+              "at": "xl"
             }
           ],
           "cites": [
