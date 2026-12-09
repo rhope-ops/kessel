@@ -6,7 +6,7 @@
 // Network: none. Writes: none. Credentials: none.
 
 // The app's name and the prefix of every key it keeps in browser storage (a new prefix starts with empty progress).
-export const APP = Object.freeze({ name: 'Kessel', storagePrefix: 'kessel:' });
+export const APP = Object.freeze({ name: 'Kesseler', storagePrefix: 'kessel:' });
 
 // The two levels that group the questions, as the screens name them. The code calls them group and section; the course
 // calls them Block and Unit. Saved data and question IDs keep their own field names (block, units) unchanged.
