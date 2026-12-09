@@ -33,13 +33,19 @@
   stroke-linejoin: round;
 }
 
-[data-theme="dark"] .theme-toggle .ico-moon,
-[data-theme="light"] .theme-toggle .ico-sun {
+.theme-toggle .ico-sun {
+  display: block;
+}
+
+.theme-toggle .ico-moon {
   display: none;
 }
 
-[data-theme="light"] .theme-toggle .ico-moon,
-[data-theme="dark"] .theme-toggle .ico-sun {
+html[data-theme="dark"] .theme-toggle .ico-sun {
+  display: none;
+}
+
+html[data-theme="dark"] .theme-toggle .ico-moon {
   display: block;
 }
 
@@ -270,15 +276,6 @@ header .screens button[data-tone="violet"][aria-current="page"] {
 
 .tutorial-actions {
   justify-content: space-between;
-}
-
-/* Assisted timer toggle row */
-.assisted-timer-panel {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 16px 20px;
 }
 
 /* SVG camera pan polish */

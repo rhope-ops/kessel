@@ -32,7 +32,7 @@ export const TUTORIAL_CARDS = Object.freeze([
     id: 'practice',
     tone: 'blue',
     title: 'Practice: Quiz, Hard Mode, Flashcards & SRS',
-    summary: 'Choose Assisted mode for guided hints and optional study timer, Unassisted for clean recall, or Hard Mode for tougher multi-step scenarios.',
+    summary: 'Choose Assisted mode for timed hints and strike-outs, Unassisted for clean recall, or Hard Mode for tougher multi-step scenarios.',
     points: [
       'Flashcards let you browse key terms quickly.',
       'SRS Drill schedules due cards with Again / Hard / Good / Easy intervals.',

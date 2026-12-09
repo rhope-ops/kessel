@@ -27,7 +27,7 @@
         "afsc-prefix-suffix",
         "skill-levels"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U1-Q002",
       "questionIds": [
         "B1-U1-Q002",
         "B1-U1-Q003",
@@ -60,7 +60,7 @@
         "cfetp",
         "rf-transmission-operations"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U1-Q001",
       "questionIds": [
         "B1-U1-Q001",
         "B1-X-U1-Q001"
@@ -88,7 +88,7 @@
         "afsc",
         "skill-levels"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U1-Q006",
       "questionIds": [
         "B1-U1-Q006",
         "B1-U1-Q007",
@@ -122,7 +122,7 @@
         "qualification-training",
         "cfetp"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U1-Q008",
       "questionIds": [
         "B1-U1-Q008",
         "B1-U1-Q009",
@@ -157,7 +157,7 @@
         "cfetp",
         "sts"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U1-Q013",
       "questionIds": [
         "B1-U1-Q013",
         "B1-H-U1-Q007",
@@ -187,7 +187,7 @@
         "afjqs-afqtp",
         "dafecd"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U1-Q015",
       "questionIds": [
         "B1-U1-Q015",
         "B1-U1-Q016",
@@ -220,7 +220,7 @@
         "col",
         "afjqs-afqtp"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U1-Q017",
       "questionIds": [
         "B1-U1-Q017"
       ]
@@ -246,7 +246,7 @@
         "sts",
         "afjqs-afqtp"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U1-Q014",
       "questionIds": [
         "B1-U1-Q014",
         "B1-X-U1-Q004"
@@ -276,7 +276,7 @@
         "col",
         "cfetp"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U1-Q003",
       "questionIds": []
     },
     {
@@ -302,7 +302,7 @@
         "preventive-maintenance",
         "dafecd"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U1-Q019",
       "questionIds": [
         "B1-U1-Q019",
         "B1-H-U1-Q009",
@@ -332,7 +332,7 @@
         "rf-transmission-operations",
         "dafecd"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U1-Q020",
       "questionIds": [
         "B1-U1-Q020",
         "B1-U1-Q022",
@@ -361,7 +361,7 @@
         "rf-transmission-operations",
         "dafecd"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U1-Q021",
       "questionIds": [
         "B1-U1-Q021",
         "B1-R-U1-Q002"
@@ -389,7 +389,7 @@
         "electric-shock",
         "af-form-457"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U2-Q001",
       "questionIds": [
         "B1-U2-Q001",
         "B1-U2-Q002",
@@ -418,7 +418,7 @@
         "dafman-91-203",
         "energized-equipment"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U2-Q002",
       "questionIds": [
         "B1-R-U2-Q001"
       ]
@@ -445,7 +445,7 @@
         "emrh-program",
         "risk-management"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U2-Q020",
       "questionIds": [
         "B1-U2-Q020",
         "B1-X-U2-Q005"
@@ -472,7 +472,7 @@
         "dafman-91-203",
         "jewelry-hazard"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U2-Q006",
       "questionIds": [
         "B1-U2-Q006",
         "B1-U2-Q007"
@@ -499,7 +499,7 @@
         "workplace-housekeeping",
         "electric-shock"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U2-Q004",
       "questionIds": [
         "B1-U2-Q004",
         "B1-U2-Q005"
@@ -527,7 +527,7 @@
         "loto",
         "energized-equipment"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U2-Q008",
       "questionIds": [
         "B1-U2-Q008",
         "B1-U2-Q009",
@@ -559,7 +559,7 @@
         "loto",
         "energized-equipment"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U2-Q010",
       "questionIds": [
         "B1-U2-Q010",
         "B1-U2-Q011"
@@ -586,7 +586,7 @@
         "energized-equipment",
         "electric-shock"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U2-Q012",
       "questionIds": [
         "B1-U2-Q012",
         "B1-X-U2-Q002"
@@ -614,7 +614,7 @@
         "ppe",
         "electric-shock"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U2-Q013",
       "questionIds": [
         "B1-U2-Q013",
         "B1-H-U2-Q002",
@@ -643,7 +643,7 @@
         "emrh-program",
         "dummy-load"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U2-Q014",
       "questionIds": [
         "B1-U2-Q014",
         "B1-H-U2-Q004",
@@ -670,7 +670,7 @@
         "non-ionizing-radiation",
         "emrh-program"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U2-Q015",
       "questionIds": [
         "B1-U2-Q015",
         "B1-H-U2-Q012"
@@ -700,7 +700,7 @@
         "dummy-load",
         "af-form-457"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U2-Q016",
       "questionIds": [
         "B1-U2-Q016",
         "B1-U2-Q017",
@@ -733,7 +733,7 @@
         "emrh-program",
         "non-ionizing-radiation"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U2-Q018",
       "questionIds": [
         "B1-U2-Q018",
         "B1-X-U2-Q003"
@@ -761,7 +761,7 @@
         "dafman-91-203",
         "af-form-457"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U2-Q021",
       "questionIds": [
         "B1-U2-Q021",
         "B1-U2-Q022",
@@ -792,7 +792,7 @@
         "decimal-shift-rules",
         "engineering-notation"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U3-Q005",
       "questionIds": [
         "B1-U3-Q005",
         "B1-U3-Q006",
@@ -823,7 +823,7 @@
         "scientific-notation",
         "decimal-shift-rules"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U3-Q001",
       "questionIds": [
         "B1-U3-Q001",
         "B1-U3-Q002",
@@ -852,7 +852,7 @@
         "powers-of-ten",
         "metric-prefix-conversion"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U3-Q003",
       "questionIds": [
         "B1-U3-Q003",
         "B1-U3-Q004",
@@ -881,7 +881,7 @@
         "scientific-notation",
         "metric-prefixes"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U3-Q009",
       "questionIds": [
         "B1-U3-Q009",
         "B1-X-U3-Q002"
@@ -907,7 +907,7 @@
         "notation-multiply-divide",
         "decimal-shift-rules"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U3-Q010",
       "questionIds": [
         "B1-U3-Q010",
         "B1-H-U3-Q001",
@@ -937,7 +937,7 @@
         "notation-add-subtract",
         "engineering-notation"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U3-Q011",
       "questionIds": [
         "B1-U3-Q011",
         "B1-U3-Q012",
@@ -970,7 +970,7 @@
         "small-metric-prefixes",
         "metric-prefix-conversion"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U3-Q021",
       "questionIds": [
         "B1-U3-Q021",
         "B1-H-U3-Q012",
@@ -1001,7 +1001,7 @@
         "small-metric-prefixes",
         "metric-prefix-conversion"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U3-Q013",
       "questionIds": [
         "B1-U3-Q013",
         "B1-U3-Q014",
@@ -1034,7 +1034,7 @@
         "large-metric-prefixes",
         "metric-prefix-conversion"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U3-Q017",
       "questionIds": [
         "B1-U3-Q017",
         "B1-U3-Q018",
@@ -1066,7 +1066,7 @@
         "large-metric-prefixes",
         "small-metric-prefixes"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U3-Q022",
       "questionIds": [
         "B1-U3-Q022",
         "B1-H-U3-Q007",
@@ -1101,7 +1101,7 @@
         "ions-and-ionization",
         "valence-and-free-electrons"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U4-Q001",
       "questionIds": [
         "B1-U4-Q001",
         "B1-X-U4-Q001"
@@ -1129,7 +1129,7 @@
         "atomic-structure",
         "valence-and-free-electrons"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U4-Q002",
       "questionIds": [
         "B1-U4-Q002",
         "B1-U4-Q003",
@@ -1158,7 +1158,7 @@
         "atomic-structure",
         "conductors-insulators-semiconductors"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U4-Q004",
       "questionIds": [
         "B1-U4-Q004",
         "B1-U4-Q005"
@@ -1186,7 +1186,7 @@
         "relative-resistance",
         "valence-and-free-electrons"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U4-Q006",
       "questionIds": [
         "B1-U4-Q006",
         "B1-U4-Q008"
@@ -1213,7 +1213,7 @@
         "conductors-insulators-semiconductors",
         "resistance-and-conductance"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U4-Q007",
       "questionIds": [
         "B1-U4-Q007"
       ]
@@ -1241,7 +1241,7 @@
         "electric-current-and-coulomb",
         "ohms-law"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U4-Q009",
       "questionIds": [
         "B1-U4-Q009",
         "B1-U4-Q010"
@@ -1269,7 +1269,7 @@
         "voltage-and-emf",
         "ohms-law"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U4-Q011",
       "questionIds": [
         "B1-U4-Q011",
         "B1-U4-Q012",
@@ -1300,7 +1300,7 @@
         "temperature-coefficient",
         "ohms-law"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U4-Q013",
       "questionIds": [
         "B1-U4-Q013",
         "B1-U4-Q015",
@@ -1330,7 +1330,7 @@
       "related": [
         "resistance-and-conductance"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U4-Q014",
       "questionIds": [
         "B1-U4-Q014"
       ]
@@ -1357,7 +1357,7 @@
         "capacitance",
         "inductive-and-capacitive-reactance"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U4-Q016",
       "questionIds": [
         "B1-U4-Q016",
         "B1-U4-Q017",
@@ -1388,7 +1388,7 @@
         "inductance",
         "capacitive-reactance-xc"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U4-Q018",
       "questionIds": [
         "B1-U4-Q018",
         "B1-U4-Q019",
@@ -1418,7 +1418,7 @@
         "ohms-law",
         "dc-power-and-riep-chart"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U4-Q020",
       "questionIds": [
         "B1-U4-Q020",
         "B1-H-U4-Q006",
@@ -1448,7 +1448,7 @@
         "electric-current-and-coulomb",
         "resistance-and-conductance"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U4-Q021",
       "questionIds": [
         "B1-U4-Q021",
         "B1-U4-Q022",
@@ -1477,7 +1477,7 @@
         "series-and-parallel-circuits",
         "ohms-law"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U4-Q023",
       "questionIds": [
         "B1-U4-Q023",
         "B1-U4-Q024",
@@ -1505,7 +1505,7 @@
         "kirchhoffs-laws",
         "circuit-requirements-and-loads"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U4-Q025",
       "questionIds": [
         "B1-U4-Q025"
       ]
@@ -1533,7 +1533,7 @@
         "series-and-parallel-circuits",
         "ohms-law"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U4-Q026",
       "questionIds": [
         "B1-U4-Q026",
         "B1-H-U4-Q004",
@@ -1568,7 +1568,7 @@
         "battery-voltage-source",
         "ac-versus-dc"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U5-Q002",
       "questionIds": [
         "B1-U5-Q002"
       ]
@@ -1595,7 +1595,7 @@
         "direct-current-dc",
         "radio-dc-power-supplies"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U5-Q001",
       "questionIds": [
         "B1-U5-Q001",
         "B1-U5-Q003",
@@ -1623,7 +1623,7 @@
         "series-resistance-and-current",
         "ohms-law"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U5-Q004",
       "questionIds": [
         "B1-U5-Q004"
       ]
@@ -1649,7 +1649,7 @@
         "series-dc-calculations",
         "series-parameter-changes"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U5-Q005",
       "questionIds": [
         "B1-U5-Q005",
         "B1-U5-Q006"
@@ -1676,7 +1676,7 @@
         "parallel-branch-current",
         "parallel-resistance-reciprocal"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U5-Q007",
       "questionIds": [
         "B1-U5-Q007",
         "B1-U5-Q009"
@@ -1702,7 +1702,7 @@
         "parallel-dc-voltage-and-current",
         "parallel-parameter-changes"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U5-Q008",
       "questionIds": [
         "B1-U5-Q008",
         "B1-X-U5-Q007"
@@ -1728,7 +1728,7 @@
         "product-over-sum-formula",
         "equal-value-formula"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U5-Q010",
       "questionIds": [
         "B1-U5-Q010",
         "B1-H-U5-Q001",
@@ -1756,7 +1756,7 @@
         "parallel-resistance-reciprocal",
         "equal-value-formula"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U5-Q011",
       "questionIds": [
         "B1-U5-Q011",
         "B1-H-U5-Q004",
@@ -1784,7 +1784,7 @@
         "parallel-resistance-reciprocal",
         "product-over-sum-formula"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U5-Q012",
       "questionIds": [
         "B1-U5-Q012",
         "B1-H-U5-Q010",
@@ -1813,7 +1813,7 @@
         "hold-up-battery-hub",
         "battery-voltage-source"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U5-Q014",
       "questionIds": [
         "B1-U5-Q014",
         "B1-R-U5-Q001"
@@ -1839,7 +1839,7 @@
       "related": [
         "radio-dc-power-supplies"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U5-Q013",
       "questionIds": [
         "B1-U5-Q013",
         "B1-H-U5-Q006",
@@ -1868,7 +1868,7 @@
         "parallel-power-calculations",
         "electrical-power"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U5-Q015",
       "questionIds": [
         "B1-U5-Q015",
         "B1-H-U5-Q002",
@@ -1895,7 +1895,7 @@
       "related": [
         "dc-power-and-riep-chart"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U5-Q016",
       "questionIds": [
         "B1-U5-Q016",
         "B1-U5-Q017",
@@ -1924,7 +1924,7 @@
         "parallel-parameter-changes",
         "ohms-law"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U5-Q018",
       "questionIds": [
         "B1-U5-Q018",
         "B1-U5-Q019",
@@ -1959,7 +1959,7 @@
         "adding-a-parallel-branch",
         "series-parameter-changes"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U5-Q022",
       "questionIds": [
         "B1-U5-Q022",
         "B1-U5-Q023",
@@ -1986,7 +1986,7 @@
         "parallel-parameter-changes",
         "parallel-dc-voltage-and-current"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U5-Q024",
       "questionIds": [
         "B1-U5-Q024",
         "B1-H-U5-Q005",
@@ -2017,7 +2017,7 @@
         "ac-versus-dc",
         "ac-waveforms"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U6-Q001",
       "questionIds": [
         "B1-U6-Q001",
         "B1-U6-Q002",
@@ -2045,7 +2045,7 @@
         "alternating-current-and-generators",
         "direct-current-dc"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U6-Q003",
       "questionIds": [
         "B1-U6-Q003"
       ]
@@ -2073,7 +2073,7 @@
         "non-sinusoidal-waveforms",
         "frequency-period-and-phase"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U6-Q004",
       "questionIds": [
         "B1-U6-Q004",
         "B1-U6-Q005",
@@ -2103,7 +2103,7 @@
       "related": [
         "ac-waveforms"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U6-Q007",
       "questionIds": [
         "B1-U6-Q007",
         "B1-U6-Q008",
@@ -2134,7 +2134,7 @@
         "rms-effective-voltage",
         "digital-multimeter-dmm"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U6-Q009",
       "questionIds": [
         "B1-U6-Q009"
       ]
@@ -2164,7 +2164,7 @@
         "ac-voltage-measurements",
         "ac-ohms-law-and-parameters"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U6-Q010",
       "questionIds": [
         "B1-U6-Q010",
         "B1-H-U6-Q001",
@@ -2196,7 +2196,7 @@
         "rms-effective-voltage",
         "ac-voltage-measurements"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U6-Q011",
       "questionIds": [
         "B1-U6-Q011",
         "B1-U6-Q012"
@@ -2226,7 +2226,7 @@
         "phase-relationships",
         "frequency-time-shortcut"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U6-Q013",
       "questionIds": [
         "B1-U6-Q013",
         "B1-U6-Q014",
@@ -2257,7 +2257,7 @@
         "frequency-period-and-phase",
         "ac-waveforms"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U6-Q015",
       "questionIds": [
         "B1-U6-Q015",
         "B1-U6-Q016",
@@ -2285,7 +2285,7 @@
       "related": [
         "frequency-period-and-phase"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U6-Q002",
       "questionIds": [
         "B1-H-U6-Q003",
         "B1-H-U6-Q004",
@@ -2316,7 +2316,7 @@
       "related": [
         "ac-applications-and-antennas"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U6-Q017",
       "questionIds": [
         "B1-U6-Q017",
         "B1-U6-Q018",
@@ -2348,7 +2348,7 @@
         "frequency-spectrum-classifications",
         "alternating-current-and-generators"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U6-Q020",
       "questionIds": [
         "B1-U6-Q020"
       ]
@@ -2376,7 +2376,7 @@
         "impedance-and-ac-parameters",
         "inductance"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U6-Q022",
       "questionIds": [
         "B1-U6-Q022",
         "B1-U6-Q023",
@@ -2406,7 +2406,7 @@
         "impedance-and-ac-parameters",
         "capacitance"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U6-Q024",
       "questionIds": [
         "B1-U6-Q024",
         "B1-H-U6-Q007",
@@ -2436,7 +2436,7 @@
         "inductive-and-capacitive-reactance",
         "capacitive-reactance-xc"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U6-Q025",
       "questionIds": [
         "B1-U6-Q025",
         "B1-H-U6-Q008",
@@ -2464,7 +2464,7 @@
         "impedance-and-ac-parameters",
         "rms-effective-voltage"
       ],
-      "sourceId": "B1-TEXT",
+      "sourceId": "B1-U6-Q021",
       "questionIds": [
         "B1-U6-Q021",
         "B1-U6-Q026",

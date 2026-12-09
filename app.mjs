@@ -67,7 +67,6 @@ if (themeToggle) {
   window.matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => setTimeout(syncThemeSwitch));
 }
 shared.pinQuestion = savedBoolean(read('pinQuestion', true), true);
-shared.assistedTimer = savedBoolean(read('assistedTimer', true), true);
 document.documentElement.dataset.pinQuestion = String(shared.pinQuestion);
 // Copy the current header height into the --header-height CSS variable so the page layout can use it.
 const updateHeaderHeight=()=>document.documentElement.style.setProperty('--header-height',`${Math.ceil($('header').getBoundingClientRect().height)}px`);
@@ -200,7 +199,6 @@ function openSettingsDialog() {
     <div class="settings-dialog-list">
       <label class="menu-toggle" for="settings-dark"><span>Dark theme</span><input type="checkbox" id="settings-dark" role="switch" class="sw-input"${dark ? ' checked' : ''}><span class="track-sw" aria-hidden="true"><span class="knob"></span></span></label>
       <label class="menu-toggle" for="settings-pin-question"><span>Pin question while scrolling</span><input type="checkbox" id="settings-pin-question" role="switch" class="sw-input"${shared.pinQuestion ? ' checked' : ''}><span class="track-sw" aria-hidden="true"><span class="knob"></span></span></label>
-      <label class="menu-toggle" for="settings-assisted-timer"><span>Assisted hint timer</span><input type="checkbox" id="settings-assisted-timer" role="switch" class="sw-input"${shared.assistedTimer !== false ? ' checked' : ''}><span class="track-sw" aria-hidden="true"><span class="knob"></span></span></label>
     </div>
     <p id="offline-status" class="menu-status muted" role="status"></p>
     <div class="settings-dialog-actions">
@@ -223,10 +221,6 @@ function openSettingsDialog() {
       shared.pinQuestion = e.target.checked;
       document.documentElement.dataset.pinQuestion = String(shared.pinQuestion);
       persist('pinQuestion', shared.pinQuestion);
-    };
-    $('#settings-assisted-timer').onchange = e => {
-      shared.assistedTimer = e.target.checked;
-      persist('assistedTimer', shared.assistedTimer);
     };
     $('#dlg-tutorial').onclick = () => { dialog.close(); shared.tutorialStep = 0; navigate('tutorial'); };
     $('#dlg-help').onclick = () => showDialog('How to use', screens.helpHtml());
@@ -343,7 +337,6 @@ setInterval(()=>{
   if(!shared.crossTabPaused)examTick();
   const now=performance.now(),ms=now-shared.last;shared.last=now;
   if (!shared.session || shared.step!=='study' || shared.session.paused || document.hidden || dialog.open) return;
-  if (shared.session.mode === 'Assisted' && shared.assistedTimer === false) return;
   const before=shared.session.current,signature=JSON.stringify([before?.appearance,before?.stage,before?.resolved]);
   updateStudy(transition(shared.session,{type:'tick',ms}));
   const after=shared.session.current,next=JSON.stringify([after?.appearance,after?.stage,after?.resolved]);

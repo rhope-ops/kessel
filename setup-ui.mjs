@@ -121,7 +121,7 @@ export function renderMode() {
   if (!shared.sections.length && !shared.keepEmptySections) shared.sections = allSections();
   shared.keepEmptySections = false;
   const count=()=>available().length;
-  main.innerHTML=screens.questionsSetupHtml({block:currentGroup(), mode:shared.mode, units:shared.sections, replacing:sessionOpen(), counts:sectionCounts(false,shared.mode), dynamic:shared.dynamicCards, assistedTimer:shared.assistedTimer !== false, pool:{kind:shared.poolKind, size:shared.poolSize, n:count(), empty:!shared.sections.length?screens.NO_UNITS:shared.mode==='Hard'?'':poolShortfall(count(),shared.poolSize)}});
+  main.innerHTML=screens.questionsSetupHtml({block:currentGroup(), mode:shared.mode, units:shared.sections, replacing:sessionOpen(), counts:sectionCounts(false,shared.mode), dynamic:shared.dynamicCards, pool:{kind:shared.poolKind, size:shared.poolSize, n:count(), empty:!shared.sections.length?screens.NO_UNITS:shared.mode==='Hard'?'':poolShortfall(count(),shared.poolSize)}});
   const update=()=>{
     const n=count();
     const c=sectionCounts(false,shared.mode);main.querySelectorAll('.unit-panel [data-count]').forEach(e=>{e.textContent=e.dataset.count==='all'?c.all:String(c.units[e.dataset.count]??0);});
@@ -130,13 +130,7 @@ export function renderMode() {
     syncPool($('#pool-size'),'pool-size',shared.poolSize,n,size=>{shared.poolSize=size;update();},!shared.sections.length?screens.NO_UNITS:shared.mode==='Hard'?'':poolShortfall(n,shared.poolSize));
   };
   bindSectionChoices('unit',update);
-  main.querySelectorAll('[name=mode]').forEach(e=>e.onchange=()=>{shared.mode=e.value;renderMode();});
-  if ($('#assisted-timer-toggle')) {
-    $('#assisted-timer-toggle').onchange = e => {
-      shared.assistedTimer = e.target.checked;
-      persist('assistedTimer', shared.assistedTimer);
-    };
-  }
+  main.querySelectorAll('[name=mode]').forEach(e=>e.onchange=()=>{shared.mode=e.value;if(shared.mode==='Hard')$('#mode-next').dataset.tone='gold';else delete $('#mode-next').dataset.tone;update();});
   bindPoolKind();bindDynamic();
   $('#mode-next').onclick=()=>{const pool=selectQuestions(available(),shared.poolSize,shared.poolKind);if(!pool.length)return;startSession(pool,{version:shared.bank.version,mode:shared.mode},shared.poolKind);navigate('study');};
   $('#back').onclick=()=>navigate('units');

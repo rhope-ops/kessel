@@ -76,11 +76,10 @@ export function examHubHtml({block, examSetup, hasExamResults = false}) {
 
 // One note on every path that starts a new Questions session over a paused one.
 export const REPLACING_NOTE = '<p class="muted replacing-note">Starting replaces your paused study session; understanding choices and notes are kept.</p>';
-// Questions setup: Assisted / Unassisted / Hard mode cards, optional Assisted timer, units, pool, Dynamic Flash Cards.
-export function questionsSetupHtml({block, mode, units, counts, pool, dynamic, assistedTimer = true, replacing = false}) {
+// Questions setup: Assisted / Unassisted / Hard mode cards, units, pool, Dynamic Flash Cards.
+export function questionsSetupHtml({block, mode, units, counts, pool, dynamic, replacing = false}) {
   return `<div class="page-head"><p class="label">${LABEL.Group} ${block.id} · ${escape(block.title)}</p><h1>Quiz</h1></div>
     <fieldset class="modes mode-options"><legend class="sr-only">Study mode</legend>${modeCards('mode',mode)}</fieldset>
-    ${mode === 'Assisted' ? `<section class="panel assisted-timer-panel"><label class="menu-toggle" for="assisted-timer-toggle"><span><strong>Assisted hint timer</strong><br><small class="muted">Reveal keyword clues and strike-outs automatically while you think.</small></span><input type="checkbox" id="assisted-timer-toggle" role="switch" class="sw-input"${assistedTimer ? ' checked' : ''}><span class="track-sw" aria-hidden="true"><span class="knob"></span></span></label></section>` : ''}
     <section class="panel unit-panel"><div class="step-head"><span class="num">${LABEL.Group} ${block.id}</span><h2>${escape(block.title)}</h2></div><fieldset><legend class="sr-only">${LABEL.Sections}</legend>${unitChoices(block,units,'unit',counts)}</fieldset></section>
     <section class="panel pool-panel" aria-labelledby="pool-title"><div class="step-head"><span class="num">Pool</span><h2 id="pool-title">Questions</h2></div>${poolKindControl({kind:pool.kind})}<fieldset id="pool-size" class="pool-size"><legend class="sr-only">Number of questions</legend>${poolSeg('pool-size',pool.size,pool.n,pool.empty||'')}</fieldset></section>
     ${FEATURES.cardCatalog?dynamicControl(dynamic):''}<p id="mode-availability" class="status" role="status"></p>${replacing ? REPLACING_NOTE : ''}
