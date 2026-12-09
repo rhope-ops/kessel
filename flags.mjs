@@ -84,7 +84,7 @@ export function resetLocalData() {
   syncThemeSwitch();
   shared.pinQuestion = true; document.documentElement.dataset.pinQuestion = 'true';
   const pinEl = $('#settings-pin-question'); if (pinEl) pinEl.checked = true;
-  shared.assistedTimer = true; shared.drillState = null; shared.tutorialStep = 0;
+  shared.drillState = null; shared.tutorialStep = 0;
   shared.profile={nickname:'',visited:false};shared.flags={};shared.session=null;shared.understanding={};shared.stats=restoreStats(null);shared.poolKind='random';shared.missedReview=null;shared.modalWasRunning=false;shared.hiddenWasRunning=false;shared.menuWasRunning=false;shared.termWasRunning=false;shared.crossTabPaused=false;
   shared.cardSets=restoreCardSets();shared.flashPreview=null;shared.flashSetId=null;shared.flashMessage='';shared.dynamicCards=true;shared.pickSetId=null;shared.pendingCard=null;shared.missedWaiting.clear();shared.setsView=null;shared.setsReturn='blocks';
   shared.glossReturn=null;shared.glossEntry=null;shared.glossQuery='';shared.glossSection=0;shared.glossGroup='unit';closeTermPop();

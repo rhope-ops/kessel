@@ -56,7 +56,7 @@ test('Sofos UI screens render cleanly (Welcome, Practice, Learn, Exam, Quiz Setu
   assert.match(studyHubHtml({ block, missedCount: 2, flaggedCount: 1 }), /SRS Drill/);
   assert.match(learnHubHtml({ block, scholar: true, glossaryCount: 50 }), /Open Scholar/);
   assert.match(examHubHtml({ block, examSetup: '<div>Exam</div>', hasExamResults: true }), /Last exam results/);
-  assert.match(questionsSetupHtml({ block, mode: 'Assisted', units: [1], counts: { all: '10', units: { 1: 10 } }, pool: { kind: 'random', size: 30, n: 10 }, dynamic: false, assistedTimer: true }), /assisted-timer-toggle/);
+  assert.doesNotMatch(questionsSetupHtml({ block, mode: 'Assisted', units: [1], counts: { all: '10', units: { 1: 10 } }, pool: { kind: 'random', size: 30, n: 10 }, dynamic: false }), /assisted-timer-toggle/);
   assert.match(drillScreenHtml({ block, queue: [], index: 0, flipped: false, summary: { total: 5, mastered: 5, learning: 0, unseen: 0, due: 0 }, srsMap: {} }), /All caught up/);
   assert.match(flaggedScreenHtml({ items: [], block }), /No flagged items yet/);
   assert.match(missedListScreenHtml({ bank: { questions: [] }, block, missedIds: [] }), /No missed questions right now/);
@@ -84,7 +84,7 @@ test('collectFlaggedItems resolves reviewFlag and cardFlag records and renders Q
   assert.doesNotMatch(html, /Archived item/);
 });
 
-test('persistence.clear() removes srs, tutorialDone, and assistedTimer keys (BLOCKER #1 regression)', () => {
+test('persistence.clear() removes srs and tutorialDone keys (BLOCKER #1 regression)', () => {
   const mem = new Map();
   const fakeStorage = {
     getItem: k => mem.get(k) ?? null,
@@ -94,19 +94,17 @@ test('persistence.clear() removes srs, tutorialDone, and assistedTimer keys (BLO
   const store = persistence(fakeStorage);
   fakeStorage.setItem('kessel:srs', JSON.stringify({ 'term:afsc': { reps: 2 } }));
   fakeStorage.setItem('kessel:tutorialDone', 'true');
-  store.write('assistedTimer', false);
   store.write('profile', { nickname: 'Test', visited: true });
   assert.equal(store.clear(), null);
   assert.equal(fakeStorage.getItem('kessel:srs'), null);
   assert.equal(fakeStorage.getItem('kessel:tutorialDone'), null);
-  assert.equal(fakeStorage.getItem('kessel:assistedTimer'), null);
   assert.equal(fakeStorage.getItem('kessel:profile'), null);
 });
 
-test('theme toggle CSS explicitly shows moon in light mode and sun in dark mode (MAJOR #3 regression)', () => {
+test('theme toggle CSS matches Sofos (sun in light mode, moon in dark mode)', () => {
   const css = fs.readFileSync(path.join(ROOT, 'styles.css'), 'utf8');
-  assert.match(css, /\[data-theme="light"\]\s+\.theme-toggle\s+\.ico-moon[\s\S]*?display:\s*block/);
-  assert.match(css, /\[data-theme="dark"\]\s+\.theme-toggle\s+\.ico-sun[\s\S]*?display:\s*block/);
+  assert.match(css, /\.theme-toggle\s+\.ico-sun[\s\S]*?display:\s*block/);
+  assert.match(css, /html\[data-theme="dark"\]\s+\.theme-toggle\s+\.ico-moon[\s\S]*?display:\s*block/);
 });
 
 test('SRS engine schedules intervals cleanly', () => {
