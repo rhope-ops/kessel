@@ -88,7 +88,7 @@
             },
             {
               "id": "mod",
-              "type": "chip",
+              "type": "calc",
               "x": 345,
               "y": 115,
               "label": "Prefix / Shred"
@@ -693,14 +693,14 @@
             },
             {
               "id": "tx",
-              "type": "router",
+              "type": "antenna",
               "x": 195,
               "y": 115,
               "label": "RF System"
             },
             {
               "id": "air",
-              "type": "cloud",
+              "type": "wave",
               "x": 340,
               "y": 115,
               "label": "LOS/HF/SAT"
@@ -883,14 +883,14 @@
             },
             {
               "id": "spec",
-              "type": "server",
+              "type": "antenna",
               "x": 200,
               "y": 115,
               "label": "Spectrum Ops"
             },
             {
               "id": "scan",
-              "type": "pc",
+              "type": "meter",
               "x": 345,
               "y": 115,
               "label": "EMI Scanner"
@@ -1065,7 +1065,7 @@
             },
             {
               "id": "gear",
-              "type": "router",
+              "type": "radio",
               "x": 200,
               "y": 115,
               "label": "Ops Check"
@@ -1646,7 +1646,7 @@
           "nodes": [
             {
               "id": "pwr",
-              "type": "alert",
+              "type": "bolt",
               "x": 55,
               "y": 115,
               "label": "Live Circuit"
@@ -1660,7 +1660,7 @@
             },
             {
               "id": "arc",
-              "type": "chip",
+              "type": "bolt",
               "x": 345,
               "y": 115,
               "label": "Arc & Recoil"
@@ -1834,7 +1834,7 @@
           "nodes": [
             {
               "id": "panel",
-              "type": "switch",
+              "type": "breaker",
               "x": 60,
               "y": 115,
               "label": "Breaker/Ant"
@@ -2026,21 +2026,21 @@
           "nodes": [
             {
               "id": "emit",
-              "type": "router",
+              "type": "antenna",
               "x": 55,
               "y": 115,
               "label": "C-E Emitter"
             },
             {
               "id": "nonion",
-              "type": "cloud",
+              "type": "wave",
               "x": 200,
               "y": 70,
               "label": "Non-Ionizing (RF)"
             },
             {
               "id": "ion",
-              "type": "alert",
+              "type": "bolt",
               "x": 200,
               "y": 165,
               "label": "Ionizing (X-Ray)"
@@ -2249,7 +2249,7 @@
             },
             {
               "id": "dummy",
-              "type": "shield",
+              "type": "resistor",
               "x": 200,
               "y": 115,
               "label": "Dummy Load"
@@ -2658,7 +2658,7 @@
             },
             {
               "id": "shift",
-              "type": "chip",
+              "type": "calc",
               "x": 345,
               "y": 115,
               "label": "L:+  R:-"
@@ -2841,14 +2841,14 @@
             },
             {
               "id": "eng",
-              "type": "chip",
+              "type": "calc",
               "x": 200,
               "y": 115,
               "label": "52 × 10^6"
             },
             {
               "id": "pre",
-              "type": "router",
+              "type": "wave",
               "x": 345,
               "y": 115,
               "label": "52 MHz"
@@ -3027,14 +3027,14 @@
             },
             {
               "id": "match",
-              "type": "chip",
+              "type": "calc",
               "x": 200,
               "y": 115,
               "label": "2e6 + 50e6"
             },
             {
               "id": "out",
-              "type": "pc",
+              "type": "calc",
               "x": 345,
               "y": 115,
               "label": "52 × 10^6"
@@ -3213,21 +3213,21 @@
             },
             {
               "id": "mul",
-              "type": "chip",
+              "type": "calc",
               "x": 200,
               "y": 70,
               "label": "× Coef, + Exp"
             },
             {
               "id": "div",
-              "type": "chip",
+              "type": "calc",
               "x": 200,
               "y": 165,
               "label": "÷ Coef, − Exp"
             },
             {
               "id": "res",
-              "type": "pc",
+              "type": "calc",
               "x": 345,
               "y": 115,
               "label": "Normalize"
@@ -3460,7 +3460,7 @@
             },
             {
               "id": "unit",
-              "type": "chip",
+              "type": "calc",
               "x": 200,
               "y": 115,
               "label": "Unit (10^0)"
@@ -3684,21 +3684,21 @@
           "nodes": [
             {
               "id": "src",
-              "type": "alert",
+              "type": "bolt",
               "x": 55,
               "y": 120,
               "label": "Energy"
             },
             {
               "id": "a1",
-              "type": "chip",
+              "type": "atom",
               "x": 185,
               "y": 120,
               "label": "Atom 1"
             },
             {
               "id": "a2",
-              "type": "chip",
+              "type": "atom",
               "x": 330,
               "y": 120,
               "label": "Atom 2"
@@ -3881,21 +3881,21 @@
           "nodes": [
             {
               "id": "src",
-              "type": "server",
+              "type": "battery",
               "x": 55,
               "y": 120,
               "label": "Source"
             },
             {
               "id": "cond",
-              "type": "chip",
+              "type": "resistor",
               "x": 200,
               "y": 55,
               "label": "Conductor"
             },
             {
               "id": "semi",
-              "type": "chip",
+              "type": "atom",
               "x": 200,
               "y": 120,
               "label": "Semiconductor"
@@ -3909,7 +3909,7 @@
             },
             {
               "id": "load",
-              "type": "pc",
+              "type": "resistor",
               "x": 340,
               "y": 120,
               "label": "Load"
@@ -4114,21 +4114,21 @@
           "nodes": [
             {
               "id": "neg",
-              "type": "server",
+              "type": "battery",
               "x": 60,
               "y": 120,
               "label": "Negative (-)"
             },
             {
               "id": "wire",
-              "type": "switch",
+              "type": "breaker",
               "x": 200,
               "y": 120,
               "label": "Conductor"
             },
             {
               "id": "pos",
-              "type": "server",
+              "type": "battery",
               "x": 340,
               "y": 120,
               "label": "Positive (+)"
@@ -4311,21 +4311,21 @@
           "nodes": [
             {
               "id": "in",
-              "type": "server",
+              "type": "battery",
               "x": 55,
               "y": 120,
               "label": "Input"
             },
             {
               "id": "res",
-              "type": "chip",
+              "type": "resistor",
               "x": 200,
               "y": 120,
               "label": "Conductor (R/G)"
             },
             {
               "id": "out",
-              "type": "pc",
+              "type": "meter",
               "x": 345,
               "y": 120,
               "label": "Output"
@@ -4513,28 +4513,28 @@
           "nodes": [
             {
               "id": "src",
-              "type": "server",
+              "type": "battery",
               "x": 55,
               "y": 120,
               "label": "Source"
             },
             {
               "id": "ind",
-              "type": "chip",
+              "type": "inductor",
               "x": 205,
               "y": 65,
               "label": "Inductor (L)"
             },
             {
               "id": "cap",
-              "type": "disk",
+              "type": "capacitor",
               "x": 205,
               "y": 175,
               "label": "Capacitor (C)"
             },
             {
               "id": "load",
-              "type": "pc",
+              "type": "resistor",
               "x": 345,
               "y": 120,
               "label": "Circuit"
@@ -4728,21 +4728,21 @@
           "nodes": [
             {
               "id": "src",
-              "type": "server",
+              "type": "battery",
               "x": 60,
               "y": 120,
               "label": "Source (E)"
             },
             {
               "id": "load",
-              "type": "chip",
+              "type": "resistor",
               "x": 205,
               "y": 120,
               "label": "Load (P=IxE)"
             },
             {
               "id": "heat",
-              "type": "alert",
+              "type": "bolt",
               "x": 345,
               "y": 120,
               "label": "Heat (W)"
@@ -4928,28 +4928,28 @@
           "nodes": [
             {
               "id": "pwr",
-              "type": "server",
+              "type": "battery",
               "x": 50,
               "y": 120,
               "label": "Supply (E)"
             },
             {
               "id": "prot",
-              "type": "shield",
+              "type": "fuse",
               "x": 150,
               "y": 120,
               "label": "Fuse"
             },
             {
               "id": "sw",
-              "type": "switch",
+              "type": "breaker",
               "x": 250,
               "y": 120,
               "label": "Switch"
             },
             {
               "id": "load",
-              "type": "chip",
+              "type": "resistor",
               "x": 350,
               "y": 120,
               "label": "Load (R)"
@@ -5147,28 +5147,28 @@
           "nodes": [
             {
               "id": "src",
-              "type": "server",
+              "type": "battery",
               "x": 55,
               "y": 120,
               "label": "Source (EA)"
             },
             {
               "id": "junc",
-              "type": "router",
+              "type": "breaker",
               "x": 175,
               "y": 120,
               "label": "Junction"
             },
             {
               "id": "b1",
-              "type": "chip",
+              "type": "resistor",
               "x": 325,
               "y": 65,
               "label": "Branch 1"
             },
             {
               "id": "b2",
-              "type": "chip",
+              "type": "resistor",
               "x": 325,
               "y": 175,
               "label": "Branch 2"
@@ -5369,21 +5369,21 @@
           "nodes": [
             {
               "id": "bat",
-              "type": "disk",
+              "type": "battery",
               "x": 65,
               "y": 120,
               "label": "Battery (VDC)"
             },
             {
               "id": "wire",
-              "type": "switch",
+              "type": "breaker",
               "x": 200,
               "y": 120,
               "label": "Conductor"
             },
             {
               "id": "load",
-              "type": "chip",
+              "type": "resistor",
               "x": 335,
               "y": 120,
               "label": "DC Load"
@@ -5566,21 +5566,21 @@
           "nodes": [
             {
               "id": "src",
-              "type": "server",
+              "type": "battery",
               "x": 55,
               "y": 120,
               "label": "12 VDC"
             },
             {
               "id": "r1",
-              "type": "chip",
+              "type": "resistor",
               "x": 195,
               "y": 120,
               "label": "R1 (2 ohm)"
             },
             {
               "id": "r2",
-              "type": "chip",
+              "type": "resistor",
               "x": 335,
               "y": 120,
               "label": "R2 (4 ohm)"
@@ -5764,28 +5764,28 @@
           "nodes": [
             {
               "id": "src",
-              "type": "server",
+              "type": "battery",
               "x": 55,
               "y": 120,
               "label": "12 VDC"
             },
             {
               "id": "b1",
-              "type": "chip",
+              "type": "resistor",
               "x": 325,
               "y": 45,
               "label": "4k (3 mA)"
             },
             {
               "id": "b2",
-              "type": "chip",
+              "type": "resistor",
               "x": 325,
               "y": 120,
               "label": "3k (4 mA)"
             },
             {
               "id": "b3",
-              "type": "chip",
+              "type": "resistor",
               "x": 325,
               "y": 195,
               "label": "6k (2 mA)"
@@ -5998,7 +5998,7 @@
           "nodes": [
             {
               "id": "in",
-              "type": "router",
+              "type": "resistor",
               "x": 55,
               "y": 120,
               "label": "Parallel R"
@@ -6026,7 +6026,7 @@
             },
             {
               "id": "rt",
-              "type": "pc",
+              "type": "calc",
               "x": 345,
               "y": 120,
               "label": "RT < Rmin"
@@ -6231,35 +6231,35 @@
           "nodes": [
             {
               "id": "pack",
-              "type": "disk",
+              "type": "battery",
               "x": 55,
               "y": 80,
               "label": "Battery Pack"
             },
             {
               "id": "hub",
-              "type": "lock",
+              "type": "battery",
               "x": 55,
               "y": 175,
               "label": "HUB"
             },
             {
               "id": "psu",
-              "type": "server",
+              "type": "generator",
               "x": 200,
               "y": 80,
               "label": "Power Supply"
             },
             {
               "id": "vcc",
-              "type": "chip",
+              "type": "radio",
               "x": 340,
               "y": 80,
               "label": "Radio (Vcc)"
             },
             {
               "id": "mem",
-              "type": "doc",
+              "type": "chip",
               "x": 340,
               "y": 175,
               "label": "Memory"
@@ -6447,35 +6447,35 @@
           "nodes": [
             {
               "id": "r1",
-              "type": "chip",
+              "type": "resistor",
               "x": 75,
               "y": 55,
               "label": "P1 (2.88 W)"
             },
             {
               "id": "r2",
-              "type": "chip",
+              "type": "resistor",
               "x": 75,
               "y": 120,
               "label": "P2 (1.92 W)"
             },
             {
               "id": "r3",
-              "type": "chip",
+              "type": "resistor",
               "x": 75,
               "y": 185,
               "label": "P3 (0.96 W)"
             },
             {
               "id": "sum",
-              "type": "router",
+              "type": "calc",
               "x": 225,
               "y": 120,
               "label": "Sum / ITxEA"
             },
             {
               "id": "pt",
-              "type": "pc",
+              "type": "meter",
               "x": 345,
               "y": 120,
               "label": "PT = 5.76 W"
@@ -6676,28 +6676,28 @@
           "nodes": [
             {
               "id": "volt",
-              "type": "server",
+              "type": "battery",
               "x": 65,
               "y": 70,
               "label": "Voltage (E)"
             },
             {
               "id": "res",
-              "type": "chip",
+              "type": "resistor",
               "x": 65,
               "y": 170,
               "label": "Resistance (R)"
             },
             {
               "id": "law",
-              "type": "router",
+              "type": "calc",
               "x": 205,
               "y": 120,
               "label": "I = E / R"
             },
             {
               "id": "cur",
-              "type": "pc",
+              "type": "meter",
               "x": 340,
               "y": 120,
               "label": "Current (I)"
@@ -6900,35 +6900,35 @@
           "nodes": [
             {
               "id": "src",
-              "type": "server",
+              "type": "battery",
               "x": 55,
               "y": 120,
               "label": "Source"
             },
             {
               "id": "bus",
-              "type": "switch",
+              "type": "breaker",
               "x": 185,
               "y": 120,
               "label": "Bus"
             },
             {
               "id": "b1",
-              "type": "chip",
+              "type": "resistor",
               "x": 330,
               "y": 50,
               "label": "Branch 1"
             },
             {
               "id": "b2",
-              "type": "chip",
+              "type": "resistor",
               "x": 330,
               "y": 120,
               "label": "Branch 2"
             },
             {
               "id": "b3",
-              "type": "chip",
+              "type": "resistor",
               "x": 330,
               "y": 190,
               "label": "New Branch"
@@ -7143,14 +7143,14 @@
             },
             {
               "id": "gen",
-              "type": "router",
+              "type": "generator",
               "x": 200,
               "y": 120,
               "label": "Rotor / Stator"
             },
             {
               "id": "out",
-              "type": "pc",
+              "type": "wave",
               "x": 345,
               "y": 120,
               "label": "AC Output"
@@ -7337,35 +7337,35 @@
           "nodes": [
             {
               "id": "gen",
-              "type": "server",
+              "type": "generator",
               "x": 55,
               "y": 120,
               "label": "AC Source"
             },
             {
               "id": "sine",
-              "type": "chip",
+              "type": "wave",
               "x": 205,
               "y": 50,
               "label": "Sine Wave"
             },
             {
               "id": "sq",
-              "type": "chip",
+              "type": "wave",
               "x": 205,
               "y": 120,
               "label": "Square/Rect"
             },
             {
               "id": "saw",
-              "type": "chip",
+              "type": "wave",
               "x": 205,
               "y": 190,
               "label": "Sawtooth"
             },
             {
               "id": "scope",
-              "type": "pc",
+              "type": "scope",
               "x": 345,
               "y": 120,
               "label": "Scope"
@@ -7582,28 +7582,28 @@
           "nodes": [
             {
               "id": "pk",
-              "type": "chip",
+              "type": "scope",
               "x": 65,
               "y": 120,
               "label": "Peak (100 V)"
             },
             {
               "id": "pkpk",
-              "type": "pc",
+              "type": "scope",
               "x": 205,
               "y": 55,
               "label": "Pk-Pk (200 V)"
             },
             {
               "id": "rms",
-              "type": "server",
+              "type": "wave",
               "x": 205,
               "y": 185,
               "label": "RMS (70.7 V)"
             },
             {
               "id": "calc",
-              "type": "doc",
+              "type": "calc",
               "x": 345,
               "y": 120,
               "label": "DC Equiv."
@@ -7786,21 +7786,21 @@
           "nodes": [
             {
               "id": "dial",
-              "type": "router",
+              "type": "meter",
               "x": 60,
               "y": 120,
               "label": "Rotary Dial"
             },
             {
               "id": "dmm",
-              "type": "pc",
+              "type": "meter",
               "x": 200,
               "y": 120,
               "label": "Fluke 87V"
             },
             {
               "id": "ckt",
-              "type": "chip",
+              "type": "resistor",
               "x": 340,
               "y": 120,
               "label": "Circuit"
@@ -8000,14 +8000,14 @@
           "nodes": [
             {
               "id": "freq",
-              "type": "server",
+              "type": "wave",
               "x": 60,
               "y": 120,
               "label": "Freq (f)"
             },
             {
               "id": "inv",
-              "type": "router",
+              "type": "calc",
               "x": 200,
               "y": 120,
               "label": "1000 / x"
@@ -8205,28 +8205,28 @@
           "nodes": [
             {
               "id": "tx",
-              "type": "server",
+              "type": "radio",
               "x": 55,
               "y": 120,
               "label": "TX Radio"
             },
             {
               "id": "ant1",
-              "type": "router",
+              "type": "antenna",
               "x": 165,
               "y": 120,
               "label": "TX Antenna"
             },
             {
               "id": "em",
-              "type": "cloud",
+              "type": "wave",
               "x": 265,
               "y": 120,
               "label": "EM Wave"
             },
             {
               "id": "rx",
-              "type": "pc",
+              "type": "antenna",
               "x": 355,
               "y": 120,
               "label": "RX Antenna"
@@ -8418,35 +8418,35 @@
           "nodes": [
             {
               "id": "fup",
-              "type": "server",
+              "type": "wave",
               "x": 55,
               "y": 120,
               "label": "Freq Up"
             },
             {
               "id": "xl",
-              "type": "chip",
+              "type": "inductor",
               "x": 205,
               "y": 65,
               "label": "Inductor (XL)"
             },
             {
               "id": "xc",
-              "type": "disk",
+              "type": "capacitor",
               "x": 205,
               "y": 175,
               "label": "Capacitor (XC)"
             },
             {
               "id": "open",
-              "type": "alert",
+              "type": "breaker",
               "x": 345,
               "y": 65,
               "label": "Open Switch"
             },
             {
               "id": "closed",
-              "type": "shield",
+              "type": "breaker",
               "x": 345,
               "y": 175,
               "label": "Closed Switch"
@@ -8661,35 +8661,35 @@
           "nodes": [
             {
               "id": "r",
-              "type": "chip",
+              "type": "resistor",
               "x": 65,
               "y": 55,
               "label": "R (Const)"
             },
             {
               "id": "xl",
-              "type": "chip",
+              "type": "inductor",
               "x": 65,
               "y": 120,
               "label": "XL (+f)"
             },
             {
               "id": "xc",
-              "type": "disk",
+              "type": "capacitor",
               "x": 65,
               "y": 185,
               "label": "XC (-f)"
             },
             {
               "id": "z",
-              "type": "router",
+              "type": "calc",
               "x": 215,
               "y": 120,
               "label": "Impedance Z"
             },
             {
               "id": "flt",
-              "type": "pc",
+              "type": "scope",
               "x": 345,
               "y": 120,
               "label": "AC Filter"

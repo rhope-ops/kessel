@@ -154,3 +154,23 @@ test('built Block 1 bank, excerpts, glossary, Scholar, and psychometrics pass in
     assert.equal(pictureProblem(item.picture), null, `Invalid picture for ${item.entry}`);
   }
 });
+
+test('Scholar RF and electronics SVG icons render cleanly and Block 1 uses zero mismatched IT icons', async () => {
+  const { ICONS, pictureSvg } = await import('../pictures-svg.mjs');
+  const rfIcons = ['antenna', 'radio', 'battery', 'resistor', 'capacitor', 'inductor', 'fuse', 'breaker', 'wave', 'meter', 'scope', 'atom', 'bolt', 'generator', 'calc'];
+  for (const t of rfIcons) {
+    assert.ok(ICONS.includes(t), `Missing icon ${t} in ICONS`);
+    const pic = { kind: 'steps', alt: t, scene: { nodes: [{ id: 'n1', type: t, x: 100, y: 100, label: t }], links: [] }, steps: [{ caption: t, light: ['n1'] }] };
+    const svg = pictureSvg(pic, 0, { title: t });
+    assert.match(svg, /class="pic-shape"/, `Icon ${t} must draw a .pic-shape element`);
+  }
+  const s1 = JSON.parse(fs.readFileSync(path.join(ROOT, 'scholar-B1.json'), 'utf8'));
+  const items = Object.values(s1.units).flat();
+  const legacyIt = new Set(['pc', 'router', 'server', 'switch', 'cloud']);
+  for (const item of items) {
+    for (const n of item.picture.scene.nodes) {
+      assert.ok(!legacyIt.has(n.type), `Scholar item ${item.entry} node ${n.id} still uses legacy IT icon "${n.type}"`);
+    }
+  }
+});
+
