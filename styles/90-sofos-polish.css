@@ -1,5 +1,5 @@
 /* Sofos UI upgrades ported to Kessel: header tools, 4-pillar tones, SRS Drill, Flagged/Review, Tutorial, mobile CTA & 24px polish. */
-
+@layer components {
 .header-tools {
   display: inline-flex;
   align-items: center;
@@ -16,9 +16,9 @@
   min-width: 44px;
   min-height: 44px;
   padding: 0;
-  border-radius: var(--r2, 10px);
-  border: 2px solid var(--control, rgba(128, 128, 128, 0.25));
-  background: var(--sheet, transparent);
+  border-radius: var(--r2);
+  border: 1px solid var(--control);
+  background: var(--sheet);
   color: inherit;
   cursor: pointer;
 }
@@ -49,6 +49,14 @@ html[data-theme="dark"] .theme-toggle .ico-moon {
   display: block;
 }
 
+.ghost-btn {
+  min-height: 44px;
+  padding: 0 12px;
+  font-size: var(--t3);
+  border-color: var(--control);
+  background: transparent;
+}
+
 header .screens button[data-tone="blue"][aria-current="page"],
 header .screens button[data-tone="blue"][aria-current="page"]:hover {
   color: var(--blue);
@@ -57,14 +65,14 @@ header .screens button[data-tone="blue"][aria-current="page"]:hover {
 
 header .screens button[data-tone="scholar"][aria-current="page"],
 header .screens button[data-tone="scholar"][aria-current="page"]:hover {
-  color: var(--scholar, #14b8a6);
-  border-bottom-color: var(--scholar, #14b8a6);
+  color: var(--scholar);
+  border-bottom-color: var(--scholar);
 }
 
 header .screens button[data-tone="violet"][aria-current="page"],
 header .screens button[data-tone="violet"][aria-current="page"]:hover {
-  color: var(--violet, #8b5cf6);
-  border-bottom-color: var(--violet, #8b5cf6);
+  color: var(--violet);
+  border-bottom-color: var(--violet);
 }
 
 /* Full-width rationales and 24px vertical rhythm */
@@ -127,7 +135,7 @@ header .screens button[data-tone="violet"][aria-current="page"]:hover {
   min-height: 44px;
   padding: 0 12px;
   border-radius: var(--r2);
-  border: 2px solid var(--control);
+  border: 1px solid var(--control);
   background: var(--sheet);
   color: var(--ink);
   font: 700 var(--t3)/1 var(--f-display);
@@ -205,14 +213,14 @@ header .screens button[data-tone="violet"][aria-current="page"]:hover {
 .srs-bar {
   height: 8px;
   border-radius: 999px;
-  background: rgba(128, 128, 128, 0.2);
+  background: var(--rule);
   overflow: hidden;
 }
 
 .srs-bar span {
   display: block;
   height: 100%;
-  background: var(--scholar, #14b8a6);
+  background: var(--scholar);
   transition: width 0.25s ease;
 }
 
@@ -238,7 +246,7 @@ header .screens button[data-tone="violet"][aria-current="page"]:hover {
 
 .srs-answer {
   padding-top: 14px;
-  border-top: 1px solid var(--rule, rgba(128, 128, 128, 0.2));
+  border-top: 1px solid var(--rule);
   line-height: 1.6;
 }
 
@@ -259,14 +267,14 @@ header .screens button[data-tone="violet"][aria-current="page"]:hover {
 }
 
 .srs-rate small {
-  opacity: 0.78;
+  color: var(--muted);
   font-size: 0.8rem;
 }
 
-.srs-again { border-color: #ef4444; }
-.srs-hard { border-color: #f59e0b; }
-.srs-good { border-color: #3b82f6; }
-.srs-easy { border-color: #10b981; }
+.srs-again { border-color: var(--bad); color: var(--bad); }
+.srs-hard { border-color: var(--gold); color: var(--gold); }
+.srs-good { border-color: var(--blue); color: var(--blue); }
+.srs-easy { border-color: var(--good); color: var(--good); }
 
 .srs-hint {
   font-size: 0.85rem;
@@ -294,8 +302,8 @@ header .screens button[data-tone="violet"][aria-current="page"]:hover {
   width: 100%;
   min-height: 56px;
   padding: 10px 12px;
-  border-radius: 8px;
-  border: 1px solid var(--rule, rgba(128, 128, 128, 0.3));
+  border-radius: var(--r2);
+  border: 1px solid var(--rule);
   background: transparent;
   color: inherit;
   font: inherit;
@@ -339,16 +347,22 @@ header .screens button[data-tone="violet"][aria-current="page"]:hover {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: rgba(128, 128, 128, 0.35);
+  background: var(--rule);
 }
 
 .tutorial-dots .dot.active {
-  background: var(--blue, #3b82f6);
+  background: var(--blue);
   transform: scale(1.25);
 }
 
 .tutorial-actions {
   justify-content: space-between;
+}
+
+.tutorial-actions-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
 }
 
 /* Scholar & link-button wrapping (prevents mobile clipping/overflow on long term names) */
@@ -366,21 +380,29 @@ header .screens button[data-tone="violet"][aria-current="page"]:hover {
   touch-action: pan-x pan-y;
 }
 
-/* Mobile CTA widths (Sofos build 19) */
+/* Mobile CTA widths (scoped away from Scholar nav and dialog actions) */
 @media (max-width: 640px) {
   .srs-ratings {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .actions button,
-  .navrow button,
+  .actions:not(dialog .actions) button,
+  .navrow:not(.scholar-nav):not(.scholar-q-nav) button,
   .tutorial-actions button {
     width: 100%;
     min-height: 44px;
   }
-  .actions {
+  .actions:not(dialog .actions):not(.tutorial-actions) {
     flex-direction: column;
   }
-  .navrow {
+  .tutorial-actions {
+    flex-wrap: wrap;
+  }
+  .tutorial-actions-right {
+    display: flex;
+    width: 100%;
+    gap: 10px;
+  }
+  .navrow:not(.scholar-nav):not(.scholar-q-nav) {
     grid-template-columns: 1fr;
   }
 }
@@ -390,4 +412,5 @@ header .screens button[data-tone="violet"][aria-current="page"]:hover {
   .tutorial-dots .dot {
     transition: none;
   }
+}
 }

@@ -42,7 +42,7 @@ export function scholarListHtml({block, units, unit, items, done = {}, todo = nu
     <div class="panel gloss-tools scholar-find"><label class="field" for="scholar-search">Find a term<input id="scholar-search" type="search" value="${escape(query)}" placeholder="Term or words, all ${LABEL.sections}" autocomplete="off"></label></div>
     <p class="status count" role="status">${searching ? `${plural(matches.length, 'match', 'matches')} in ${LABEL.Group} ${block.id}` : `${plural(items.length,'term')} · ${items.filter(it => (done[it.id] || 0) === it.questions.length).length} done`}</p>${lead}
     <ul class="scholar-list">${(searching ? matches : items).map(row).join('')}</ul>
-    <div class="navrow actions"><button id="back">${backLabel('Mode')}</button></div>`;
+    <div class="navrow actions"><button id="back">${backLabel('Learn')}</button></div>`;
 }
 // The tiles of a Scholar question: the other modes' tiles, except that after the reveal a choice nobody picked stays neutral
 // and keeps its why.

@@ -180,7 +180,7 @@ export function renderExamHub() {
 }
 
 // SRS Drill screen (ported from Sofos).
-export function renderDrill() {
+export function renderDrill(focusHint = null) {
   const block = currentGroup();
   const entries = shared.glossary?.entries || [];
   if (!shared.drillState || shared.drillState.blockId !== block.id || (shared.drillState.queue.length === 0 && shared.drillState.index === 0 && entries.length > 0)) {
@@ -194,9 +194,9 @@ export function renderDrill() {
   if ($('#drill-all')) $('#drill-all').onclick = () => {
     const all = buildDrillQueue(entries, block.id, { includeAll: true });
     shared.drillState = { blockId: block.id, includeAll: true, queue: all.queue, index: 0, flipped: false };
-    renderDrill();
+    renderDrill('term');
   };
-  if ($('#drill-flip')) $('#drill-flip').onclick = () => { ds.flipped = true; renderDrill(); };
+  if ($('#drill-flip')) $('#drill-flip').onclick = () => { ds.flipped = true; renderDrill('rate'); };
   main.querySelectorAll('[data-srs-rate]').forEach(btn => btn.onclick = () => {
     const card = ds.queue[ds.index];
     if (!card) return;
@@ -204,17 +204,26 @@ export function renderDrill() {
     if (btn.dataset.srsRate === 'again') ds.queue.push(card);
     ds.index += 1;
     ds.flipped = false;
-    renderDrill();
+    renderDrill('term');
   });
   main.querySelectorAll('[data-open-term]').forEach(btn => btn.onclick = () => {
     shared.glossEntry = btn.dataset.openTerm;
     shared.glossReturn = 'drill';
     navigate('glossary');
   });
+  if (focusHint === 'rate') {
+    main.querySelector('[data-srs-rate]')?.focus({ preventScroll: true });
+    announce('Answer revealed. Choose a rating.');
+  } else if (focusHint === 'term') {
+    const heading = main.querySelector('.srs-term') || main.querySelector('h1');
+    if (heading) { heading.tabIndex = -1; heading.focus({ preventScroll: true }); }
+    const nextCard = ds.queue[ds.index];
+    announce(nextCard ? `Next term: ${nextCard.term}` : 'SRS drill session complete.');
+  }
 }
 
 // Dedicated Flagged Items screen (ported from Sofos).
-export function renderFlagged() {
+export function renderFlagged(restoreFocus = false) {
   const block = currentGroup();
   const items = collectFlaggedItems(shared.flags, shared.bank, block.id);
   main.innerHTML = flaggedScreenHtml({ items, block });
@@ -227,13 +236,18 @@ export function renderFlagged() {
   };
   main.querySelectorAll('[data-unflag-key]').forEach(btn => btn.onclick = () => {
     writeFlags(btn.dataset.unflagKey, null);
-    renderFlagged();
+    renderFlagged(true);
+    announce('Flag removed.');
   });
   main.querySelectorAll('[data-flag-note]').forEach(ta => ta.onchange = () => {
     const key = ta.dataset.flagNote;
     const old = shared.flags[key];
     if (old) writeFlags(key, { ...old, note: ta.value.trim(), at: new Date().toISOString() });
   });
+  if (restoreFocus) {
+    const target = main.querySelector('[data-unflag-key]') || main.querySelector('h1');
+    if (target) { if (target.tagName === 'H1') target.tabIndex = -1; target.focus({ preventScroll: true }); }
+  }
 }
 
 // Dedicated Missed Questions review screen (ported from Sofos).
@@ -250,10 +264,15 @@ export function renderMissedList() {
 }
 
 // Interactive Onboarding Tutorial screen (ported from Sofos).
-export function renderTutorial() {
+export function renderTutorial(restoreFocus = false) {
   const idx = Number(shared.tutorialStep || 0);
   main.innerHTML = tutorialHtml(idx);
-  if ($('#tut-prev')) $('#tut-prev').onclick = () => { shared.tutorialStep = Math.max(0, idx - 1); renderTutorial(); };
+  if ($('#tut-prev')) $('#tut-prev').onclick = () => { shared.tutorialStep = Math.max(0, idx - 1); renderTutorial(true); };
+  if ($('#tut-skip')) $('#tut-skip').onclick = () => {
+    markTutorialDone();
+    shared.tutorialStep = 0;
+    navigate('blocks');
+  };
   if ($('#tut-next')) $('#tut-next').onclick = () => {
     if (idx >= TUTORIAL_CARDS.length - 1) {
       markTutorialDone();
@@ -261,9 +280,13 @@ export function renderTutorial() {
       navigate('blocks');
     } else {
       shared.tutorialStep = idx + 1;
-      renderTutorial();
+      renderTutorial(true);
     }
   };
+  if (restoreFocus) {
+    const h1 = main.querySelector('h1');
+    if (h1) { h1.tabIndex = -1; h1.focus({ preventScroll: true }); }
+  }
 }
 /** Draw the card setup (units or a saved set) and bind it: set choice, unit choice, Manage sets, Study and Back. */
 export function renderCardsSetup() {

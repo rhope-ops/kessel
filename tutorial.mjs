@@ -91,7 +91,10 @@ export function tutorialHtml(stepIndex = 0) {
       </div>
       <div class="actions tutorial-actions">
         <button type="button" id="tut-prev"${idx === 0 ? ' disabled' : ''}>Back</button>
-        <button type="button" class="primary" id="tut-next">${isLast ? 'Start studying' : 'Next'}</button>
+        <div class="tutorial-actions-right">
+          ${isLast ? '' : '<button type="button" class="small" id="tut-skip">Skip</button>'}
+          <button type="button" class="primary" id="tut-next">${isLast ? 'Start studying' : 'Next'}</button>
+        </div>
       </div>
     </section>`;
 }

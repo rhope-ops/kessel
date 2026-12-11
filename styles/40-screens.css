@@ -6,18 +6,18 @@
 .welcome-form{gap:16px}
 .first-lede{margin:0}
 .first-blocks{display:contents}
-.first-block{border:1px solid var(--rule);border-left:4px solid var(--tone);display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;text-align:left;font:inherit;letter-spacing:0;text-transform:none;white-space:normal;color:var(--ink);cursor:pointer;& .step-head{flex:1;min-width:0;min-height:48px;align-content:center}&::after{content:"";flex:none;width:9px;height:9px;border-right:2px solid var(--tone);border-top:2px solid var(--tone);transform:rotate(45deg)}}
+.first-block{border:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;text-align:left;font:inherit;letter-spacing:0;text-transform:none;white-space:normal;color:var(--ink);cursor:pointer;& .step-head{flex:1;min-width:0;min-height:48px;align-content:center}&::after{content:"";flex:none;width:9px;height:9px;border-right:2px solid var(--tone);border-top:2px solid var(--tone);transform:rotate(45deg)}}
 .first-title{grid-column:1;font-weight:700;font-size:var(--t6);line-height:1.05;letter-spacing:.01em;text-transform:uppercase;text-wrap:balance}
 .first-links{margin:0;display:flex;flex-wrap:wrap;gap:4px 24px}
 .welcome-actions{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:12px;& button{width:100%}@media (max-width:640px){grid-auto-flow:row}}
 .privacy-note{font-size:var(--t2);color:var(--muted)}
-.hub-head{grid-template-columns:minmax(0,1fr) auto;column-gap:16px;& .comm-badge{grid-column:2;grid-row:1/span 2;align-self:center;width:140px}@media (max-width:640px){& .comm-badge{width:96px}}}
-.block-figures{display:flex;flex-wrap:wrap;margin:2px 0 4px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);& div{padding:8px 16px 8px 0;margin-right:16px;border-right:1px solid var(--rule);&:last-child{border-right:0;margin-right:0}}
-  & dd{font-size:var(--t7);line-height:1.05;& small{font-size:var(--t3)}}
+.hub-head{display:grid;gap:4px}
+.block-figures{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:2px 0 4px;padding:8px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);& div{padding:4px 10px}& div+div{border-left:1px solid var(--rule)}
+  & dd{font-size:var(--t7);line-height:1.05;font-variant-numeric:tabular-nums;& small{font-size:var(--t3)}}
   & [data-tone] :is(dt,dd){color:var(--tone)}}
 /* Exam setup figures (Questions · Time limit · Pass) and block figures (Units · Standard · Hard · Exams) on phones: one row
    from 360 px (no wrapped cell, no empty border). */
-:is(.exam-figures,.block-figures){@media (max-width:640px){flex-wrap:nowrap;& div{flex:0 1 auto;min-width:0;padding-right:10px;margin-right:10px}& dd{font-size:var(--t6);white-space:nowrap;& small{font-size:var(--t2)}}}}
+:is(.exam-figures,.block-figures){@media (max-width:640px){& div{min-width:0;padding:2px 6px}& dd{font-size:var(--t6);white-space:nowrap;& small{font-size:var(--t2)}}}}
 /* Single-action rule (both layouts): a button that stands alone in a box takes the right column of a
    two-column grid, the width and place of Next in .navrow (Blocks Mode, Resume, Take exam). */
 .block-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;& >button{grid-column:2;width:100%}}
@@ -36,9 +36,9 @@
   @media (max-width:640px){grid-template-columns:repeat(2,minmax(0,1fr));& >.label{grid-column:1/-1}}}
 /* Mode hub: three tiles, then the Exam entry (violet). */
 .type-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:10px;
-  & .card{min-height:112px;padding:14px 16px;gap:4px;border-color:var(--tone);border-left-width:4px;& >strong{color:var(--tone)}
+  & .card{min-height:112px;padding:14px 16px;gap:4px;border-color:var(--tone);& >strong{color:var(--tone)}
     @media (hover:hover){&:hover:not(:disabled){background:var(--tone-soft)}}}
-  & [data-study="glossary"]{--tone:var(--scholar);--tone-soft:var(--scholar-soft);--tone-ink:var(--scholar-ink)}
+  & [data-study="glossary"]{--tone:var(--scholar);--tone-soft:var(--scholar-soft);--tone-ink:var(--blue-ink)}
   @media (max-width:640px){grid-template-columns:repeat(2,minmax(0,1fr));& [data-study="glossary"]{grid-column:1/-1}& .card{min-height:96px;padding:12px}}}
 .exam-divider{display:flex;align-items:center;gap:12px;color:var(--muted);font:600 var(--t2)/1 var(--f-display);letter-spacing:.12em;text-transform:uppercase;&::before,&::after{content:"";flex:1;border-top:1px solid var(--rule)}}
 .exam-entry{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:12px 10px;padding:16px 18px;cursor:default;& h2{color:var(--violet);font-size:var(--t5);letter-spacing:.02em}& >button{grid-column:2;width:100%}@media (max-width:640px){padding:14px;& >.exam-entry-text{grid-column:1/-1}}}

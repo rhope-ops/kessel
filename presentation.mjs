@@ -102,6 +102,8 @@ export const nextLabel = text => `<span class="lbl">${escape(text)}${ICON.next}<
  * nobody picked keeps its why but is not marked red).
  * @returns {string} the HTML.
  */
+const formatSci = text => escape(text).replace(/\b10\^([+-]?\d+)\b/g, (_, exp) => `10<sup>${exp.replace('-', '−')}</sup>`);
+
 export function answersHtml(q,c,{assisted,reviewing=false,neutralUnpicked=false}) {
   const revealed=['correct','revealed'].includes(c.resolved)||assisted&&c.stage>=4;
   return c.order.map((id,i)=>{
@@ -114,7 +116,7 @@ export function answersHtml(q,c,{assisted,reviewing=false,neutralUnpicked=false}
     const label=correct?(c.resolved==='revealed'?'Answer revealed':'Correct'):incorrect?'Incorrect':'';
     return `<button class="item${correct?' correct':''}${incorrect?' wrong':''}${eliminated&&!revealed?' eliminated':''}" data-answer="${escape(id)}" ${reviewing||c.resolved?'aria-disabled="true"':eliminated?'disabled':''}>
       <span class="letter ${correct?'correct-label':incorrect?'incorrect-label':''}" aria-hidden="true">${marker}</span>
-      <span class="answer-body">${label?`<span class="sr-only">${label}: </span>`:''}<span class="answer-text"><span>${escape(a.text)}</span></span><span class="back${correct||wrong||revealed||c.resolved==='missed'&&chosenWrong?'':' pending'}"><em>${escape(a.rationale)}</em></span></span>
+      <span class="answer-body">${label?`<span class="sr-only">${label}: </span>`:''}<span class="answer-text"><span>${formatSci(a.text)}</span></span><span class="back${correct||wrong||revealed||c.resolved==='missed'&&chosenWrong?'':' pending'}"><em>${formatSci(a.rationale)}</em></span></span>
     </button>`;
   }).join('');
 }

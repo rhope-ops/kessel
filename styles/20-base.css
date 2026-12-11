@@ -3,7 +3,7 @@
 body{margin:0;padding:0;min-height:100vh;background:var(--paper);color:var(--ink);font:400 var(--t4)/1.55 var(--f-body);overflow-anchor:none;-webkit-text-size-adjust:100%}
 @layer base{
 *{box-sizing:border-box}
-html{scroll-padding-top:calc(var(--header-cover) + 12px);scrollbar-gutter:stable}
+html{scroll-padding-top:calc(var(--header-cover) + 12px);scrollbar-gutter:stable;scrollbar-width:thin;scrollbar-color:var(--control) var(--paper)}
 :is(h1,h2,h3){font-family:var(--f-display);font-weight:700;line-height:1.05;letter-spacing:.01em;text-transform:uppercase;text-wrap:balance;margin:0}
 h1{font-size:var(--t8);@media (max-width:640px){font-size:var(--t7)}}
 h2{font-size:var(--t6)}
@@ -18,7 +18,8 @@ a{color:var(--blue)}
 fieldset{border:0;margin:0;padding:0;min-width:0}
 legend{padding:0;font-weight:600;margin-bottom:8px}
 mark{background:var(--good-soft);color:var(--good);border-radius:var(--r1);padding:0 .15em;margin:0 -.15em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+sup{font-size:.72em;line-height:0;vertical-align:.42em;font-variant-numeric:tabular-nums}
 :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 main:focus-visible{outline:none}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}:is(.save-toast,.perfect,.flash-card,.knob,.srs-bar span,.tutorial-dots .dot){animation:none;transition:none}}
 }

@@ -202,7 +202,7 @@ function openSettingsDialog() {
         <label class="settings-switch-row" for="settings-dark">
           <span class="settings-switch-label">Dark theme</span>
           <input type="checkbox" id="settings-dark" role="switch" class="sw-input"${dark ? ' checked' : ''}>
-          <span class="track-sw" aria-hidden="true"><span class="knob"></span></span>
+          <span class="track-sw" aria-hidden="true"><span class="knob"><svg class="ico-sun" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3 3l1.4 1.4M11.6 11.6L13 13M3 13l1.4-1.4M11.6 4.4L13 3"/></svg><svg class="ico-moon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 9.5A5.5 5.5 0 1 1 6.5 3a4.5 4.5 0 0 0 6.5 6.5z"/></svg></span></span>
         </label>
         <label class="settings-switch-row" for="settings-pin-question">
           <span class="settings-switch-label">Pin question while scrolling</span>
@@ -398,7 +398,7 @@ try {
     if(shared.exam.submitted){finalizeExam();shared.resultsKind=sessionDone()&&!wasLive?'study':'exam';if(wasLive){shared.step='exam-results';shared.examFilter='missed';shared.groupId=shared.exam.block;shared.sections=allSections();}}
     else{shared.step='exam';shared.groupId=shared.exam.block;shared.sections=allSections();}
   }
-  $('#app-version').textContent = `${APP.name} · v${APP_VERSION}`;
+  $('#app-version').textContent = `${APP.name} · v${APP_VERSION} · 11 Dec 2026`;
   render();loadExtras().catch(()=>{});  // optional data never stops the app
 } catch (error) {
   // Offline is the likely cause only when the browser reports it; Diagnostics needs a bank.

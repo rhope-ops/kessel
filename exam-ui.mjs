@@ -17,7 +17,7 @@ import { cardForQuestion, cardKey, manualHas } from './flashcards.mjs';
 import { openTermPop, reviewGloss } from './glossary-ui.mjs';
 import { keyTerms } from './glossary.mjs';
 import { understandingRecord } from './learning.mjs';
-import { centreSheet, headerHeight, keepScroll, navigate, phoneBars, render, showDialog, syncScreens } from './nav.mjs';
+import { centreSheet, confirmDialog, headerHeight, keepScroll, navigate, phoneBars, render, showDialog, syncScreens } from './nav.mjs';
 import { saveButton } from './presentation.mjs';
 import * as screens from './screens.mjs';
 import { allSections, currentGroup, noteGroup, sessionOpen } from './session.mjs';
@@ -92,8 +92,12 @@ export function examTick(){
     if($('#exam-time-fill'))$('#exam-time-fill').style.width=`${(100*(1-left/EXAM.limitMs)).toFixed(2)}%`;
   }
   // Spoken warnings at 10, 5 and 1 minute left (the timer itself is not live).
-  const minute=[10,5,1].find(m=>left<=m*60000&&left>m*60000-1500);
-  if(minute&&shared.examAnnounced!==minute){shared.examAnnounced=minute;$('#answer-status').textContent=`${minute} ${minute===1?'minute':'minutes'} left in the exam.`;}
+  if (!(shared.examAnnounced instanceof Set)) shared.examAnnounced = new Set();
+  const minute = [10, 5, 1].find(m => left <= m * 60000 && !shared.examAnnounced.has(m));
+  if (minute) {
+    shared.examAnnounced.add(minute);
+    $('#answer-status').textContent = `${minute} ${minute === 1 ? 'minute' : 'minutes'} left in the exam.`;
+  }
 }
 // Bring the question sheet under the header after a jump (navigator, Previous/Next, next blank); wide screens centre it.
 export function showExamQuestion(){
@@ -109,6 +113,11 @@ function openSubmitCheck(){
   showDialog('Submit exam',screens.submitCheckHtml(shared.exam),()=>{
     dialog.querySelectorAll('[data-exam-jump]').forEach(b=>b.onclick=()=>{dialog.close();sendExam({type:'goto',index:Number(b.dataset.examJump)});$('#exam-stem')?.focus({preventScroll:true});showExamQuestion();});
     $('#exam-confirm-submit').onclick=()=>sendExam({type:'submit'});
+    if($('#exam-abandon'))$('#exam-abandon').onclick=()=>{
+      confirmDialog('Abandon exam','Leave this exam without saving a score or updating your stats?','Abandon exam',()=>{
+        shared.exam=null;shared.examAnnounced=null;persist('exam',null);syncScreens();navigate('exam-hub');
+      },'Not scored');
+    };
   },{label:`${c.answered} of ${shared.exam.pool.length} answered`,closeFirst:true,tone:'violet'});
 }
 /**

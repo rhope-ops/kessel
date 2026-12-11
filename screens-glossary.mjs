@@ -112,7 +112,7 @@ export function glossaryHtml({block, g, list, query, unit, entry, questionCount,
     ${jump}</div>
     <p class="status count" role="status">${plural(list.length,'term')}</p>
     <div class="gloss-list">${sections || `<p class="muted gloss-empty">No terms match. Try a shorter word${unit ? `, or choose All ${LABEL.sections}` : ''}.</p>`}</div>
-    <div class="navrow actions">${toCard ? `<button id="gloss-card">${backLabel(toCard)}</button>` : `<button id="back">${backLabel('Mode')}</button>`}</div>`;
+    <div class="navrow actions">${toCard ? `<button id="gloss-card">${backLabel(toCard)}</button>` : `<button id="back">${backLabel('Learn')}</button>`}</div>`;
 }
 
 // A definition's first sentence and the rest ('' when it has one sentence). A dot after a capital letter (U.S.) does not end it.

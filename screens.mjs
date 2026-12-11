@@ -66,7 +66,7 @@ export function blocksHtml({bank, nickname, open, understanding, missedReview, s
       const head = `<summary><span class="step-head"><span class="num">${LABEL.Group} ${block.id}</span><h2>${escape(block.title)}</h2></span></summary>`;
       return `<details class="panel block-card" data-tone="blue" name="block-list"${open}>${head}
         <dl class="block-figures"><div><dt>${LABEL.Sections}</dt><dd>${block.units.length}</dd></div><div><dt>Standard</dt><dd>${count}</dd></div><div data-tone="gold"><dt>Hard</dt><dd>${hard}</dd></div>${exams?`<div data-tone="violet"><dt>Exams</dt><dd>${exams}</dd></div>`:''}</dl>
-        ${(more => `${more.facts}<div class="block-actions">${more.button}<button data-block="${block.id}" class="primary" ${count ? '' : 'disabled'}>${nextLabel('Mode')}</button></div>`)(extra(block))}</details>
+        ${(more => `${more.facts}<div class="block-actions">${more.button}<button data-block="${block.id}" class="primary" ${count ? '' : 'disabled'}>${nextLabel('Practice')}</button></div>`)(extra(block))}</details>
 `;
     }).join('')}
     ${forReview}`;

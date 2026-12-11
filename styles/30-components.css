@@ -17,9 +17,8 @@ html:has(header.nav-only){--header-cover:calc(var(--header-height) - var(--top-r
 #home{display:flex;align-items:center;gap:10px;margin-right:auto;min-height:44px;text-decoration:none;color:inherit;
   & strong{font-weight:700;font-size:var(--t5);letter-spacing:.04em;& span{color:var(--muted);font-weight:500}}
   html[data-exam="live"] &{pointer-events:none}}
-/* Header mark: the ICF/SEC app logo, the Epsilon element tile (kit tiles v3, the Administrator, 2026-12-01): epsilon-app-element-white in the
-   light theme (blue letter and compass on a white tile with a grey edge), epsilon-app-element-blue in the dark theme (white letter, yellow
-   compass, blue tile). The halo parts are in the tile colour. A Windows contrast theme draws a plain tile (styles/50-utilities.css). */
+/* Header mark: the Epsilon element tile (kit tiles v3, the Administrator, 2026-12-01): white tile with blue letter/compass in light theme,
+   blue tile with white letter and gold compass in dark theme. Windows contrast themes draw a plain tile (styles/50-utilities.css). */
 .mark{--mark-tile:#FFFFFF;--mark-letter:#00308F;--mark-compass:#00539F;--mark-edge:#C9D2DD;display:block;width:44px;height:44px;flex:0 0 44px;@media (max-width:640px){width:38px;height:38px;flex-basis:38px}}
 :root[data-theme="dark"] .mark{--mark-tile:#00308F;--mark-letter:#FFFFFF;--mark-compass:#FFCD00;--mark-edge:none}
 .mark-tile{fill:var(--mark-tile);stroke:var(--mark-edge);stroke-width:12}
@@ -33,24 +32,29 @@ html:has(header.nav-only){--header-cover:calc(var(--header-height) - var(--top-r
   & button{flex:none;min-height:44px;padding:3px 10px 0;border:0;border-bottom:3px solid transparent;border-radius:0;background:transparent;color:var(--muted);font-size:var(--t3);
     @media (max-width:640px){flex:1 1 0;min-width:0;padding:3px 4px 0;font-size:var(--t2)}
     &:hover:not([aria-disabled="true"]){color:var(--ink);border-bottom-color:var(--control)}}}
-[data-screen-link]{&[aria-current="page"]{color:var(--blue);border-color:var(--blue)}&[aria-disabled="true"]{opacity:.4}html[data-exam="live"] &{display:none}}
-.track-sw{position:relative;display:block;width:42px;height:22px;flex:0 0 42px;border-radius:var(--rp);border:2px solid var(--muted);background:var(--paper);transition:background .2s,border-color .2s}
-.knob{position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:var(--muted);display:grid;place-items:center;transition:transform .2s,background .2s;& svg{width:10px;height:10px;fill:none;stroke:var(--sheet);stroke-width:2;stroke-linecap:round}}
-.ico-moon{display:none}
+header .screens button[data-screen-link]{border-color:transparent;color:var(--muted);
+  &:hover:not([aria-disabled="true"]){color:var(--ink);border-bottom-color:var(--control)}
+  &[aria-current="page"]{color:var(--tone);border-bottom-color:var(--tone);font-weight:700}
+  &[aria-disabled="true"]{opacity:.4}
+  html[data-exam="live"] &{display:none}}
+.track-sw{position:relative;display:block;width:44px;height:24px;flex:0 0 44px;border-radius:var(--rp);border:2px solid var(--muted);background:var(--sheet);transition:background .2s,border-color .2s}
+.knob{position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:var(--muted);display:grid;place-items:center;transition:transform .2s cubic-bezier(.16,1,.3,1),background .2s;& svg{width:11px;height:11px;fill:none;stroke:var(--sheet);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}}
+.track-sw .ico-sun{display:block}
+.track-sw .ico-moon{display:none}
 .sw-input:checked+.track-sw{border-color:var(--blue);background:var(--blue-soft);& .knob{transform:translateX(20px);background:var(--blue)}& .ico-sun{display:none}& .ico-moon{display:block}}
 .sw-input{position:absolute;opacity:0;width:1px;height:1px;&:focus-visible+.track-sw{outline:3px solid var(--focus);outline-offset:2px}}
 .tools-toggle{flex:none;width:44px;min-height:44px;padding:0;&[aria-expanded="true"]{border-color:var(--blue);color:var(--blue)}}
 .gear{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
-.tools-menu{position:absolute;top:calc(100% - 4px);right:var(--gutter);z-index:6;display:grid;gap:6px;min-width:13rem;padding:8px;background:var(--sheet);border:1px solid var(--rule);border-radius:var(--r3);box-shadow:var(--shadow);& button{width:100%;justify-content:flex-start;min-height:44px;font-size:var(--t3)}& .menu-status{margin:0;padding:4px 6px;font-size:var(--t2);line-height:1.3;border-top:1px solid var(--rule);&:empty{display:none}}& .menu-link{display:inline-flex;align-items:center;justify-content:flex-start;width:100%;min-height:44px;padding:0 16px;border-radius:var(--r2);border:2px solid var(--control);background:var(--sheet);color:var(--ink);font:700 var(--t3)/1 var(--f-display);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;white-space:nowrap;touch-action:manipulation;@media (hover:hover){&:hover{border-color:var(--tone)}}}}
+.tools-menu{position:absolute;top:calc(100% - 4px);right:var(--gutter);z-index:6;display:grid;gap:6px;min-width:13rem;padding:8px;background:var(--sheet);border:1px solid var(--rule);border-radius:var(--r3);box-shadow:var(--shadow);& button{width:100%;justify-content:flex-start;min-height:44px;font-size:var(--t3)}& .menu-status{margin:0;padding:4px 6px;font-size:var(--t2);line-height:1.3;border-top:1px solid var(--rule);&:empty{display:none}}& .menu-link{display:inline-flex;align-items:center;justify-content:flex-start;width:100%;min-height:44px;padding:0 16px;border-radius:var(--r2);border:1px solid var(--control);background:var(--sheet);color:var(--ink);font:700 var(--t3)/1 var(--f-display);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;white-space:nowrap;touch-action:manipulation;@media (hover:hover){&:hover{border-color:var(--tone)}}}}
 .menu-toggle{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;padding:0 4px 4px 6px;border-bottom:1px solid var(--rule);margin-bottom:2px;font:700 var(--t3)/1.2 var(--f-display);letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
 /* Work column and panels */
 main{display:flex;flex-direction:column;gap:20px;max-width:calc(var(--col) + 32px);margin:0 auto;padding:28px max(16px,env(safe-area-inset-right,0px)) 64px max(16px,env(safe-area-inset-left,0px));min-height:60vh;& >*{margin:0}
-  @media (max-width:640px){padding:16px max(11px,env(safe-area-inset-right,0px)) 40px max(11px,env(safe-area-inset-left,0px));gap:12px}}
-.panel{background:var(--sheet);border:1px solid var(--rule);border-radius:var(--r3);padding:18px 20px;display:grid;gap:12px;align-content:start;& >*{margin:0}&[data-tone]{border-left:4px solid var(--tone)}@media (max-width:640px){padding:14px 13px}}
+  @media (max-width:640px){padding:16px max(16px,env(safe-area-inset-right,0px)) 40px max(16px,env(safe-area-inset-left,0px));gap:12px}}
+.panel{background:var(--sheet);border:1px solid var(--rule);border-radius:var(--r3);padding:18px 20px;display:grid;gap:12px;align-content:start;& >*{margin:0}@media (max-width:640px){padding:14px 13px}}
 .page-head{display:grid;gap:4px}
 .step-head{display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 12px;& .num{grid-column:1/-1;font-weight:600;font-size:var(--t2);letter-spacing:.12em;color:var(--tone);text-transform:uppercase;line-height:1.2}& h2{grid-column:1}& >button{grid-column:2;grid-row:2}}
 /* Buttons: all-caps display face; cards, answers and link buttons opt out. */
-button{font:700 var(--t4)/1 var(--f-display);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;min-height:48px;padding:0 16px;border-radius:var(--r2);border:2px solid var(--control);background:var(--sheet);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;max-width:100%;touch-action:manipulation;
+button{font:700 var(--t4)/1 var(--f-display);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;min-height:48px;padding:0 16px;border-radius:var(--r2);border:1px solid var(--control);background:var(--sheet);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;max-width:100%;touch-action:manipulation;
   @media (hover:hover){&:hover:not(:disabled):not([aria-disabled="true"]){border-color:var(--tone)}}
   &[data-tone]{border-color:var(--tone);color:var(--tone)}
   &.primary{background:var(--tone);border-color:var(--tone);color:var(--tone-ink);&:hover:not(:disabled){filter:brightness(1.08)}}
@@ -69,19 +73,17 @@ a.link-button{display:inline-flex;align-items:center}
 .toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 /* Inputs. Selects sit in a .selwrap, which draws the disclosure chevron. */
 :is(input,select,textarea){font:inherit;font-weight:500;color:var(--ink)}
-:is(input:not([type=checkbox]):not([type=radio]),textarea){min-height:48px;padding:0 12px;border:2px solid var(--control);border-radius:var(--r2);background:var(--sheet);width:100%;max-width:100%}
+:is(input:not([type=checkbox]):not([type=radio]),textarea){min-height:48px;padding:0 12px;border:1px solid var(--control);border-radius:var(--r2);background:var(--sheet);width:100%;max-width:100%}
 textarea{padding:10px 12px;min-height:120px;resize:vertical;display:block}
 input[type=checkbox],input[type=radio]{width:20px;height:20px;flex:0 0 20px;margin:0;accent-color:var(--blue)}
-select{-webkit-appearance:none;appearance:none;width:100%;min-height:44px;font:600 var(--t3)/1.2 var(--f-display);padding:0 36px 0 12px;border:2px solid var(--control);border-radius:var(--r2);background:var(--sheet);cursor:pointer;text-overflow:ellipsis;&:hover{border-color:var(--blue)}}
+select{-webkit-appearance:none;appearance:none;width:100%;min-height:44px;font:600 var(--t3)/1.2 var(--f-display);padding:0 36px 0 12px;border:1px solid var(--control);border-radius:var(--r2);background:var(--sheet);cursor:pointer;text-overflow:ellipsis;&:hover{border-color:var(--blue)}}
 .selwrap{position:relative;display:block;min-width:0;&::after{content:"";position:absolute;right:14px;top:50%;width:9px;height:9px;margin-top:-7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);pointer-events:none}}
 .field{display:grid;gap:6px;font-weight:600;& small{color:var(--muted);font-weight:500}}
-/* Card: one selectable / pressable surface (units, modes, study tiles, glossary rows, flag choices, exam entry).
-   Selected = tone border and tone-soft fill; [data-tone] adds the 4 px mode rule; .row = checkbox row. */
-.card{position:relative;display:grid;gap:2px;align-content:start;justify-content:stretch;justify-items:start;text-align:left;width:100%;min-height:48px;padding:12px 16px;border:2px solid var(--control);border-radius:var(--r2);background:var(--sheet);color:var(--ink);cursor:pointer;font:inherit;letter-spacing:0;text-transform:none;white-space:normal;
+/* Card: one selectable / pressable surface (units, modes, study tiles, glossary rows, flag choices, exam entry). */
+.card{position:relative;display:grid;gap:2px;align-content:start;justify-content:stretch;justify-items:start;text-align:left;width:100%;min-height:48px;padding:12px 16px;border:1px solid var(--control);border-radius:var(--r2);background:var(--sheet);color:var(--ink);cursor:pointer;font:inherit;letter-spacing:0;text-transform:none;white-space:normal;
   & >input{position:absolute;opacity:0;pointer-events:none}
   & >strong{font-weight:700;font-size:var(--t5);letter-spacing:.02em;text-transform:uppercase;line-height:1.1}
   & >span,& >em{color:var(--muted);font-size:var(--t3);line-height:1.35;font-style:normal}
-  &[data-tone]{border-left-width:4px;border-left-color:var(--tone)}
   &:has(input:checked){border-color:var(--tone);background:var(--tone-soft);& >strong{color:var(--tone)}}
   &:has(input:focus-visible){outline:3px solid var(--focus);outline-offset:2px}
   &:has(input:disabled),&:disabled{opacity:.55;cursor:not-allowed}
@@ -123,13 +125,19 @@ details>summary{display:flex;align-items:center;gap:8px;min-height:44px;cursor:p
   & .label{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}&[aria-expanded="true"]{background:var(--tone-soft)}
   @media (max-width:640px){gap:4px;padding:0 12px 0 8px;& .label{font-size:.75rem;letter-spacing:.03em}}}  /* 12 px: 13 px clips the label at 375 px */
 .drop-count{color:var(--tone);@media (max-width:359px){display:none}}
-.drop-panel{grid-column:1/-1;min-width:0;padding:12px 16px 14px;border:1px solid var(--rule);border-left:4px solid var(--tone);border-radius:var(--r2);background:var(--sheet)}
+.drop-panel{grid-column:1/-1;min-width:0;padding:12px 16px 14px;border:1px solid var(--rule);border-radius:var(--r2);background:var(--sheet)}
 .term-list{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:var(--t3);line-height:1.4;& .term-link{text-align:left}}
 /* Answer tools row: KEY TERMS · SOURCE · FLAG on one line; an open panel takes the full row under them. */
-.source-row{--a:2;--b:4;position:relative;display:grid;grid-template-columns:48px minmax(0,1fr) minmax(0,1fr) 48px;gap:8px;@media (max-width:640px){gap:4px}align-items:stretch;& >.drop{display:contents}&.no-save{--a:1}&.no-flag{--b:5}
+.source-row{--a:2;--b:4;position:relative;display:grid;grid-template-columns:48px minmax(0,1fr) minmax(0,1fr) 48px;gap:8px;align-items:start;& >.drop{display:contents}&.no-save{--a:1}&.no-flag{--b:5}
   & >.drop>.drop-toggle,& >:not(.drop):not(.flag-btn){grid-row:1;grid-column:3/var(--b);min-width:0}& >.drop-terms>.drop-toggle{grid-column:var(--a)/3}
   &.no-terms>.drop>.drop-toggle,&.no-terms>:not(.drop):not(.flag-btn),&.no-source>.drop-terms>.drop-toggle{grid-column:var(--a)/var(--b)}
-  & >.flag-btn{grid-row:1;grid-column:4}& >.save-btn{grid-column:1;margin:0}}
+  & >.flag-btn{grid-row:1;grid-column:4}& >.save-btn{grid-column:1;margin:0}
+  @media (max-width:640px){gap:6px;grid-template-columns:48px minmax(0,1fr) 48px;--a:2;--b:3;
+    &.no-save{grid-template-columns:minmax(0,1fr) 48px;--a:1;--b:2}
+    & >.flag-btn{grid-row:1;grid-column:-2}
+    & >.save-btn{grid-row:1;grid-column:1}
+    & >.drop-terms>.drop-toggle{grid-row:1;grid-column:var(--a)/var(--b)}
+    & >.drop:not(.drop-terms)>.drop-toggle,& >:not(.drop):not(.flag-btn):not(.save-btn){grid-row:2;grid-column:1/-1}}}
 /* a row with SAVE and no FLAG (glossary entry, highlight card) splits the rest equally: no empty Flag column. */
 .source-row.no-flag:not(.no-save){grid-template-columns:48px minmax(0,1fr) minmax(0,1fr);--b:4}
 /* SAVE note: a short tag above the row after a press (aria-hidden; the status line speaks). Absolutely placed: nothing moves. */
@@ -142,7 +150,7 @@ details>summary{display:flex;align-items:center;gap:8px;min-height:44px;cursor:p
 .flag-ico{width:20px;height:20px}
 [aria-pressed="true"] .flag-cloth{fill:currentColor}
 [aria-pressed="true"] .save-slot{stroke:var(--sheet)}
-.excerpt-held{display:flex;align-items:center;min-height:48px;padding:6px 14px;border:2px dashed var(--rule);border-left:4px solid var(--rule);border-radius:var(--r2);@media (max-width:640px){padding:6px 8px;& .label{font-size:var(--t1);letter-spacing:.03em}& .held-more{display:none}}}
+.excerpt-held{display:flex;align-items:center;min-height:48px;padding:6px 14px;border:1px dashed var(--rule);border-radius:var(--r2);@media (max-width:640px){padding:6px 8px;& .label{font-size:var(--t1);letter-spacing:.03em}& .held-more{display:none}}}
 /* Item: one answer card for the quiz (live, correct, wrong, eliminated), the exam (picked) and reviews (correct / wrong). */
 .answers{display:grid;gap:8px}
 /* Answer hold: tiles that reveal a why are equal on every width, sized by the tallest answered tile. */
@@ -153,7 +161,7 @@ details>summary{display:flex;align-items:center;gap:8px;min-height:44px;cursor:p
    floor rounds to the full 2-line height (93px, not 92.6); phones 4 + 16. */
 .answers:has(.back)>.item{--why-lines:2;min-height:calc(26px + 1.75rem + var(--why-lines) * var(--t2) * 1.38);
   @media (max-width:640px){--why-lines:3;min-height:calc(20px + 1.75rem + var(--why-lines) * var(--t2) * 1.38)}}
-.item{width:100%;text-align:left;font:inherit;letter-spacing:0;text-transform:none;white-space:normal;color:var(--ink);border:2px solid var(--control);border-radius:var(--r2);padding:10px 12px;background:var(--sheet);min-height:64px;display:grid;grid-template-columns:1.75rem minmax(0,1fr);gap:1px 10px;align-content:start;align-items:start;justify-content:stretch;cursor:pointer;
+.item{width:100%;text-align:left;font:inherit;letter-spacing:0;text-transform:none;white-space:normal;color:var(--ink);border:1px solid var(--control);border-radius:var(--r2);padding:10px 12px;background:var(--sheet);min-height:64px;display:grid;grid-template-columns:1.75rem minmax(0,1fr);gap:1px 10px;align-content:start;align-items:start;justify-content:stretch;cursor:pointer;
   & .letter{grid-row:1/span 3;font-size:var(--t2);font-weight:500;width:1.75rem;height:1.75rem;display:grid;place-items:center;border:1px solid var(--rule);border-radius:var(--r1);color:var(--muted)}
   & .answer-body{display:contents}
   /* One inner span: a flex box would drop the space before a mid-label term link. */
@@ -162,10 +170,9 @@ details>summary{display:flex;align-items:center;gap:8px;min-height:44px;cursor:p
   & :is(.back,.review-explanation){grid-column:2;display:block;font-style:italic;font-size:var(--t2);line-height:1.38;color:var(--muted);animation:reveal .25s ease-out;& em{font-style:inherit}}
   & .back.pending{visibility:hidden;animation:none}
   @media (hover:hover){&:hover:not([aria-disabled="true"]):not(:disabled):not(.correct,.wrong,.picked){border-color:var(--blue)}}
-  /* Quiet right / wrong in every mode (as in Scholar): a light fill and a soft border;
-     the ✓ / ✕ marker in the letter box keeps the strong colour (4.5:1 or more), so shape and colour, not the border, carry the state. */
-  &.correct{border-color:var(--good-quiet-line);background:var(--good-quiet);& :is(.feedback-label,.letter){color:var(--good);border-color:var(--good)}}
-  &.wrong{border-color:var(--bad-quiet-line);background:var(--bad-quiet);& :is(.feedback-label,.letter){color:var(--bad);border-color:var(--bad)}}
+  /* Quiet borderless red/green answer overlays: soft tint fill + soft hairline border + circular check/X badge. */
+  &.correct{border-color:var(--good-soft);background:var(--good-quiet);& .feedback-label{color:var(--good)}& .letter{border-radius:50%;border-color:transparent;background:var(--good-soft);color:var(--good)}}
+  &.wrong{border-color:var(--bad-soft);background:var(--bad-quiet);& .feedback-label{color:var(--bad)}& .letter{border-radius:50%;border-color:transparent;background:var(--bad-soft);color:var(--bad)}}
   &.picked{border-color:var(--blue);background:var(--blue-soft);& .letter{background:var(--blue);border-color:var(--blue);color:var(--blue-ink)}& .feedback-label{color:var(--blue)}}
   /* Exam tiles always hold the "Your answer" row, hidden until picked, so picking does not grow the tile. */
   &[data-exam-answer]:not(.picked) .feedback-label{visibility:hidden}
