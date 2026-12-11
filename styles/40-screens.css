@@ -11,7 +11,8 @@
 .first-links{margin:0;display:flex;flex-wrap:wrap;gap:4px 24px}
 .welcome-actions{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:12px;& button{width:100%}@media (max-width:640px){grid-auto-flow:row}}
 .privacy-note{font-size:var(--t2);color:var(--muted)}
-.hub-head{display:grid;gap:4px}
+.comm-badge{display:block;width:300px;max-width:100%;aspect-ratio:1817/866;background:var(--blue);-webkit-mask:url("./usaf-comm-badge.webp") center/contain no-repeat;mask:url("./usaf-comm-badge.webp") center/contain no-repeat;@media (max-width:640px){width:240px}}
+.hub-head{display:grid;gap:4px;grid-template-columns:minmax(0,1fr) auto;column-gap:16px;& .comm-badge{grid-column:2;grid-row:1/span 2;align-self:center;width:140px}@media (max-width:640px){& .comm-badge{width:96px}}}
 .block-figures{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:2px 0 4px;padding:8px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);& div{padding:4px 10px}& div+div{border-left:1px solid var(--rule)}
   & dd{font-size:var(--t7);line-height:1.05;font-variant-numeric:tabular-nums;& small{font-size:var(--t3)}}
   & [data-tone] :is(dt,dd){color:var(--tone)}}
