@@ -6,7 +6,7 @@
 // Credentials: none.
 import { LABEL } from './settings.mjs';
 import { defLinks } from './glossary.mjs';
-import { escape, plural, backLabel, nextLabel, sourceRow, dropHtml, excerptBody } from './presentation.mjs';
+import { escape, formatSci, plural, backLabel, nextLabel, sourceRow, dropHtml, excerptBody } from './presentation.mjs';
 import { REPLACING_NOTE } from './screens-setup.mjs';
 
 // ---- Glossary in questions ----
@@ -34,11 +34,11 @@ export function linkedStem(q, {marks = false, links = []} = {}) {
   events.sort((a, b) => a[0] - b[0] || a[1] - b[1] || (a[1] ? (b[3].end - b[3].start) - (a[3].end - a[3].start) : (a[3].end - a[3].start) - (b[3].end - b[3].start)));
   let out = '', at = 0;
   for (const [pos, isOpen, kind, x] of events) {
-    out += escape(q.stem.slice(at, pos)); at = pos;
+    out += formatSci(q.stem.slice(at, pos)); at = pos;
     if (isOpen) { out += kind === 'm' ? '<mark>' : TERM_SPAN(x.ref); open.push(kind); }
     else out += kind === 'm' ? '</mark>' : '</span>';
   }
-  return out + escape(q.stem.slice(at));
+  return out + formatSci(q.stem.slice(at));
 }
 // Any text block with its precomputed glossary spans ([start, end, ref]); used where everything is resolved.
 export function linkedText(text, spans = []) {
@@ -112,7 +112,7 @@ export function glossaryHtml({block, g, list, query, unit, entry, questionCount,
     ${jump}</div>
     <p class="status count" role="status">${plural(list.length,'term')}</p>
     <div class="gloss-list">${sections || `<p class="muted gloss-empty">No terms match. Try a shorter word${unit ? `, or choose All ${LABEL.sections}` : ''}.</p>`}</div>
-    <div class="navrow actions">${toCard ? `<button id="gloss-card">${backLabel(toCard)}</button>` : `<button id="back">${backLabel('Mode')}</button>`}</div>`;
+    <div class="navrow actions">${toCard ? `<button id="gloss-card">${backLabel(toCard)}</button>` : `<button id="back">${backLabel('Learn')}</button>`}</div>`;
 }
 
 // A definition's first sentence and the rest ('' when it has one sentence). A dot after a capital letter (U.S.) does not end it.

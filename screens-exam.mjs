@@ -78,7 +78,7 @@ export function submitCheckHtml(exam) {
     ${c.blank ? `<div class="jump-row"><span class="label incorrect-label">Blank</span><span class="jump-list">${jumps(c.blankNumbers)}</span></div>` : ''}
     ${c.flagged ? `<div class="jump-row"><span class="label">Flagged</span><span class="jump-list">${jumps(c.flaggedNumbers)}</span></div>` : ''}
     <p class="muted">${c.blank ? `${plural(c.blank,'blank answer')} will score 0. ` : ''}After you submit, answers cannot change.</p>
-    <div class="actions"><button class="primary" id="exam-confirm-submit">Submit exam</button></div>`;
+    <div class="actions"><button class="primary" id="exam-confirm-submit">Submit exam</button><button type="button" class="danger" id="exam-abandon">Abandon exam</button></div>`;
 }
 
 // Exam history: score columns against the 70% line (newest at the right), then the latest rows as text.

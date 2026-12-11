@@ -200,9 +200,9 @@ function openSettingsDialog() {
       <section class="settings-group" aria-label="Preferences">
         <p class="label">Preferences</p>
         <label class="settings-switch-row" for="settings-dark">
-          <span class="settings-switch-label">Dark theme</span>
+          <span class="settings-switch-label">Theme</span>
           <input type="checkbox" id="settings-dark" role="switch" class="sw-input"${dark ? ' checked' : ''}>
-          <span class="track-sw" aria-hidden="true"><span class="knob"></span></span>
+          <span class="track-sw" aria-hidden="true"><span class="knob"><svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></span></span>
         </label>
         <label class="settings-switch-row" for="settings-pin-question">
           <span class="settings-switch-label">Pin question while scrolling</span>
@@ -246,7 +246,7 @@ function openSettingsDialog() {
     $('#dlg-reviews').onclick = openDiagnosticsDialog;
     $('#offline-fill').onclick = () => { if (!('serviceWorker' in navigator)) return; const row = $('#offline-status'); if (row) row.textContent = 'Offline copy: downloading…'; askOfflineWorker('fill-all'); };
     $('#dlg-reset').onclick = () => confirmDialog('Delete local data', 'Deletes your nickname, sessions, exams and exam history, scores, SRS intervals, settings, saved card sets and review notes on this device. Export notes first: Diagnostics, then Download.', 'Delete', resetLocalData, 'This device');
-  });
+  }, { headerClose: true });
 }
 
 if ($('#settings-btn')) $('#settings-btn').onclick = openSettingsDialog;
@@ -398,7 +398,7 @@ try {
     if(shared.exam.submitted){finalizeExam();shared.resultsKind=sessionDone()&&!wasLive?'study':'exam';if(wasLive){shared.step='exam-results';shared.examFilter='missed';shared.groupId=shared.exam.block;shared.sections=allSections();}}
     else{shared.step='exam';shared.groupId=shared.exam.block;shared.sections=allSections();}
   }
-  $('#app-version').textContent = `${APP.name} · v${APP_VERSION}`;
+  $('#app-version').textContent = `${APP.name} · v${APP_VERSION} · 11 Dec 2026`;
   render();loadExtras().catch(()=>{});  // optional data never stops the app
 } catch (error) {
   // Offline is the likely cause only when the browser reports it; Diagnostics needs a bank.

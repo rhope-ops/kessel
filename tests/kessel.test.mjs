@@ -37,20 +37,21 @@ test('dynamic block discovery finds Block 1', () => {
   assert.ok(blocks.includes(1), 'Block 1 should be discovered');
 });
 
-test('index.html has 4-pillar nav, 1-click theme toggle, Settings button, PWA links, and zero ICF branding', () => {
+test('index.html has 4-pillar nav, gear-only Settings button, footer publish date, PWA links, and zero ICF branding', () => {
   const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
   assert.match(html, /<title>Kesseler<\/title>/);
   assert.match(html, /data-screen-link="blocks"[^>]*>Home</);
   assert.match(html, /data-screen-link="units"[^>]*>Practice</);
   assert.match(html, /data-screen-link="learn"[^>]*>Learn</);
   assert.match(html, /data-screen-link="exam-hub"[^>]*>Exam</);
-  assert.match(html, /id="theme-toggle"/);
+  assert.doesNotMatch(html, /id="theme-toggle"/);
   assert.match(html, /id="settings-btn"/);
+  assert.match(html, /Kesseler · v\d+\.\d+\.\d+ · \d{1,2} [A-Z][a-z]{2} \d{4}/);
   assert.match(html, /manifest\.webmanifest/);
   assert.doesNotMatch(html, /ICF Companion|icf-companion|icf-build|usaf-comm-badge/i);
 });
 
-test('Sofos UI screens render cleanly (Welcome, Practice, Learn, Exam, Quiz Setup, SRS Drill, Flagged, Missed, Tutorial)', () => {
+test('Sofos UI screens render cleanly (Welcome, Practice, Learn, Exam, Quiz Setup, SRS Drill, Flagged, Missed, Tutorial with Skip)', () => {
   const block = { id: 1, title: 'Career Field Fundamentals', units: [{ id: 1, title: 'Career Field' }] };
   assert.match(welcomeHtml({ nickname: '', open: false }), /<h1>Kesseler<\/h1>/);
   assert.match(studyHubHtml({ block, missedCount: 2, flaggedCount: 1 }), /SRS Drill/);
@@ -62,6 +63,7 @@ test('Sofos UI screens render cleanly (Welcome, Practice, Learn, Exam, Quiz Setu
   assert.match(missedListScreenHtml({ bank: { questions: [] }, block, missedIds: [] }), /No missed questions right now/);
   assert.equal(TUTORIAL_CARDS.length, 5);
   assert.match(tutorialHtml(0), /Welcome to Kessel/);
+  assert.match(tutorialHtml(0), /id="tut-skip"/);
 });
 
 test('collectFlaggedItems resolves reviewFlag and cardFlag records and renders Quiz N flagged button (BLOCKER #2 regression)', () => {
@@ -101,10 +103,11 @@ test('persistence.clear() removes srs and tutorialDone keys (BLOCKER #1 regressi
   assert.equal(fakeStorage.getItem('kessel:profile'), null);
 });
 
-test('theme toggle CSS matches Sofos (sun in light mode, moon in dark mode)', () => {
+test('Settings theme toggle knob CSS shows sun in light mode and moon in dark mode (ICF parity)', () => {
   const css = fs.readFileSync(path.join(ROOT, 'styles.css'), 'utf8');
-  assert.match(css, /\.theme-toggle\s+\.ico-sun[\s\S]*?display:\s*block/);
-  assert.match(css, /html\[data-theme="dark"\]\s+\.theme-toggle\s+\.ico-moon[\s\S]*?display:\s*block/);
+  assert.match(css, /\.track-sw\s+\.ico-sun\{display:block\}/);
+  assert.match(css, /\.track-sw\s+\.ico-moon\{display:none\}/);
+  assert.match(css, /\.sw-input:checked\+\.track-sw[\s\S]*?\.ico-moon\{display:block\}/);
 });
 
 test('SRS engine schedules intervals cleanly', () => {
