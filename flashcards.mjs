@@ -30,7 +30,7 @@ export function catalogFromGlossary(glossary) {
   if (!glossary || !Array.isArray(glossary.entries)) return [];
   return glossary.entries
     .filter(e => typeof e.sourceId === 'string' && e.sourceId.trim() && typeof e.term === 'string' && e.term.trim() && typeof e.short === 'string' && e.short.trim())
-    .map(e => ({ questionId: e.sourceId, term: e.term, definition: e.short }));
+    .map(e => ({ questionId: e.sourceId, term: e.term, definition: e.short, questionIds: Array.isArray(e.questionIds) ? e.questionIds : [] }));
 }
 // Validate a raw card catalog object (schema 1) and return its cards.
 const CATALOG_SCHEMA = 1;
@@ -82,7 +82,7 @@ export const cardKey = card => card.kind === 'highlight' ? card.id : card.questi
 // Find the catalog card for a question id, following the Hard-question and merged-card maps; null when none.
 export function cardForQuestion(catalogCards, id) {
   const target = HARD_CARD_MAP[id] || MERGED_CARDS[id] || id;
-  return catalogCards.find(c => c.questionId === target) || null;
+  return catalogCards.find(c => c.questionId === target) || catalogCards.find(c => Array.isArray(c.questionIds) && c.questionIds.includes(target)) || null;
 }
 
 /**

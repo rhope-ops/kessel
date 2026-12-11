@@ -196,10 +196,10 @@ details>summary{display:flex;align-items:center;gap:8px;min-height:44px;cursor:p
 .ledger-figures{justify-content:flex-start;gap:4px 0;& >div{display:flex;align-items:baseline;gap:6px;padding:0 12px;border-left:1px solid var(--rule);&:first-child{padding-left:0;border-left:0}}
   & dd{font-size:var(--t4)}}
 .cells{display:grid;grid-template-columns:repeat(30,minmax(0,1fr));gap:3px;&.dense{gap:2px}}
-.cell{aspect-ratio:1;border-radius:2px;background:var(--rule);&.ok{background:var(--good)}&.miss{background:var(--bad)}&.retry{background:var(--bad);opacity:.45}
+.cell{aspect-ratio:1;border-radius:2px;background:var(--rule);&.ok{background:var(--good)}&.miss{background:var(--bad)}&.retry{background:transparent;border:2px solid var(--bad)}
   &.now{position:relative;z-index:1;box-shadow:0 0 0 2px var(--sheet),0 0 0 4px var(--blue);&:not(.ok):not(.miss):not(.retry){background:var(--blue)}}}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:var(--t1);color:var(--muted);& i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
-  & .ok{background:var(--good)}& .miss{background:var(--bad)}& .retry{background:var(--bad);opacity:.45}& .now{background:var(--blue)}}
+  & .ok{background:var(--good)}& .miss{background:var(--bad)}& .retry{background:transparent;border:2px solid var(--bad)}& .now{background:var(--blue)}}
 /* Stat tiles and unit bars (Results, Previous Attempts, Exam results) */
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:var(--r3);overflow:hidden;@media (max-width:640px){grid-template-columns:repeat(2,minmax(0,1fr))}}
 .stat{background:var(--sheet);padding:16px;display:grid;gap:4px;align-content:start;& strong{font-size:var(--t7);line-height:1}& small{color:var(--muted);font-size:var(--t2)}}
