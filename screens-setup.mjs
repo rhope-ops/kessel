@@ -78,12 +78,13 @@ export function examHubHtml({block, examSetup, hasExamResults = false}) {
 export const REPLACING_NOTE = '<p class="muted replacing-note">Starting replaces your paused study session; understanding choices and notes are kept.</p>';
 // Questions setup: Assisted / Unassisted / Hard mode cards, units, pool, Dynamic Flash Cards.
 export function questionsSetupHtml({block, mode, units, counts, pool, dynamic, replacing = false}) {
+  const tone = mode === 'Hard' ? ' data-tone="gold"' : '';
   return `<div class="page-head"><p class="label">${LABEL.Group} ${block.id} · ${escape(block.title)}</p><h1>Quiz</h1></div>
     <fieldset class="modes mode-options"><legend class="sr-only">Study mode</legend>${modeCards('mode',mode)}</fieldset>
-    <section class="panel unit-panel"><div class="step-head"><span class="num">${LABEL.Group} ${block.id}</span><h2>${escape(block.title)}</h2></div><fieldset><legend class="sr-only">${LABEL.Sections}</legend>${unitChoices(block,units,'unit',counts)}</fieldset></section>
-    <section class="panel pool-panel" aria-labelledby="pool-title"><div class="step-head"><span class="num">Pool</span><h2 id="pool-title">Questions</h2></div>${poolKindControl({kind:pool.kind})}<fieldset id="pool-size" class="pool-size"><legend class="sr-only">Number of questions</legend>${poolSeg('pool-size',pool.size,pool.n,pool.empty||'')}</fieldset></section>
-    ${FEATURES.cardCatalog?dynamicControl(dynamic):''}<p id="mode-availability" class="status" role="status"></p>${replacing ? REPLACING_NOTE : ''}
-    <div class="navrow actions"><button id="back">${backLabel('Practice')}</button><button class="primary"${mode==='Hard'?' data-tone="gold"':''} id="mode-next">${nextLabel('Study')}</button></div>`;
+    <section class="panel unit-panel"${tone}><div class="step-head"><span class="num">${LABEL.Group} ${block.id}</span><h2>${escape(block.title)}</h2></div><fieldset><legend class="sr-only">${LABEL.Sections}</legend>${unitChoices(block,units,'unit',counts)}</fieldset></section>
+    <section class="panel pool-panel"${tone} aria-labelledby="pool-title"><div class="step-head"><span class="num">Pool</span><h2 id="pool-title">Questions</h2></div>${poolKindControl({kind:pool.kind})}<fieldset id="pool-size" class="pool-size"><legend class="sr-only">Number of questions</legend>${poolSeg('pool-size',pool.size,pool.n,pool.empty||'')}</fieldset></section>
+    ${FEATURES.cardCatalog?dynamicControl(dynamic).replace('id="dynamic-choice"',`id="dynamic-choice"${tone}`):''}<p id="mode-availability" class="status" role="status"></p>${replacing ? REPLACING_NOTE : ''}
+    <div class="navrow actions"><button id="back">${backLabel('Practice')}</button><button class="primary"${tone} id="mode-next">${nextLabel('Study')}</button></div>`;
 }
 
 // Flash card setup: saved sets (for this block) and units; with no saved card in this block the sets panel is one line.
@@ -113,10 +114,11 @@ export function modeAvailability({mode, count, poolSize, hardPending}) {
 
 // counts (optional): {all, units: {unitId: n}} marked questions available per unit for this mode, shown in red (bad tone).
 export function practiceSetupHtml({block, quizScope, units, mode, poolKind = 'random', poolSize, available, replacing, counts = null}) {
+  const tone = mode === 'Hard' ? ' data-tone="gold"' : '';
   return `<div class="page-head"><p class="label">${LABEL.Group} ${block.id} · Marked for review${quizScope === 'all' ? ` · All ${block.units.length} ${LABEL.sections}` : ''}</p><h1>${quizScope === 'all' ? `Practice all ${LABEL.sections}` : `Choose practice ${LABEL.sections}`}</h1></div>
-    ${quizScope === 'units' ? `<section class="panel unit-panel"><div class="step-head"><span class="num">${LABEL.Group} ${block.id}</span><h2>${escape(block.title)}</h2></div><fieldset><legend class="sr-only">${LABEL.Sections}</legend>${unitChoices(block,units,'review-unit',counts,'bad')}</fieldset></section>` : ''}
+    ${quizScope === 'units' ? `<section class="panel unit-panel"${tone}><div class="step-head"><span class="num">${LABEL.Group} ${block.id}</span><h2>${escape(block.title)}</h2></div><fieldset><legend class="sr-only">${LABEL.Sections}</legend>${unitChoices(block,units,'review-unit',counts,'bad')}</fieldset></section>` : ''}
     <fieldset class="modes mode-options" id="practice-mode"><legend class="sr-only">Study mode</legend>${modeCards('practice-mode',mode)}</fieldset>
-    <section class="panel pool-panel"><div class="step-head"><span class="num">Pool</span><h2>Questions</h2></div>${poolKindControl({kind:poolKind==='smart'?'smart':'random'})}<fieldset id="practice-pool-size"><legend class="sr-only">Number of questions</legend>${poolSeg('practice-pool',poolSize,available)}</fieldset><p id="practice-count" class="status" role="status"></p></section>
+    <section class="panel pool-panel"${tone}><div class="step-head"><span class="num">Pool</span><h2>Questions</h2></div>${poolKindControl({kind:poolKind==='smart'?'smart':'random'})}<fieldset id="practice-pool-size"><legend class="sr-only">Number of questions</legend>${poolSeg('practice-pool',poolSize,available)}</fieldset><p id="practice-count" class="status" role="status"></p></section>
     ${replacing ? REPLACING_NOTE : ''}
-    <div class="navrow actions"><button id="practice-cancel">${backLabel('Blocks')}</button><button class="primary"${mode==='Hard'?' data-tone="gold"':''} id="practice-confirm">${nextLabel('Study')}</button></div>`;
+    <div class="navrow actions"><button id="practice-cancel">${backLabel('Blocks')}</button><button class="primary"${tone} id="practice-confirm">${nextLabel('Study')}</button></div>`;
 }

@@ -130,7 +130,7 @@ export function renderMode() {
     syncPool($('#pool-size'),'pool-size',shared.poolSize,n,size=>{shared.poolSize=size;update();},!shared.sections.length?screens.NO_UNITS:shared.mode==='Hard'?'':poolShortfall(n,shared.poolSize));
   };
   bindSectionChoices('unit',update);
-  main.querySelectorAll('[name=mode]').forEach(e=>e.onchange=()=>{shared.mode=e.value;if(shared.mode==='Hard')$('#mode-next').dataset.tone='gold';else delete $('#mode-next').dataset.tone;update();});
+  main.querySelectorAll('[name=mode]').forEach(e=>e.onchange=()=>{shared.mode=e.value;main.querySelectorAll('.unit-panel,.pool-panel,#dynamic-choice,#mode-next').forEach(el=>{if(shared.mode==='Hard')el.dataset.tone='gold';else delete el.dataset.tone;});update();});
   bindPoolKind();bindDynamic();
   $('#mode-next').onclick=()=>{const pool=selectQuestions(available(),shared.poolSize,shared.poolKind);if(!pool.length)return;startSession(pool,{version:shared.bank.version,mode:shared.mode},shared.poolKind);navigate('study');};
   $('#back').onclick=()=>navigate('units');
@@ -340,7 +340,7 @@ export function renderNotUnderstoodSetup() {
   // Marked practice uses the same Random / Smart choice as the Mode screen.
   main.querySelectorAll('[name="pool-kind"]').forEach(r=>r.onchange=()=>{shared.poolKind=toPoolKind(r.value);persist('poolKind',shared.poolKind);main.querySelector('#pool-help').textContent=screens.POOL_HELP[shared.poolKind];announce(screens.POOL_HELP[shared.poolKind]);});
   // Hard: the Study button takes the gold tone, as on the Questions setup.
-  main.querySelectorAll('[name="practice-mode"]').forEach(r => r.onchange = () => { shared.mode = r.value; if (shared.mode === 'Hard') $('#practice-confirm').dataset.tone = 'gold'; else delete $('#practice-confirm').dataset.tone; count(); });
+  main.querySelectorAll('[name="practice-mode"]').forEach(r => r.onchange = () => { shared.mode = r.value; main.querySelectorAll('.unit-panel,.pool-panel,#practice-confirm').forEach(el => { if (shared.mode === 'Hard') el.dataset.tone = 'gold'; else delete el.dataset.tone; }); count(); });
   $('#practice-cancel').onclick = () => navigate('blocks');
   $('#practice-confirm').onclick = () => {
     const pool = candidates(); if (!pool.length) return;
