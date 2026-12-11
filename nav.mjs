@@ -66,16 +66,19 @@ export const available = (selectedMode=shared.mode) => eligible(questionsForMode
  * @param {object} [options] the options object
  * @param {string} [options.label] a small label above the title
  * @param {boolean} [options.closeFirst] put Close at the left and the action at the right
+ * @param {boolean} [options.headerClose] put Close in the top-right of the dialog header instead of a bottom actions bar
  * @param {string} [options.tone] a tone name set on the dialog
  */
-export function showDialog(title, body, bind = () => {}, {label = '', closeFirst = false, tone = ''} = {}) {
+export function showDialog(title, body, bind = () => {}, {label = '', closeFirst = false, headerClose = false, tone = ''} = {}) {
   shared.modalWasRunning = shared.modalWasRunning || shared.step === 'study' && shared.session && !shared.session.paused;
   if (shared.modalWasRunning) send({type:'pause'}, false);
   dialog.dataset.tone = tone;
-  dialog.innerHTML = `<div class="step-head dialog-head">${label ? `<span class="num">${escape(label)}</span>` : ''}<h2 id="dialog-title">${escape(title)}</h2></div>${body}`;
-  const last = dialog.lastElementChild, row = last?.classList.contains('actions') ? last : dialog.appendChild(Object.assign(document.createElement('div'), {className:'actions'}));
-  // closeFirst: Close at the left and the action at the right (the exam submit check).
-  row.insertAdjacentHTML(closeFirst ? 'afterbegin' : 'beforeend', '<button id="close-dialog" class="dialog-close">Close</button>');
+  dialog.innerHTML = `<div class="step-head dialog-head">${label ? `<span class="num">${escape(label)}</span>` : ''}<h2 id="dialog-title">${escape(title)}</h2>${headerClose ? '<button type="button" id="close-dialog" class="small dialog-close">Close</button>' : ''}</div>${body}`;
+  if (!headerClose) {
+    const last = dialog.lastElementChild, row = last?.classList.contains('actions') ? last : dialog.appendChild(Object.assign(document.createElement('div'), {className:'actions'}));
+    // closeFirst: Close at the left and the action at the right (the exam submit check).
+    row.insertAdjacentHTML(closeFirst ? 'afterbegin' : 'beforeend', '<button id="close-dialog" class="dialog-close">Close</button>');
+  }
   $('#close-dialog').onclick = () => dialog.close(); bind();
   // A content swap in an open dialog (Diagnostics -> Edit) moves focus to its first field; a fresh dialog lets showModal choose.
   if (!dialog.open) { opener = document.activeElement; dialog.showModal(); } else (dialog.querySelector('input,textarea,select') || $('#close-dialog')).focus();

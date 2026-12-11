@@ -200,7 +200,7 @@ function openSettingsDialog() {
       <section class="settings-group" aria-label="Preferences">
         <p class="label">Preferences</p>
         <label class="settings-switch-row" for="settings-dark">
-          <span class="settings-switch-label">Dark theme</span>
+          <span class="settings-switch-label">Theme</span>
           <input type="checkbox" id="settings-dark" role="switch" class="sw-input"${dark ? ' checked' : ''}>
           <span class="track-sw" aria-hidden="true"><span class="knob"><svg class="ico-sun" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3 3l1.4 1.4M11.6 11.6L13 13M3 13l1.4-1.4M11.6 4.4L13 3"/></svg><svg class="ico-moon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 9.5A5.5 5.5 0 1 1 6.5 3a4.5 4.5 0 0 0 6.5 6.5z"/></svg></span></span>
         </label>
@@ -246,7 +246,7 @@ function openSettingsDialog() {
     $('#dlg-reviews').onclick = openDiagnosticsDialog;
     $('#offline-fill').onclick = () => { if (!('serviceWorker' in navigator)) return; const row = $('#offline-status'); if (row) row.textContent = 'Offline copy: downloading…'; askOfflineWorker('fill-all'); };
     $('#dlg-reset').onclick = () => confirmDialog('Delete local data', 'Deletes your nickname, sessions, exams and exam history, scores, SRS intervals, settings, saved card sets and review notes on this device. Export notes first: Diagnostics, then Download.', 'Delete', resetLocalData, 'This device');
-  });
+  }, { headerClose: true });
 }
 
 if ($('#settings-btn')) $('#settings-btn').onclick = openSettingsDialog;
