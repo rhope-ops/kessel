@@ -49,8 +49,10 @@ const TILES = [
 ];
 
 // The Practice pillar hub screen.
-export function studyHubHtml({block, missedCount = 0, flaggedCount = 0}) {
-  const badge = v => v === 'missed' && missedCount ? ` <span class="tag">${missedCount}</span>` : v === 'flagged' && flaggedCount ? ` <span class="tag">${flaggedCount}</span>` : '';
+export function studyHubHtml({block, missedCount = 0, flaggedCount = 0, srsDueCount = 0}) {
+  const badge = v => v === 'missed' && missedCount ? ` <span class="tag">${missedCount}</span>`
+    : v === 'flagged' && flaggedCount ? ` <span class="tag">${flaggedCount}</span>`
+    : v === 'drill' && srsDueCount ? ` <span class="tag due">${srsDueCount} due</span>` : '';
   const tile = ([v, t, d]) => `<button type="button" class="card" data-study="${v}"><strong>${t}${badge(v)}</strong><span>${d}</span></button>`;
   return `<div class="page-head"><p class="label">${LABEL.Group} ${block.id} · ${escape(block.title)}</p><h1>Practice</h1></div>
     <div class="type-grid study-tiles" role="group" aria-label="Practice modes">${TILES.filter(([v]) => (v !== 'cards' && v !== 'drill') || FEATURES.cardCatalog).map(tile).join('')}</div>`;

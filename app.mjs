@@ -202,7 +202,7 @@ function openSettingsDialog() {
         <label class="settings-switch-row" for="settings-dark">
           <span class="settings-switch-label">Theme</span>
           <input type="checkbox" id="settings-dark" role="switch" class="sw-input"${dark ? ' checked' : ''}>
-          <span class="track-sw" aria-hidden="true"><span class="knob"><svg class="ico-sun" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3 3l1.4 1.4M11.6 11.6L13 13M3 13l1.4-1.4M11.6 4.4L13 3"/></svg><svg class="ico-moon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 9.5A5.5 5.5 0 1 1 6.5 3a4.5 4.5 0 0 0 6.5 6.5z"/></svg></span></span>
+          <span class="track-sw" aria-hidden="true"><span class="knob"><svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></span></span>
         </label>
         <label class="settings-switch-row" for="settings-pin-question">
           <span class="settings-switch-label">Pin question while scrolling</span>

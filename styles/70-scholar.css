@@ -21,7 +21,7 @@
 .scholar-item{gap:14px;grid-template-columns:minmax(0,1fr);overflow-wrap:break-word;& .scholar-summary{font-size:var(--t5);font-weight:600;line-height:1.3}}
 .scholar-todo .lbl{white-space:normal;text-wrap:balance}
 /* Term-page sections: each one a collapsible with the Source / Key terms pill and panel. */
-.scholar-accordion{border:1px solid var(--control);border-left:4px solid var(--scholar);border-radius:var(--r2);background:var(--sheet);
+.scholar-accordion{border:1px solid var(--rule);border-radius:var(--r2);background:var(--sheet);
   /* Phones: the sections run to the panel edge (the panel keeps the one teal bar), so the pictures get about 40 px more width.
      -13px is the side padding of .panel on phones (30-components.css); change the two together. */
   @media (max-width:640px){margin-inline:-13px;border-inline:0;border-radius:0}}
@@ -32,7 +32,7 @@
   &[data-section="questions"]>.scholar-drop-body{padding:18px 20px;@media (max-width:640px){padding:12px 8px}}}
 .scholar-q{display:grid;gap:16px;& .question-focus{position:static}& .stem:focus{outline:none}}
 .scholar-hint,.scholar-see,.scholar-takeaway{line-height:1.45;& >.label{color:var(--scholar);margin-right:6px}}
-.scholar-takeaway{padding:10px 12px;border-left:4px solid var(--scholar);border-radius:var(--r1);background:var(--scholar-soft)}
+.scholar-takeaway{padding:10px 12px;border:1px solid color-mix(in srgb,var(--scholar) 35%,transparent);border-radius:var(--r1);background:var(--scholar-soft)}
 /* Term nav : Previous term left, Next term right, All terms under Previous. */
 /* Term nav and question nav (Next is always on the right; All terms takes
    Previous term's place on the first term). */
@@ -50,7 +50,7 @@
 /* Hands-on rows (order, sort): a row per step or item; a check marks each row right or wrong. */
 .scholar-rows{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 /* min-height: the row hold (every row the tallest answered row on every width), set by app.mjs holdScholarHeights. */
-.scholar-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 10px;align-items:center;align-content:start;min-height:var(--row-hold,0px);padding:8px 10px;border:2px solid var(--control);border-radius:var(--r2);background:var(--sheet);
+.scholar-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 10px;align-items:center;align-content:start;min-height:var(--row-hold,0px);padding:8px 10px;border:1px solid var(--control);border-radius:var(--r2);background:var(--sheet);
   &.is-right{border-color:var(--good-quiet-line);background:var(--good-quiet);& .feedback-label{color:var(--good)}}
   &.is-wrong{border-color:var(--bad-quiet-line);background:var(--bad-quiet);& .feedback-label{color:var(--bad)}}
   & .scholar-row-text{display:grid;gap:2px;font-weight:600;line-height:1.3;padding:0;& .feedback-label{font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:var(--t1)}& .back{font-weight:400;font-style:italic;font-size:var(--t2);color:var(--muted);line-height:1.38;& em{font-style:inherit}}}

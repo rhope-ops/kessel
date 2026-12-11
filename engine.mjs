@@ -90,10 +90,11 @@ function markMiss(s) {
   s.missedIds ??= [];
   if (!s.missedIds.includes(s.current.id)) s.missedIds.push(s.current.id);
 }
-// Put the current question back in the queue at a random place after the first few, once only.
+// Put the current question back in the queue once (max 2 total attempts: 1st try + 1 retry).
 function retry(s, random) {
   const c = s.current;
   if (c.retryScheduled) return;
+  if ((s.history || []).filter(h => h.id === c.id).length >= 1) return;
   c.retryScheduled = true; s.retryCount++;
   const lower = Math.min(5, s.queue.length);
   const at = lower + Math.floor(random() * (s.queue.length - lower + 1));
@@ -212,11 +213,12 @@ export function results(s) {
     accuracy: s.attempts.length ? correct / s.attempts.length : null, correct, incorrect,
     firstAccuracy: first.length ? first.filter(a => a.correct).length / first.length : null,
     independent: s.independentIds.length, hints: s.hints?.length || 0, reveals: s.reveals, retries: s.retryCount,
-    complete: !s.ended && s.finished && s.correctIds.length === s.pool.length };
+    complete: !s.ended && s.finished && progress(s).completed === s.pool.length };
 }
-// Count a session's completed questions and its retries still waiting, with the pool size and totals.
+// Count a session's completed questions (cleared or full-missed after max attempts) and its retries still waiting.
 export function progress(s) {
-  return { completed: s.pool.filter(id => s.correctIds.includes(id) && !s.queue.includes(id) && !(s.current?.id === id && !s.current.resolved)).length,
+  const missed = new Set(s.missedIds || []);
+  return { completed: s.pool.filter(id => (s.correctIds.includes(id) || missed.has(id)) && !s.queue.includes(id) && !(s.current?.id === id && !s.current.resolved)).length,
     pool: s.pool.length, appearances: s.appearances, attempts: s.attempts.length,
     pendingRetries: s.queue.filter(id => s.attempts.some(a => a.questionId === id) || s.current?.id === id).length };
 }

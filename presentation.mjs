@@ -20,14 +20,16 @@ export const pageLabel = (label, n) => `${label} · p. ${n}`;
 export const commBadge = '';
 
 // The question stem as HTML with its key terms wrapped in <mark>, all text escaped.
+export const formatSci = text => escape(text).replace(/\b10\^([+-]?\d+)\b/g, (_, exp) => `10<sup>${exp.replace('-', '−')}</sup>`);
+
 export function highlightedStem(question) {
   let cursor = 0, output = '';
   for (const term of [...question.keywords].sort((a, b) => a.start - b.start)) {
-    output += escape(question.stem.slice(cursor, term.start));
-    output += `<mark>${escape(question.stem.slice(term.start, term.end))}</mark>`;
+    output += formatSci(question.stem.slice(cursor, term.start));
+    output += `<mark>${formatSci(question.stem.slice(term.start, term.end))}</mark>`;
     cursor = term.end;
   }
-  return output + escape(question.stem.slice(cursor));
+  return output + formatSci(question.stem.slice(cursor));
 }
 
 // counts (optional): {all: 'label', units: {unitId: n}} for the right-hand count column.
@@ -40,28 +42,28 @@ export function unitChoices(block, selected, name = 'unit', counts = null, tone 
       <span><span class="unit-number">U${unit.id}</span>${escape(unit.title)}</span>${counts ? `<span class="${cls}"${attr} data-count="${unit.id}">${counts.units[unit.id] ?? 0}</span>` : ''}</label>`).join('')}</div>`;
 }
 
-// Drawn button icons: 1 cap tall on the text baseline, so the icon midpoint is the capital-letter midpoint.
-const ICON_STROKE = 'fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"';
+// Drawn button icons: unified 24×24 optical grid with clean 1.9px rounded strokes.
+const ICON_STROKE = 'fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"';
 export const ICON = {
-  back: `<svg class="ico" viewBox="1 1 14 14" aria-hidden="true" focusable="false"><path d="M14.5 8H2M7.5 2.5 2 8l5.5 5.5" ${ICON_STROKE}/></svg>`,
-  next: `<svg class="ico" viewBox="1 1 14 14" aria-hidden="true" focusable="false"><path d="M1.5 8H14M8.5 2.5 14 8l-5.5 5.5" ${ICON_STROKE}/></svg>`,
+  back: `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6" ${ICON_STROKE}/></svg>`,
+  next: `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" ${ICON_STROKE}/></svg>`,
   // Up / down: move a step in a Scholar order task (buttons, no drag; WCAG 2.5.7).
-  up: `<svg class="ico" viewBox="1 1 14 14" aria-hidden="true" focusable="false"><path d="M8 14.5V2M2.5 7.5 8 2l5.5 5.5" ${ICON_STROKE}/></svg>`,
-  down: `<svg class="ico" viewBox="1 1 14 14" aria-hidden="true" focusable="false"><path d="M8 1.5V14M2.5 8.5 8 14l5.5-5.5" ${ICON_STROKE}/></svg>`,
+  up: `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6" ${ICON_STROKE}/></svg>`,
+  down: `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M6 13l6 6 6-6" ${ICON_STROKE}/></svg>`,
   // Swap: a right arrow over a left arrow, before "Quiz" / "Scholar" on the nav context button.
-  swap: `<svg class="ico" viewBox="1 1 14 14" aria-hidden="true" focusable="false"><path d="M2 4.75H14M11 1.75 14 4.75 11 7.75M14 11.25H2M5 8.25 2 11.25 5 14.25" ${ICON_STROKE}/></svg>`,
-  // Play / pause of the Scholar picture loop: Flag-sized button, filled triangle or two bars.
-  play: `<svg class="flag-ico" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6.5 4.5v11l9-5.5Z" ${ICON_STROKE}/></svg>`,
-  pause: `<svg class="flag-ico" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7 4.5v11M13 4.5v11" ${ICON_STROKE}/></svg>`,
+  swap: `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h16m-4-4 4 4-4 4M20 16H4m4-4-4 4 4 4" ${ICON_STROKE}/></svg>`,
+  // Play / pause of the Scholar picture loop: Flag-sized button.
+  play: `<svg class="flag-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="6 4 20 12 6 20 6 4" ${ICON_STROKE}/></svg>`,
+  pause: `<svg class="flag-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="4" width="4" height="16" rx="1" ${ICON_STROKE}/><rect x="14" y="4" width="4" height="16" rx="1" ${ICON_STROKE}/></svg>`,
   // Rewind / forward of a Scholar picture: two triangles, as on a media player.
-  rewind: `<svg class="flag-ico" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 5 4 10l6 5ZM16.5 5l-6 5 6 5Z" ${ICON_STROKE}/></svg>`,
-  forward: `<svg class="flag-ico" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 5l6 5-6 5ZM3.5 5l6 5-6 5Z" ${ICON_STROKE}/></svg>`,
-  retry: `<svg class="ico" viewBox="1 0.2 14 14" aria-hidden="true" focusable="false"><path d="M12.6 5.4A5.3 5.3 0 1 1 8 2.8M6.2 1 8.2 2.8 6.2 4.6" ${ICON_STROKE}/></svg>`,
-  flag: `<svg class="flag-ico" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path class="flag-cloth" d="M5 3.5 16 7.75 5 12Z" ${ICON_STROKE}/><path d="M5 2.5V17.5" ${ICON_STROKE}/></svg>`,
-  // Floppy disk: the body fills when pressed (as the flag cloth); shutter and label then show in the sheet colour.
-  save: `<svg class="flag-ico" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path class="flag-cloth" d="M3.5 3.5h10l3 3v10h-13Z" ${ICON_STROKE}/><path class="save-slot" d="M6.5 3.5v3.5h6V3.5M6.5 16.5v-4.5h7v4.5" ${ICON_STROKE}/></svg>`,
+  rewind: `<svg class="flag-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="11 19 2 12 11 5 11 19" ${ICON_STROKE}/><polygon points="22 19 13 12 22 5 22 19" ${ICON_STROKE}/></svg>`,
+  forward: `<svg class="flag-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polygon points="13 19 22 12 13 5 13 19" ${ICON_STROKE}/><polygon points="2 19 11 12 2 5 2 19" ${ICON_STROKE}/></svg>`,
+  retry: `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5" ${ICON_STROKE}/></svg>`,
+  flag: `<svg class="flag-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 21V4" ${ICON_STROKE}/><path class="flag-cloth" d="M5 4.5c2.6-1 5.2 1 7.8 0s4.4-1 6.2 0v9.5c-1.8-1-3.6-1-6.2 0s-5.2-1-7.8 0Z" ${ICON_STROKE}/></svg>`,
+  // Bookmark ribbon: hollow when unsaved, solid filled when saved to Manual.
+  save: `<svg class="flag-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="flag-cloth" d="M6.5 4.5A1.5 1.5 0 0 1 8 3h8a1.5 1.5 0 0 1 1.5 1.5V21l-5.5-3.8L6.5 21V4.5Z" ${ICON_STROKE}/></svg>`,
 };
-// Flag: a square icon button beside the Source row. A saved flag fills the pennant.
+// Flag: a square icon button beside the Source row. A saved flag fills the cloth.
 // card: the card Flag carries data-flag-card, so question-flag updates never touch it.
 export const flagButton = ({id = '', question, label = 'Flag question', flagged = false, card = false}) =>
   `<button type="button" class="flag-btn" ${id ? `id="${escape(id)}" ` : ''}data-flag-${card ? 'card' : 'question'}="${escape(question)}" aria-label="${escape(label)}" title="${escape(label)}" aria-pressed="${flagged}">${ICON.flag}</button>`;
@@ -102,8 +104,6 @@ export const nextLabel = text => `<span class="lbl">${escape(text)}${ICON.next}<
  * nobody picked keeps its why but is not marked red).
  * @returns {string} the HTML.
  */
-const formatSci = text => escape(text).replace(/\b10\^([+-]?\d+)\b/g, (_, exp) => `10<sup>${exp.replace('-', '−')}</sup>`);
-
 export function answersHtml(q,c,{assisted,reviewing=false,neutralUnpicked=false}) {
   const revealed=['correct','revealed'].includes(c.resolved)||assisted&&c.stage>=4;
   return c.order.map((id,i)=>{
@@ -112,7 +112,7 @@ export function answersHtml(q,c,{assisted,reviewing=false,neutralUnpicked=false}
     const wrong=assisted&&c.flippedWrong.includes(id)&&!correct&&!eliminated;
     const chosenWrong=c.wrongIds.includes(id);
     const incorrect=chosenWrong||(revealed&&!correct&&!neutralUnpicked);
-    const marker=correct||incorrect?`<svg class="answer-marker" data-marker="${correct?'correct':'incorrect'}" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="${correct?'M5 12l4 4L19 8':'M7 7l10 10M17 7L7 17'}"/></svg>`:'ABCDEFGH'[i];
+    const marker=correct||incorrect?`<svg class="answer-marker" data-marker="${correct?'correct':'incorrect'}" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="${correct?'M5.5 12.5l4.2 4.2L18.5 7.5':'M7.5 7.5l9 9M16.5 7.5l-9 9'}"/></svg>`:'ABCDEFGH'[i];
     const label=correct?(c.resolved==='revealed'?'Answer revealed':'Correct'):incorrect?'Incorrect':'';
     return `<button class="item${correct?' correct':''}${incorrect?' wrong':''}${eliminated&&!revealed?' eliminated':''}" data-answer="${escape(id)}" ${reviewing||c.resolved?'aria-disabled="true"':eliminated?'disabled':''}>
       <span class="letter ${correct?'correct-label':incorrect?'incorrect-label':''}" aria-hidden="true">${marker}</span>

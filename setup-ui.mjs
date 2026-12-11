@@ -141,7 +141,8 @@ export function renderHub() {
   const block = currentGroup();
   const missedCount = notUnderstoodQuestions(shared.bank, shared.understanding, allSections(), block.id).length;
   const flaggedCount = collectFlaggedItems(shared.flags, shared.bank, block.id).length;
-  main.innerHTML = screens.studyHubHtml({ block, missedCount, flaggedCount });
+  const srsDueCount = shared.glossary?.entries ? buildDrillQueue(shared.glossary.entries, block.id, { includeAll: false }).length : 0;
+  main.innerHTML = screens.studyHubHtml({ block, missedCount, flaggedCount, srsDueCount });
   const go = { questions: 'mode', cards: 'cards-setup', drill: 'drill', missed: 'missed', flagged: 'flagged' };
   main.querySelectorAll('[data-study]').forEach(b => b.onclick = async () => {
     const dest = go[b.dataset.study];

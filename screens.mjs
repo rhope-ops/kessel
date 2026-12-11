@@ -81,7 +81,7 @@ function ledgerHtml(session) {
   const p=progress(session),missedIds=new Set(session.attempts.filter(a=>!a.correct).map(a=>a.questionId)),current=viewedAppearance(session)?.id;
   // The CSS classes of one ledger cell: done (ok or miss), retry queued and the one being viewed now.
   const cell=id=>{const queued=session.queue.includes(id)&&(session.attempts.some(a=>a.questionId===id)||session.current?.id===id&&session.current.resolved);
-    const done=session.correctIds.includes(id)&&!queued;return `cell${done?missedIds.has(id)?' miss':' ok':''}${queued?' retry':''}${id===current?' now':''}`;};
+    const done=!queued&&(session.correctIds.includes(id)||(missedIds.has(id)&&!(session.current?.id===id&&!session.current.resolved)));return `cell${done?missedIds.has(id)?' miss':' ok':''}${queued?' retry':''}${id===current?' now':''}`;};
   return `<section class="panel ledger question-counter" aria-label="Pool progress"><dl class="track-row ledger-figures"><div><dt>Pool</dt><dd>${p.pool}</dd></div><div><dt>Cleared</dt><dd>${p.completed}<small>/${p.pool}</small></dd></div><div><dt>${p.pendingRetries===1?'Retry':'Retries'}</dt><dd>${p.pendingRetries}</dd></div></dl><div class="cells${p.pool>30?' dense':''}" aria-hidden="true">${session.pool.map(id=>`<span class="${cell(id)}"></span>`).join('')}</div><div class="legend" aria-hidden="true"><span><i class="ok"></i>Correct</span><span><i class="miss"></i>Missed</span><span><i class="retry"></i>Retry queued</span><span><i class="now"></i>Now</span></div><progress class="session-progress sr-only" value="${p.completed}" max="${p.pool}" aria-label="Pool questions completed">${p.completed} of ${p.pool}</progress></section>`;
 }
 
@@ -106,7 +106,7 @@ export function studyHtml({session, bank, box, source, isFlagged, gloss = null})
   const done=sourceVisible(c),revealed=['correct','revealed','missed'].includes(c.resolved);
   const repeat=(session.history||[]).some(h=>h.id===q.id&&h.appearance<c.appearance)||session.attempts.some(a=>a.questionId===q.id&&a.appearance<c.appearance);
   const stem=linkedStem(q,{marks:keywordHighlightEnabled(session,c),links:gloss?.links||[]});
-  const number=session.pool.indexOf(q.id)+1,tries=tryLabel(session,c),retry=(c.wrongIds.length>0||c.resolved==='revealed')&&!reviewing;
+  const number=session.pool.indexOf(q.id)+1,tries=tryLabel(session,c),retry=Boolean(c.retryScheduled)&&!reviewing;
   const status=retry&&!hard?'Retry queued':tries,tone=retry||!tries.startsWith('1st')?'try':'';
   // The Flag pennant shows only with the Source cell, at the row's right: the excerpts once the answer
   // is known (correct or revealed) or the dashed held row after a miss. Before the answer neither shows. Back to an earlier
