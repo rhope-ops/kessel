@@ -49,7 +49,7 @@ export const BASE_ALLOWED = new Set([
   'pagecount.mjs', 'presentation.mjs', 'questions.json', 'reader.mjs', 'readiness.mjs', 'pictures.mjs',
   'pictures-svg.mjs', 'refresh.html', 'scholar.json', 'scholar.mjs', 'scholar-data.mjs', 'screens.mjs',
   'screens-exam.mjs', 'screens-flags.mjs', 'screens-glossary.mjs', 'screens-review.mjs', 'screens-scholar.mjs', 'screens-setup.mjs',
-  'source-links.json', 'sources.mjs', 'storage.mjs', 'styles.css', 'sw.js', 'tutorial.mjs',
+  'source-links.json', 'sources.mjs', 'storage.mjs', 'styles.css', 'sw.js', 'usaf-comm-badge.webp', 'tutorial.mjs',
   'manifest.webmanifest', 'favicon.svg', 'favicon.ico', 'apple-touch-icon.png',
   'icon-192.png', 'icon-512.png', 'icon-512-maskable.png',
   'font-display-500.woff2', 'font-display-italic-500.woff2', 'font-display-600.woff2', 'font-display-700.woff2',

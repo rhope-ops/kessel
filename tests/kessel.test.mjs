@@ -48,12 +48,14 @@ test('index.html has 4-pillar nav, gear-only Settings button, footer publish dat
   assert.match(html, /id="settings-btn"/);
   assert.match(html, /Kesseler · v\d+\.\d+\.\d+ · \d{1,2} [A-Z][a-z]{2} \d{4}/);
   assert.match(html, /manifest\.webmanifest/);
-  assert.doesNotMatch(html, /ICF Companion|icf-companion|icf-build|usaf-comm-badge/i);
+  assert.match(html, /usaf-comm-badge\.webp/);
+  assert.doesNotMatch(html, /ICF Companion|icf-companion|icf-build/i);
 });
 
 test('Sofos UI screens render cleanly (Welcome, Practice, Learn, Exam, Quiz Setup, SRS Drill, Flagged, Missed, Tutorial with Skip)', () => {
   const block = { id: 1, title: 'Career Field Fundamentals', units: [{ id: 1, title: 'Career Field' }] };
   assert.match(welcomeHtml({ nickname: '', open: false }), /<h1>Kesseler<\/h1>/);
+  assert.match(welcomeHtml({ nickname: '', open: false }), /class="comm-badge"/);
   assert.match(studyHubHtml({ block, missedCount: 2, flaggedCount: 1 }), /SRS Drill/);
   assert.match(learnHubHtml({ block, scholar: true, glossaryCount: 50 }), /Open Scholar/);
   assert.match(examHubHtml({ block, examSetup: '<div>Exam</div>', hasExamResults: true }), /Last exam results/);

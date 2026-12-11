@@ -27,7 +27,7 @@ export const duration = ms => { const n = Math.floor(ms/1000); return n >= 3600 
 
 // ---- Welcome and Blocks ----
 // The Welcome screen: title, a nickname field and the Start button (a continue button too when a session is open).
-export const welcomeHtml = ({nickname, open}) => `<section class="hero welcome-copy"><h1>Kesseler</h1><p class="label">Learn · Practice · Master</p><p class="lede">RF Transmission Operations study space. Pick a ${LABEL.group} and lock in.</p></section><form class="panel welcome-form" id="welcome"><div class="field"><label for="nickname">Nickname <span class="muted">(optional)</span></label><input id="nickname" maxlength="40" placeholder="Your nickname" autocomplete="nickname" value="${escape(nickname)}"></div><div class="welcome-actions"><button class="${open?'':'primary'}">Start</button>${open?'<button type="button" class="primary" id="welcome-resume">Resume</button>':''}</div><p class="privacy-note">Your nickname and progress stay on this device.</p></form>`;
+export const welcomeHtml = ({nickname, open}) => `<section class="hero welcome-copy">${commBadge}<h1>Kesseler</h1><p class="label">Learn · Practice · Master</p><p class="lede">RF Transmission Operations study space. Pick a ${LABEL.group} and lock in.</p></section><form class="panel welcome-form" id="welcome"><div class="field"><label for="nickname">Nickname <span class="muted">(optional)</span></label><input id="nickname" maxlength="40" placeholder="Your nickname" autocomplete="nickname" value="${escape(nickname)}"></div><div class="welcome-actions"><button class="${open?'':'primary'}">Start</button>${open?'<button type="button" class="primary" id="welcome-resume">Resume</button>':''}</div><p class="privacy-note">Your nickname and progress stay on this device.</p></form>`;
 
 // For Review: the box shows only the open block: its marked questions (Review, Practice quiz)
 // and its past results (Exam results when the last submitted exam is this block's; History when this block has answered
@@ -54,7 +54,7 @@ export function blocksHtml({bank, nickname, open, understanding, missedReview, s
   const shown = bank.blocks.some(b => b.id === current) ? current : bank.blocks[0]?.id;
   const normal = questionsForMode(bank.questions,'Unassisted'), hardBank = questionsForMode(bank.questions,'Hard');
   const forReview = forReviewHtml({bank, block:shown, understanding, stats, examBlock});
-  return `<div class="page-head hub-head"><p class="label">${escape(nickname ? `Welcome, ${nickname}` : 'RF Transmission Operations')}</p><h1>Choose a ${LABEL.group}</h1></div>
+  return `<div class="page-head hub-head"><p class="label">${escape(nickname ? `Welcome, ${nickname}` : 'RF Transmission Operations')}</p><h1>Choose a ${LABEL.group}</h1>${commBadge}</div>
     ${open ? `<section class="panel resume-panel" data-tone="blue"><div><h2>Continue your session</h2><p class="muted">Your progress and answer order are saved.</p></div><button class="primary" id="resume">Resume</button></section>` : ''}
     ${bank.blocks.map(block => {
       const count = normal.filter(q => q.block === block.id).length || block.standardCount || 0, hard = hardBank.filter(q => q.block === block.id).length || block.hardCount || 0;

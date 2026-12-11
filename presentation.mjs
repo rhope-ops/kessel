@@ -17,7 +17,7 @@ export const ordinal = n => `${n}${n % 100 >= 11 && n % 100 <= 13 ? 'th' : ({1:'
 // Excerpt and highlight-card source line: "Block Text · p. 37".
 export const pageLabel = (label, n) => `${label} · p. ${n}`;
 // COMM badge, one flat accent colour (flat, not a duotone): Welcome and the Blocks screen head.
-export const commBadge = '';
+export const commBadge = '<span class="comm-badge" role="img" aria-label="USAF Communications and Information badge"></span>';
 
 // The question stem as HTML with its key terms wrapped in <mark>, all text escaped.
 export const formatSci = text => escape(text).replace(/\b10\^([+-]?\d+)\b/g, (_, exp) => `10<sup>${exp.replace('-', '−')}</sup>`);
