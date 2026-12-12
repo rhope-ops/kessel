@@ -389,9 +389,10 @@ header .screens button[data-tone="violet"][aria-current="page"]:hover {
   .navrow:not(.scholar-nav):not(.scholar-q-nav) button,
   .tutorial-actions button {
     width: 100%;
+    min-width: 0;
     min-height: 44px;
   }
-  .actions:not(dialog .actions):not(.tutorial-actions) {
+  .actions:not(dialog .actions):not(.tutorial-actions):not(.navrow) {
     flex-direction: column;
   }
   .tutorial-actions {
@@ -401,9 +402,6 @@ header .screens button[data-tone="violet"][aria-current="page"]:hover {
     display: flex;
     width: 100%;
     gap: 10px;
-  }
-  .navrow:not(.scholar-nav):not(.scholar-q-nav) {
-    grid-template-columns: 1fr;
   }
 }
 
