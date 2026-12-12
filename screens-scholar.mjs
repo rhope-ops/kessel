@@ -77,7 +77,7 @@ function guidedBody(item, qn, tries, draft) {
   const end = over ? (ok ? 'Correct.' : 'Answer revealed. Read why each part is right or wrong.') : '';
   if (t === 'choose' || t === 'tap') {
     const st = scholarAnswerState(qn, tries);
-    const board = t === 'tap' && item.picture ? tapBoardHtml(item.picture, qn.answers, { wrong: tries.filter(i => i !== qn.key), right: over ? qn.key : null, done: over }) + '<p class="muted scholar-tap-help">Tap the picture, or choose below.</p>' : '';
+    const board = t === 'tap' && item.picture ? tapBoardHtml(item.picture, qn.answers, { wrong: tries.filter(i => i !== qn.key), right: over ? qn.key : null, done: over }) + (over ? '' : '<p class="muted scholar-tap-help">Tap the picture, or choose below.</p>') : '';
     return { body: `${board}<div class="answers scholar-answers" role="group" aria-label="Answers">${scholarTiles(qn, st)}</div>`, over, wrongNow: tries.length > 0 && !over,
       feedback: !tries.length ? '' : over ? end : 'Incorrect. Read why, then pick again.' };
   }
@@ -140,9 +140,9 @@ function guidedSection(item, qn, g, hint, {see = true} = {}) {
       ${hint ? `<p class="scholar-hint" id="scholar-hint-text" tabindex="-1"><span class="label">Hint</span> ${escape(qn.hint)}</p>` : ''}</section>
       ${g.body}
       <p class="sr-only" role="status" data-say="${escape(g.feedback)}"></p>
-      ${see && g.wrongNow ? `<p class="scholar-see"><span class="label">Look again</span> <button type="button" class="link-button" id="scholar-see" data-see="${escape(qn.see)}">${escape(seeLabel(qn.see, item.picture))}</button></p>` : ''}
+      ${see && g.wrongNow ? `<p class="scholar-see"><span class="label">Look again</span> <button type="button" class="link-button" id="scholar-see" data-see="${escape(qn.see)}">${escape(seeLabel(qn.see, item.picture))}</button> <span class="muted">· Pick another choice.</span></p>` : ''}
       ${over ? `<p class="scholar-takeaway"><span class="label">Takeaway</span> ${escape(qn.takeaway)}</p>` : ''}
-      <div class="tool-row scholar-tools"><button id="scholar-hint" aria-controls="scholar-stem"${hint || over ? ' disabled' : ''}>${hint ? 'Hint shown' : 'Hint'}</button>${g.check || ''}</div>`;
+      ${over ? '' : `<div class="tool-row scholar-tools"><button id="scholar-hint" aria-controls="scholar-stem"${hint ? ' disabled' : ''}>${hint ? 'Hint shown' : 'Hint'}</button>${g.check || ''}</div>`}`;
 }
 
 // Unit review: one guided question of a deck mixed across the unit's terms; practice only.
@@ -177,7 +177,7 @@ export function scholarItemHtml({block, item, q, tries = [], hint = false, nav, 
   // Previous term's place on the first term; the way back (Glossary / Card N) under them.
   const first = nav.previous ? `<button id="scholar-prev" data-scholar-item="${escape(nav.previous.id)}">${backLabel('Previous term')}</button>` : `<button id="scholar-list">${backLabel('All terms')}</button>`;
   const second = [nav.previous ? `<button id="scholar-list">${backLabel('All terms')}</button>` : '', back ? `<button id="scholar-return">${backLabel(back)}</button>` : ''].join('');
-  return `<div class="page-head"><p class="label">${LABEL.Group} ${block.id} · Scholar · ${LABEL.Section} ${item.unit}</p><h1 id="scholar-term">${escape(item.term)}</h1></div>
+  return `<div class="page-head"><p class="label">${LABEL.Group} ${block.id} · <button type="button" class="link-button scholar-crumb" id="scholar-crumb-back">Scholar</button> · ${LABEL.Section} ${item.unit}</p><h1 id="scholar-term">${escape(item.term)}</h1></div>
     <article class="panel scholar-item" data-tone="scholar" aria-labelledby="scholar-term">
       <p class="scholar-summary">${escape(item.summary)}</p>${item.covers ? `
       <p class="scholar-also"><span class="label">Also covers</span> ${item.covers.map(c => `<button type="button" class="link-button" data-see="picture:${c.part}">${escape(c.term)}</button>`).join('\u00a0· ')}</p>` : ''}${related.length ? `
