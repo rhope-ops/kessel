@@ -107,7 +107,7 @@ a.link-button{display:inline-flex;align-items:center}
 .actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .gloss-pools{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));margin-top:12px}
 .navrow{display:grid;grid-template-columns:1fr 1fr;gap:10px;& >button{width:100%}}
-.tool-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;& >button{min-width:calc((100% - 10px)/6);min-height:44px;padding:0 14px;font-size:var(--t3);&:only-child{margin-left:auto}}}
+.tool-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;& >button{min-width:max(calc((100% - 10px)/6),136px);min-height:44px;padding:0 14px;font-size:var(--t3);&:only-child{margin-left:auto}}}
 .toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 :is(input,select,textarea){font:inherit;font-weight:500;color:var(--ink)}
 :is(input:not([type=checkbox]):not([type=radio]),textarea){min-height:48px;padding:0 12px;border:1px solid var(--control);border-radius:var(--r2);background:var(--sheet);width:100%;max-width:100%}
