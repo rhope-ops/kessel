@@ -24,7 +24,7 @@
   & .pic-band .pic-shape{fill:var(--sheet)}& .pic-band.is-on .pic-shape{fill:var(--scholar-soft)}& .pic-mark.is-on .pic-shape{fill:var(--scholar)}
   & .pic-group rect{fill:var(--scholar-soft);stroke:var(--scholar);stroke-width:1.2}
   & .pic-group-label{fill:var(--scholar);stroke:var(--scholar-soft)}
-  & .pic-seg-tag .pic-shape,& .pic-seg-header .pic-shape,& .pic-seg-trailer .pic-shape{fill:var(--scholar-soft)}
+  & .pic-seg-tag .pic-shape,& .pic-seg-header .pic-shape,& .pic-seg-trailer .pic-shape{fill:var(--scholar-soft)}& .pic-seg text{fill:var(--ink);font-weight:700}
   & .pic-packet rect{fill:var(--scholar);stroke:none}& .pic-dir{fill:none;stroke:var(--scholar);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}& .pic-packet-text{fill:var(--blue-ink)}
   & .is-on :is(.pic-shape,line,rect){stroke:var(--scholar);stroke-width:3}& .is-on .pic-row-bg{fill:var(--scholar-soft);stroke:none}
   & .is-on.pic-trunk .pic-trunk-core{stroke:var(--paper);stroke-width:2}
@@ -46,16 +46,16 @@
 /* Picture controls: rewind and forward icon buttons on the left, the play/pause at the right, all
    Flag-sized. Part buttons (equal widths on phones): an equal-width grid on a line of
    its own under the play/pause, 2 columns on phones and up to 4 on wider screens; a label may wrap, a row shares one height. */
-.pic-controls{display:flex;align-items:center;gap:8px;& .pic-nav{margin-left:0}& .pic-play{margin-left:auto}& .flag-btn:disabled{opacity:.4}
+.pic-controls{display:flex;align-items:center;gap:8px;& .pic-nav{margin-left:0}& .pic-play{margin-left:auto}& .flag-btn:disabled{opacity:.55}
   &:has(.pic-parts){flex-wrap:wrap;& .pic-parts{flex:1 0 100%}}}
 .pic-step{color:var(--tone);margin-right:4px}
 .pic-parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;
   & .pic-part{text-transform:none;letter-spacing:0;font-weight:600;width:100%;height:100%;padding:6px 8px;line-height:1.2;white-space:normal;text-align:center}
   & [aria-pressed="true"]{border-color:var(--scholar);background:var(--scholar-soft);color:var(--ink)}}
 @media (min-width:641px){.pic-parts{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
-.scholar-also{margin:0;color:var(--muted);line-height:1.45;& .label{color:var(--scholar);margin-right:4px}& .link-button{font-weight:600;margin-block:-8px;min-height:44px;padding:0}}
+.scholar-also{margin:0;color:var(--muted);line-height:1.5;& .label{color:var(--scholar);margin-right:4px}& .link-button{display:inline;text-align:left;font-weight:600;min-height:44px;padding:0}}
 /* Related terms, Study in Scholar, next term, unit review */
-.scholar-related{margin:0;color:var(--muted);line-height:1.45;& .label{color:var(--scholar);margin-right:4px}& .link-button{font-weight:600;margin-block:-8px;min-height:44px;padding:0}}
+.scholar-related{margin:0;color:var(--muted);line-height:1.5;& .label{color:var(--scholar);margin-right:4px}& .link-button{display:inline;text-align:left;font-weight:600;min-height:44px;padding:0}}
 .pop-scholar{margin:8px 0 0;& .link-button{color:var(--scholar);font-weight:700;min-height:44px}}
 .scholar-todo,.scholar-review-start{margin:0 0 8px;display:flex;& button{flex:1 1 auto;max-width:100%;white-space:normal;line-height:1.2;min-height:48px}}
 .scholar-review-start button{border-color:var(--scholar);color:var(--scholar)}

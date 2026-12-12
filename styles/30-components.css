@@ -183,6 +183,7 @@ details>summary{display:flex;align-items:center;gap:8px;min-height:44px;cursor:p
   /* Quiet borderless red/green answer overlays: soft tint fill + soft hairline border + circular check/X badge. */
   &.correct{border-color:var(--good-soft);background:var(--good-quiet);& .feedback-label{color:var(--good)}& .letter{border-radius:50%;border-color:transparent;background:var(--good-soft);color:var(--good)}}
   &.wrong{border-color:var(--bad-soft);background:var(--bad-quiet);& .feedback-label{color:var(--bad)}& .letter{border-radius:50%;border-color:transparent;background:var(--bad-soft);color:var(--bad)}}
+  &.wrong:hover,&.wrong:focus{border-color:var(--bad-soft)}
   &.picked{border-color:var(--blue);background:var(--blue-soft);& .letter{background:var(--blue);border-color:var(--blue);color:var(--blue-ink)}& .feedback-label{color:var(--blue)}}
   /* Exam tiles always hold the "Your answer" row, hidden until picked, so picking does not grow the tile. */
   &[data-exam-answer]:not(.picked) .feedback-label{visibility:hidden}

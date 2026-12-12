@@ -166,8 +166,33 @@ export function renderScholar(){
     render();const box=main.querySelector(`[data-section="${part}"]`);box?.scrollIntoView({block:'start'});box?.querySelector('summary')?.focus({preventScroll:true});});
   main.querySelectorAll('.scholar-nav [data-scholar-item]').forEach(b=>b.onclick=()=>open(b.dataset.scholarItem));
   $('#scholar-list').onclick=()=>{const id=item.id;shared.scholarReturn=null;saveScholar(moveScholar(shared.scholarState,{type:'list'},shared.scholar));render();window.scrollTo({top:0,behavior:'instant'});main.querySelector(`[data-scholar-item="${CSS.escape(id)}"]`)?.focus({preventScroll:false});};
+  if($('#scholar-crumb-back'))$('#scholar-crumb-back').onclick=()=>$('#scholar-list')?.click();
   if($('#scholar-return'))$('#scholar-return').onclick=()=>{const r=shared.scholarReturn;shared.scholarReturn=null;if(r.to==='glossary'){shared.glossEntry=r.entry;navigate('glossary');}else navigate('flash-card');};
 }
+// Desktop keyboard shortcuts for Scholar: 1-4 / A-D pick an answer, H opens Hint, Enter advances, Left/Right step the diagram.
+window.addEventListener('keydown',e=>{
+  if(shared.step!=='scholar'||e.ctrlKey||e.metaKey||e.altKey||document.querySelector('dialog[open]'))return;
+  const tag=e.target?.tagName;
+  if(tag==='INPUT'||tag==='TEXTAREA'||tag==='SELECT'||e.target?.isContentEditable)return;
+  const k=e.key.toLowerCase();
+  const idx={'1':0,'2':1,'3':2,'4':3,'a':0,'b':1,'c':2,'d':3}[k];
+  if(idx!==undefined){
+    const scope=main.querySelector('.scholar-decision:not(.is-done) .scholar-answers')||main.querySelector('.scholar-answers');
+    const btn=scope?.querySelectorAll('[data-answer]')[idx];
+    if(btn&&btn.getAttribute('aria-disabled')!=='true'&&!btn.closest('.scholar-decision.is-done')){e.preventDefault();btn.click();}
+    return;
+  }
+  if(k==='h'){const b=$('#scholar-hint');if(b&&!b.disabled){e.preventDefault();b.click();}return;}
+  if(e.key==='Enter'&&!e.target?.closest('button, a, summary')){
+    const next=$('#scholar-next-q')||$('#scholar-review-next')||$('#scholar-review-end');
+    if(next&&!next.disabled){e.preventDefault();next.click();}
+    return;
+  }
+  if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&!e.target?.closest('.pic-controls')){
+    const b=$(e.key==='ArrowLeft'?'#pic-back':'#pic-next');
+    if(b&&!b.disabled){e.preventDefault();b.click();}
+  }
+});
 /**
  * Unit review screen: the term page's guided-question handlers on a practice state that is never saved.
  * @param {object} block the block the review belongs to

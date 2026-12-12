@@ -43,15 +43,22 @@
             {
               "id": "dafecd",
               "type": "doc",
-              "x": 55,
-              "y": 115,
+              "x": 200,
+              "y": 46,
               "label": "DAFECD"
+            },
+            {
+              "id": "prefix",
+              "type": "calc",
+              "x": 52,
+              "y": 156,
+              "label": "Prefix (T)"
             },
             {
               "id": "core",
               "type": "frame",
               "x": 130,
-              "y": 104,
+              "y": 144,
               "label": "5-Position AFSC",
               "segments": [
                 {
@@ -89,9 +96,9 @@
             {
               "id": "mod",
               "type": "calc",
-              "x": 345,
-              "y": 115,
-              "label": "Prefix / Shred"
+              "x": 348,
+              "y": 156,
+              "label": "Shred (R)"
             }
           ],
           "links": [
@@ -100,14 +107,21 @@
               "from": "dafecd",
               "to": "core",
               "kind": "plain",
-              "label": "defines"
+              "label": ""
+            },
+            {
+              "id": "l3",
+              "from": "prefix",
+              "to": "core",
+              "kind": "access",
+              "label": "T"
             },
             {
               "id": "l2",
               "from": "core",
               "to": "mod",
               "kind": "access",
-              "label": "T / R"
+              "label": "R"
             }
           ]
         },
@@ -121,7 +135,7 @@
             "packets": [
               {
                 "on": "l1",
-                "at": 0.25,
+                "at": 0.35,
                 "label": "Rules",
                 "toward": "core"
               }
@@ -141,15 +155,17 @@
             "packets": [
               {
                 "on": "l1",
-                "at": 0.48,
+                "at": 0.65,
                 "label": "Rules",
                 "toward": "core"
               }
             ]
           },
           {
-            "caption": "Optional modifiers add a cross-AFSC prefix (T = Instructor) or single-specialty suffix/shred out (R = RF Transmissions).",
+            "caption": "Optional modifiers add a cross-AFSC prefix on the left (T = Instructor) or a single-specialty suffix/shred out on the right (R = RF Transmissions).",
             "light": [
+              "prefix",
+              "l3",
               "core",
               "l2",
               "mod"
@@ -157,8 +173,8 @@
             "packets": [
               {
                 "on": "l2",
-                "at": 0.65,
-                "label": "T / R",
+                "at": 0.55,
+                "label": "Shred",
                 "toward": "mod"
               }
             ]
