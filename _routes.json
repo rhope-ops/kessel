@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "include": [
+    "/.agents/*",
+    "/.github/*",
+    "/config/*",
+    "/content/*",
+    "/docs/*",
+    "/functions/*",
+    "/scripts/*",
+    "/styles/*",
+    "/tests/*",
+    "/package.json",
+    "/.assetsignore",
+    "/HANDOVER.md",
+    "/README.md"
+  ],
+  "exclude": []
+}
