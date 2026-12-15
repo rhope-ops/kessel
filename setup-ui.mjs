@@ -60,7 +60,7 @@ function resetBlockUiState() {
 async function chooseGroup(id, next = 'units') {
   if (!blockQuestionsLoaded(id) && !await loadBlockQuestions(id)) {
     notice('Block study content could not be loaded. Check the connection and try again.');
-    return;
+    return false;
   }
   const changed = shared.groupId !== id;
   shared.groupId = id;
@@ -69,13 +69,21 @@ async function chooseGroup(id, next = 'units') {
   if (changed) resetBlockUiState();
   if (next === 'not-understood-setup') shared.quizScope = 'all';
   navigate(next);
+  return true;
 }
 
 function bindBlockSwitcher(dest) {
   main.querySelectorAll('[data-switch-block]').forEach(input => {
-    input.onchange = () => {
+    input.onchange = async () => {
       const id = Number(input.dataset.switchBlock);
-      if (Number.isInteger(id) && id !== shared.groupId) chooseGroup(id, dest);
+      if (Number.isInteger(id) && id !== shared.groupId) {
+        const ok = await chooseGroup(id, dest);
+        if (!ok) {
+          main.querySelectorAll('[data-switch-block]').forEach(r => {
+            r.checked = Number(r.dataset.switchBlock) === shared.groupId;
+          });
+        }
+      }
     };
   });
 }

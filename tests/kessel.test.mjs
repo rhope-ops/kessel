@@ -305,5 +305,24 @@ test('strict Block 1 and Block 2 scoping prevents cross-block leakage across que
   assert.equal(itemForEntry(sch, 1, 'pn-junction-diodes'), null, 'Block 2 Scholar entry must not resolve in Block 1');
 });
 
+test('runtime storage.mjs validateBank and mergeBlockQuestions accept every built block and 100% of active questions resolve Key Terms', async () => {
+  const { validateBank, mergeBlockQuestions } = await import('../storage.mjs');
+  const { restoreGlossary, keyTerms } = await import('../glossary.mjs');
+  const catalog = validateBank(JSON.parse(fs.readFileSync(path.join(ROOT, 'questions.json'), 'utf8')));
+  const blocks = discoverBlocks(path.join(ROOT, 'content'));
+  const g = restoreGlossary(JSON.parse(fs.readFileSync(path.join(ROOT, 'glossary.json'), 'utf8')));
+  assert.ok(g, 'glossary.json must pass restoreGlossary()');
+  for (const b of blocks) {
+    const raw = JSON.parse(fs.readFileSync(path.join(ROOT, `questions-B${b}.json`), 'utf8'));
+    mergeBlockQuestions(catalog, raw);
+    const blockQs = catalog.questions.filter(q => q.block === b);
+    assert.ok(blockQs.length >= 240, `Block ${b} must merge >=240 active questions`);
+    for (const q of blockQs) {
+      assert.ok(keyTerms(g, q).length > 0, `${q.id} returned 0 Key Terms at runtime`);
+    }
+  }
+});
+
+
 
 

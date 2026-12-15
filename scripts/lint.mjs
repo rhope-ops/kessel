@@ -81,12 +81,13 @@ if (!acronyms || typeof acronyms !== 'object' || Array.isArray(acronyms)) {
       continue;
     }
     for (const [bKey, bRec] of Object.entries(rec.blocks)) {
-      if (bRec?.entry && !entryById.has(bRec.entry)) {
-        fail(`content/acronyms.json: "${acr}" block ${bKey} references unknown entry "${bRec.entry}"`);
+      const blkNum = Number(bKey);
+      if (bRec?.entry && entryById.get(bRec.entry)?.block !== blkNum) {
+        fail(`content/acronyms.json: "${acr}" block ${bKey} references unknown or cross-block entry "${bRec.entry}"`);
       }
       for (const sId of bRec?.see || []) {
-        if (!entryById.has(sId)) {
-          fail(`content/acronyms.json: "${acr}" block ${bKey} see references unknown glossary entry "${sId}"`);
+        if (entryById.get(sId)?.block !== blkNum) {
+          fail(`content/acronyms.json: "${acr}" block ${bKey} see references unknown or cross-block glossary entry "${sId}"`);
         }
       }
     }
@@ -95,12 +96,19 @@ if (!acronyms || typeof acronyms !== 'object' || Array.isArray(acronyms)) {
 
 // 4. Questions, Reserves, Excerpts, and 30+30 Exam Forms (B1..B5)
 const allServedIds = new Set();
+const servedBlockById = new Map();
 const allQuestionIds = new Set();
 
 function checkQuestionShape(q, fileLabel, unitSet, expectedBlock) {
   if (!q?.id || !q.stem || q.block !== expectedBlock || !Array.isArray(q.units) || !q.units.length) {
     fail(`${fileLabel}: malformed question ${q?.id}`);
     return;
+  }
+  if (![undefined, 'Hard', 'Exam'].includes(q.studyMode) || (q.studyMode === 'Hard' && q.difficulty !== 'Hard') || ((q.studyMode === 'Exam') !== (q.difficulty === 'Exam'))) {
+    fail(`${fileLabel}: ${q.id} studyMode/difficulty mismatch (studyMode=${q.studyMode}, difficulty=${q.difficulty})`);
+  }
+  if (!['Easy', 'Medium', 'Hard', 'Exam'].includes(q.difficulty)) {
+    fail(`${fileLabel}: ${q.id} invalid difficulty "${q.difficulty}"`);
   }
   if (q.units.some(u => !unitSet.has(u))) {
     fail(`${fileLabel}: ${q.id} references unknown unit ${JSON.stringify(q.units)}`);
@@ -120,10 +128,14 @@ function checkQuestionShape(q, fileLabel, unitSet, expectedBlock) {
   if (!Array.isArray(q.keywords) || !q.keywords.length) {
     fail(`${fileLabel}: ${q.id} missing keywords`);
   } else {
+    const spans = [];
     for (const k of q.keywords) {
-      if (!Number.isInteger(k.start) || !Number.isInteger(k.end) || q.stem.slice(k.start, k.end) !== k.text) {
+      if (!Number.isInteger(k.start) || !Number.isInteger(k.end) || k.start < 0 || k.end <= k.start || k.end > q.stem.length || q.stem.slice(k.start, k.end) !== k.text) {
         fail(`${fileLabel}: ${q.id} keyword span mismatch for "${k.text}"`);
+      } else if (spans.some(s => k.start < s.end && k.end > s.start)) {
+        fail(`${fileLabel}: ${q.id} overlapping keyword span "${k.text}"`);
       }
+      spans.push(k);
     }
   }
   if (q.reviewCue !== undefined && (typeof q.reviewCue !== 'string' || !q.reviewCue.trim() || q.reviewCue.split(/\s+/).length > 25)) {
@@ -149,6 +161,7 @@ for (const b of BLOCKS) {
     checkQuestionShape(q, qFile, unitSet, b);
     if (!offQ.has(q.id)) {
       allServedIds.add(q.id);
+      servedBlockById.set(q.id, b);
       byId.set(q.id, q);
     }
   }
@@ -227,6 +240,27 @@ for (const b of BLOCKS) {
 for (const id of siteCfg?.selfReferentialIds || []) {
   if (!allServedIds.has(id)) {
     fail(`config/site.json: selfReferentialId ${id} not found in active questions`);
+  }
+}
+
+// Verify glossary.questionEntry covers 100% of active questions and glossary.entries[].questionIds contain only active same-block IDs
+if (glossary && Array.isArray(glossary.entries)) {
+  const qEntry = glossary.questionEntry || {};
+  for (const [qid, blk] of servedBlockById.entries()) {
+    const eid = qEntry[qid];
+    if (!eid || entryById.get(eid)?.block !== blk) {
+      fail(`content/glossary.json: questionEntry missing or cross-block for active question ${qid}`);
+    }
+  }
+  for (const e of glossary.entries) {
+    if (offT.has(e.id)) continue;
+    const qids = Array.isArray(e.questionIds) ? e.questionIds : [];
+    if (!qids.length) fail(`content/glossary.json: entry "${e.id}" has 0 active questionIds`);
+    for (const qid of qids) {
+      if (!allServedIds.has(qid) || servedBlockById.get(qid) !== e.block) {
+        fail(`content/glossary.json: entry "${e.id}" questionIds references non-active or cross-block question "${qid}"`);
+      }
+    }
   }
 }
 

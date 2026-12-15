@@ -64,14 +64,14 @@
               "id": "amm",
               "type": "meter",
               "x": 248,
-              "y": 74,
+              "y": 60,
               "label": "Ammeter (A)"
             },
             {
               "id": "lamp",
               "type": "lamp",
               "x": 342,
-              "y": 74,
+              "y": 60,
               "label": "Load / Lamp"
             },
             {
@@ -140,7 +140,7 @@
             "packets": [
               {
                 "on": "w2",
-                "at": 0.5,
+                "at": 0.32,
                 "label": "Signal ->",
                 "toward": "amm"
               }
@@ -522,21 +522,21 @@
               "id": "fuse",
               "type": "fuse",
               "x": 186,
-              "y": 56,
+              "y": 44,
               "label": "Fuse (Melts)"
             },
             {
               "id": "brk",
               "type": "breaker",
               "x": 186,
-              "y": 120,
+              "y": 108,
               "label": "Breaker (Trips)"
             },
             {
               "id": "ovl",
               "type": "relay",
               "x": 186,
-              "y": 184,
+              "y": 198,
               "label": "Overload Relay"
             },
             {
@@ -567,7 +567,8 @@
               "from": "pwr",
               "to": "ovl",
               "kind": "cable",
-              "label": "> 20 mA"
+              "label": "> 20 mA",
+              "labelAt": 0.74
             },
             {
               "id": "l1",
@@ -606,7 +607,7 @@
             "packets": [
               {
                 "on": "b1",
-                "at": 0.65,
+                "at": 0.52,
                 "label": "Tripped",
                 "toward": "brk"
               }
@@ -990,8 +991,8 @@
             },
             {
               "id": "pot",
-              "type": "meter",
-              "x": 334,
+              "type": "resistor",
+              "x": 324,
               "y": 120,
               "label": "Potentiometer (V)"
             }
@@ -1063,7 +1064,7 @@
             "packets": [
               {
                 "on": "l3",
-                "at": 0.7,
+                "at": 0.45,
                 "label": "Wiper V",
                 "toward": "pot"
               }
@@ -1199,7 +1200,7 @@
             },
             {
               "id": "gnd",
-              "type": "shield",
+              "type": "ground",
               "x": 152,
               "y": 176,
               "label": "Tap B = 0 V"
@@ -1214,7 +1215,7 @@
             {
               "id": "var",
               "type": "meter",
-              "x": 344,
+              "x": 334,
               "y": 120,
               "label": "Pot / Rheo Out"
             }
@@ -1368,7 +1369,7 @@
               "page": 17
             }
           ],
-          "hint": "Look for the shield node labeled 0 V.",
+          "hint": "Look for the ground symbol labeled 0 V.",
           "takeaway": "The ground tap sets 0 V and determines which taps read positive or negative.",
           "see": "picture:0"
         }
@@ -1647,14 +1648,14 @@
             {
               "id": "ac",
               "type": "generator",
-              "x": 56,
+              "x": 74,
               "y": 120,
               "label": "AC / Switched DC"
             },
             {
               "id": "ind",
               "type": "inductor",
-              "x": 188,
+              "x": 202,
               "y": 120,
               "label": "Coil (CEMF)"
             },
@@ -1877,36 +1878,36 @@
             {
               "id": "ctl",
               "type": "battery",
-              "x": 56,
-              "y": 120,
+              "x": 70,
+              "y": 58,
               "label": "Control (S2/S1)"
             },
             {
               "id": "pri",
-              "type": "transformer",
-              "x": 162,
-              "y": 120,
+              "type": "inductor",
+              "x": 152,
+              "y": 154,
               "label": "Primary Coil (K1)"
             },
             {
               "id": "arm",
               "type": "bolt",
-              "x": 266,
-              "y": 74,
+              "x": 256,
+              "y": 46,
               "label": "Armature + Spring"
             },
             {
               "id": "sol",
               "type": "relay",
-              "x": 266,
-              "y": 170,
+              "x": 248,
+              "y": 194,
               "label": "Solenoid / Latch"
             },
             {
               "id": "sec",
               "type": "radio",
-              "x": 356,
-              "y": 120,
+              "x": 336,
+              "y": 140,
               "label": "Secondary Load"
             }
           ],
@@ -1916,14 +1917,16 @@
               "from": "ctl",
               "to": "pri",
               "kind": "cable",
-              "label": "Low I"
+              "label": "Low I",
+              "labelAt": 0.82
             },
             {
               "id": "m1",
               "from": "pri",
               "to": "arm",
               "kind": "plain",
-              "label": "Flux"
+              "label": "Flux",
+              "labelAt": 0.44
             },
             {
               "id": "m2",
@@ -1937,7 +1940,8 @@
               "from": "arm",
               "to": "sec",
               "kind": "access",
-              "label": "NO / NC"
+              "label": "NO / NC",
+              "labelAt": 0.82
             }
           ]
         },
@@ -1952,7 +1956,7 @@
             "packets": [
               {
                 "on": "c1",
-                "at": 0.45,
+                "at": 0.62,
                 "label": "Coil I",
                 "toward": "pri"
               }
@@ -1970,7 +1974,7 @@
             "packets": [
               {
                 "on": "s1",
-                "at": 0.6,
+                "at": 0.68,
                 "label": "High I",
                 "toward": "sec"
               }
@@ -2118,36 +2122,36 @@
             {
               "id": "src",
               "type": "generator",
-              "x": 56,
-              "y": 120,
+              "x": 70,
+              "y": 68,
               "label": "AC Primary (Ep)"
             },
             {
               "id": "pri",
               "type": "inductor",
-              "x": 152,
-              "y": 120,
+              "x": 156,
+              "y": 154,
               "label": "Np Turns (T1)"
             },
             {
               "id": "sec",
               "type": "inductor",
-              "x": 248,
+              "x": 246,
               "y": 120,
               "label": "Ns Turns"
             },
             {
               "id": "load",
               "type": "radio",
-              "x": 344,
-              "y": 74,
+              "x": 342,
+              "y": 64,
               "label": "Matched Load"
             },
             {
               "id": "eq",
               "type": "calc",
-              "x": 344,
-              "y": 170,
+              "x": 342,
+              "y": 176,
               "label": "Pin = Pout"
             }
           ],
@@ -2157,7 +2161,8 @@
               "from": "src",
               "to": "pri",
               "kind": "cable",
-              "label": "Ip"
+              "label": "Ip",
+              "labelAt": 0.72
             },
             {
               "id": "flux",
@@ -2193,7 +2198,7 @@
             "packets": [
               {
                 "on": "l1",
-                "at": 0.45,
+                "at": 0.68,
                 "label": "AC In",
                 "toward": "pri"
               }
@@ -2227,7 +2232,7 @@
             "packets": [
               {
                 "on": "l2",
-                "at": 0.7,
+                "at": 0.36,
                 "label": "Matched",
                 "toward": "load"
               }
@@ -2354,29 +2359,29 @@
             {
               "id": "src",
               "type": "battery",
-              "x": 56,
-              "y": 120,
+              "x": 68,
+              "y": 174,
               "label": "DC / AC Source"
             },
             {
               "id": "res",
               "type": "resistor",
-              "x": 158,
-              "y": 120,
+              "x": 162,
+              "y": 58,
               "label": "Series R (Ω)"
             },
             {
               "id": "cap",
               "type": "capacitor",
-              "x": 262,
-              "y": 120,
+              "x": 254,
+              "y": 174,
               "label": "Capacitor (kA/d)"
             },
             {
               "id": "tc",
               "type": "clock",
-              "x": 350,
-              "y": 120,
+              "x": 344,
+              "y": 58,
               "label": "5 TC = Full"
             }
           ],
@@ -2386,21 +2391,24 @@
               "from": "src",
               "to": "res",
               "kind": "cable",
-              "label": "Charge I"
+              "label": "Charge I",
+              "labelAt": 0.42
             },
             {
               "id": "l2",
               "from": "res",
               "to": "cap",
               "kind": "access",
-              "label": "RC Rate"
+              "label": "RC Rate",
+              "labelAt": 0.8
             },
             {
               "id": "l3",
               "from": "cap",
               "to": "tc",
               "kind": "plain",
-              "label": "TC = R × C"
+              "label": "TC = R × C",
+              "labelAt": 0.46
             }
           ]
         },
@@ -2416,7 +2424,7 @@
             "packets": [
               {
                 "on": "l1",
-                "at": 0.4,
+                "at": 0.5,
                 "label": "Charge",
                 "toward": "res"
               }
@@ -2448,7 +2456,7 @@
             "packets": [
               {
                 "on": "l3",
-                "at": 0.75,
+                "at": 0.38,
                 "label": "5 TC",
                 "toward": "tc"
               }
@@ -2583,7 +2591,7 @@
             {
               "id": "bias",
               "type": "battery",
-              "x": 56,
+              "x": 54,
               "y": 120,
               "label": "Bias Supply"
             },
@@ -2597,22 +2605,22 @@
             {
               "id": "pn",
               "type": "diode",
-              "x": 266,
-              "y": 60,
+              "x": 300,
+              "y": 46,
               "label": "PN Diode (Fwd)"
             },
             {
               "id": "zen",
               "type": "diode",
-              "x": 266,
-              "y": 120,
+              "x": 300,
+              "y": 118,
               "label": "Zener (Rev BVR)"
             },
             {
               "id": "led",
               "type": "diode",
-              "x": 266,
-              "y": 180,
+              "x": 300,
+              "y": 204,
               "label": "LED (Photons)"
             }
           ],
@@ -2643,7 +2651,8 @@
               "from": "rl",
               "to": "led",
               "kind": "access",
-              "label": "Light"
+              "label": "Light",
+              "labelAt": 0.62
             }
           ]
         },
@@ -2674,7 +2683,7 @@
             "packets": [
               {
                 "on": "l2",
-                "at": 0.6,
+                "at": 0.45,
                 "label": "Fwd Bias",
                 "toward": "pn"
               }
@@ -2823,22 +2832,22 @@
             {
               "id": "eb",
               "type": "battery",
-              "x": 56,
-              "y": 120,
+              "x": 60,
+              "y": 156,
               "label": "EB Fwd (VEE)"
             },
             {
               "id": "bjt",
-              "type": "atom",
-              "x": 162,
-              "y": 120,
+              "type": "transistor",
+              "x": 166,
+              "y": 118,
               "label": "BJT (Q: E-B-C)"
             },
             {
               "id": "cb",
               "type": "shield",
-              "x": 162,
-              "y": 46,
+              "x": 166,
+              "y": 44,
               "label": "CB Rev (VCC)"
             },
             {
@@ -3699,29 +3708,29 @@
             {
               "id": "exc",
               "type": "battery",
-              "x": 58,
-              "y": 120,
+              "x": 60,
+              "y": 172,
               "label": "DC Exciter"
             },
             {
               "id": "br",
               "type": "resistor",
-              "x": 150,
-              "y": 120,
+              "x": 154,
+              "y": 58,
               "label": "Brushes/Rings"
             },
             {
               "id": "rot",
               "type": "generator",
-              "x": 244,
-              "y": 120,
+              "x": 248,
+              "y": 172,
               "label": "Rotor Field"
             },
             {
               "id": "stat",
               "type": "inductor",
               "x": 340,
-              "y": 120,
+              "y": 58,
               "label": "Stator Output"
             }
           ],
@@ -3731,21 +3740,24 @@
               "from": "exc",
               "to": "br",
               "kind": "cable",
-              "label": "Field DC"
+              "label": "Field DC",
+              "labelAt": 0.3
             },
             {
               "id": "l2",
               "from": "br",
               "to": "rot",
               "kind": "access",
-              "label": "Excite"
+              "label": "Excite",
+              "labelAt": 0.84
             },
             {
               "id": "l3",
               "from": "rot",
               "to": "stat",
               "kind": "plain",
-              "label": "Induction"
+              "label": "Induction",
+              "labelAt": 0.36
             }
           ]
         },
@@ -3928,14 +3940,14 @@
             {
               "id": "ups",
               "type": "battery",
-              "x": 262,
+              "x": 252,
               "y": 120,
               "label": "UPS+Inv"
             },
             {
               "id": "load",
               "type": "radio",
-              "x": 354,
+              "x": 340,
               "y": 120,
               "label": "Critical Load"
             }
@@ -4169,7 +4181,7 @@
             },
             {
               "id": "rect",
-              "type": "chip",
+              "type": "diode",
               "x": 152,
               "y": 120,
               "label": "Half-Wave"
@@ -4183,7 +4195,7 @@
             },
             {
               "id": "reg",
-              "type": "shield",
+              "type": "diode",
               "x": 342,
               "y": 120,
               "label": "Regulator"
@@ -4879,7 +4891,8 @@
               "from": "rd",
               "to": "q1",
               "kind": "access",
-              "label": "IB"
+              "label": "IB",
+              "labelAt": 0.34
             },
             {
               "id": "l_rb_q1",
@@ -5125,8 +5138,8 @@
             {
               "id": "calc",
               "type": "calc",
-              "x": 280,
-              "y": 55,
+              "x": 290,
+              "y": 46,
               "label": "A = ΔOut/ΔIn"
             },
             {
@@ -5139,8 +5152,8 @@
             {
               "id": "qual",
               "type": "meter",
-              "x": 280,
-              "y": 185,
+              "x": 290,
+              "y": 194,
               "label": "Fidelity/Eff."
             }
           ],
@@ -5171,14 +5184,16 @@
               "from": "amp",
               "to": "calc",
               "kind": "plain",
-              "label": "Ratio"
+              "label": "Ratio",
+              "labelAt": 0.35
             },
             {
               "id": "l_qual",
               "from": "out",
               "to": "qual",
               "kind": "plain",
-              "label": "Check"
+              "label": "Check",
+              "labelAt": 0.68
             }
           ]
         },
@@ -5250,20 +5265,20 @@
           "stem": "Which three conditions can cause amplitude distortion by pushing a transistor toward cutoff or saturation?",
           "answers": [
             {
-              "text": "Low frequency, small load resistor, or high airflow",
+              "text": "Low operating frequency, a small load resistor, or heavy airflow",
               "why": "Airflow and low frequency are not the three bias/signal causes of amplitude distortion."
             },
             {
-              "text": "Too large an input signal, excessive forward bias, or insufficient forward bias",
+              "text": "Oversized input signal, too much forward bias, or too little bias",
               "why": "Any of these three conditions drives the transistor at or near cutoff or saturation, distorting amplitude proportionality.",
               "correct": true
             },
             {
-              "text": "High fidelity, high efficiency, or plain unitless gain",
+              "text": "High output fidelity, strong power efficiency, or plain unitless gain",
               "why": "Those are performance characteristics rather than fault causes of distortion."
             },
             {
-              "text": "Single VCC supply, parallel RB, or series RL",
+              "text": "A single VCC source, a parallel bias resistor, or a series load",
               "why": "Standard voltage-divider biasing components establish normal operation when properly sized."
             }
           ],
@@ -5361,14 +5376,14 @@
               "id": "in_sig",
               "type": "wave",
               "x": 55,
-              "y": 115,
+              "y": 138,
               "label": "Input Wave"
             },
             {
               "id": "classes",
               "type": "stack",
               "x": 135,
-              "y": 45,
+              "y": 30,
               "w": 130,
               "label": "Operating Classes",
               "layers": [
@@ -5394,14 +5409,14 @@
               "id": "scope",
               "type": "scope",
               "x": 340,
-              "y": 75,
+              "y": 66,
               "label": "Output Wave"
             },
             {
               "id": "over",
               "type": "alert",
               "x": 340,
-              "y": 175,
+              "y": 194,
               "label": "Overdriven"
             }
           ],
@@ -5425,7 +5440,8 @@
               "from": "in_sig",
               "to": "over",
               "kind": "plain",
-              "label": "Too Big"
+              "label": "Too Big",
+              "labelAt": 0.55
             }
           ]
         },
@@ -5635,7 +5651,7 @@
             },
             {
               "id": "emit_gnd",
-              "type": "bolt",
+              "type": "ground",
               "x": 185,
               "y": 195,
               "label": "Emitter (Common)"
@@ -5650,8 +5666,8 @@
             {
               "id": "col_out",
               "type": "scope",
-              "x": 340,
-              "y": 135,
+              "x": 324,
+              "y": 118,
               "label": "Collector Out (-)"
             }
           ],
@@ -5668,7 +5684,8 @@
               "from": "ce_q1",
               "to": "emit_gnd",
               "kind": "plain",
-              "label": "Steady DC"
+              "label": "Steady DC",
+              "labelAt": 0.68
             },
             {
               "id": "l_r3",
@@ -5775,7 +5792,7 @@
         },
         {
           "type": "tap",
-          "stem": "Tap the terminal held at a steady DC level that serves as the common element in this Common Emitter circuit.",
+          "stem": "Tap the transistor terminal held at a steady DC potential that serves as the shared AC reference for both input and output signals.",
           "answers": [
             {
               "text": "Base In (+)",
@@ -5853,49 +5870,49 @@
               "id": "cb_in",
               "type": "wave",
               "x": 55,
-              "y": 65,
+              "y": 52,
               "label": "Emitter In"
             },
             {
               "id": "cb_q",
-              "type": "chip",
+              "type": "amplifier",
               "x": 175,
-              "y": 65,
+              "y": 52,
               "label": "CB (Av>1)"
             },
             {
               "id": "c1",
               "type": "ground",
-              "x": 175,
-              "y": 125,
+              "x": 244,
+              "y": 126,
               "label": "C1 AC Gnd"
             },
             {
               "id": "cb_out",
               "type": "antenna",
               "x": 330,
-              "y": 65,
+              "y": 52,
               "label": "UHF/VHF Out"
             },
             {
               "id": "cc_in",
               "type": "wave",
               "x": 55,
-              "y": 185,
+              "y": 192,
               "label": "Base In"
             },
             {
               "id": "cc_q",
-              "type": "chip",
+              "type": "amplifier",
               "x": 175,
-              "y": 185,
+              "y": 192,
               "label": "CC (Ai>1)"
             },
             {
               "id": "cc_out",
               "type": "meter",
               "x": 330,
-              "y": 185,
+              "y": 192,
               "label": "Emitter Out"
             }
           ],
@@ -5912,7 +5929,8 @@
               "from": "cb_q",
               "to": "c1",
               "kind": "plain",
-              "label": "Base"
+              "label": "Base",
+              "labelAt": 0.58
             },
             {
               "id": "l_cb_out",
@@ -5948,7 +5966,7 @@
             "packets": [
               {
                 "on": "l_c1",
-                "at": 0.5,
+                "at": 0.62,
                 "label": "AC Shunt",
                 "toward": "c1"
               }
@@ -6107,43 +6125,43 @@
             {
               "id": "s1",
               "type": "amplifier",
-              "x": 58,
-              "y": 52,
+              "x": 62,
+              "y": 46,
               "label": "Stage 1 (10x)"
             },
             {
               "id": "c_rc",
               "type": "capacitor",
-              "x": 134,
-              "y": 108,
+              "x": 131,
+              "y": 140,
               "label": "RC (Audio)"
             },
             {
               "id": "s2",
               "type": "amplifier",
-              "x": 204,
-              "y": 52,
+              "x": 200,
+              "y": 46,
               "label": "Stage 2 (10x)"
             },
             {
               "id": "c_xfmr",
               "type": "transformer",
-              "x": 274,
-              "y": 108,
+              "x": 269,
+              "y": 140,
               "label": "Xfmr (RF)"
             },
             {
               "id": "s3",
               "type": "amplifier",
-              "x": 346,
-              "y": 52,
+              "x": 338,
+              "y": 46,
               "label": "Stage 3 (10x)"
             },
             {
               "id": "tot",
               "type": "calc",
-              "x": 204,
-              "y": 186,
+              "x": 338,
+              "y": 192,
               "label": "Total = 1000x"
             }
           ],
@@ -6153,7 +6171,8 @@
               "from": "s1",
               "to": "c_rc",
               "kind": "access",
-              "label": "10µV"
+              "label": "10µV",
+              "labelAt": 0.7
             },
             {
               "id": "l2",
@@ -6167,7 +6186,8 @@
               "from": "s2",
               "to": "c_xfmr",
               "kind": "trunk",
-              "label": "100µV"
+              "label": "100µV",
+              "labelAt": 0.7
             },
             {
               "id": "l4",
@@ -6181,7 +6201,8 @@
               "from": "s3",
               "to": "tot",
               "kind": "plain",
-              "label": "1mVpp"
+              "label": "1mVpp",
+              "labelAt": 0.5
             }
           ]
         },
@@ -6195,7 +6216,7 @@
             "packets": [
               {
                 "on": "l1",
-                "at": 0.5,
+                "at": 0.65,
                 "label": "10µVpp",
                 "toward": "c_rc"
               }
@@ -6214,13 +6235,13 @@
             "packets": [
               {
                 "on": "l3",
-                "at": 0.5,
+                "at": 0.65,
                 "label": "100µVpp",
                 "toward": "c_xfmr"
               },
               {
                 "on": "l_tot",
-                "at": 0.6,
+                "at": 0.58,
                 "label": "1mVpp",
                 "toward": "tot"
               }
@@ -6237,13 +6258,13 @@
             "packets": [
               {
                 "on": "l2",
-                "at": 0.55,
+                "at": 0.35,
                 "label": "Audio",
                 "toward": "s2"
               },
               {
                 "on": "l4",
-                "at": 0.55,
+                "at": 0.35,
                 "label": "RF Iso.",
                 "toward": "s3"
               }
@@ -6490,20 +6511,20 @@
           "stem": "How does a finned heat sink lower the junction operating temperature of a high-current transistor?",
           "answers": [
             {
-              "text": "By increasing forward bias across the emitter-base junction",
+              "text": "It increases emitter-base forward bias whenever junction heat rises",
               "why": "Heat sinks cool physically and do not alter electrical bias."
             },
             {
-              "text": "By disconnecting collector current whenever heat rises",
+              "text": "It disconnects collector current automatically whenever heat builds",
               "why": "Heat sinks allow the transistor to keep operating at higher current safely."
             },
             {
-              "text": "By making direct contact with the metal case to conduct heat to a large surface area and into air",
+              "text": "It contacts the metal case and conducts heat across wide fins to air",
               "correct": true,
               "why": "Heat flows from the junction to the metal case, directly into the finned heat sink, and out to surrounding air."
             },
             {
-              "text": "By blocking airflow across the transistor enclosure",
+              "text": "It seals off airflow around the enclosure to trap ambient cooling",
               "why": "Fins are shaped to transfer heat rapidly into moving surrounding air."
             }
           ],
@@ -6634,7 +6655,7 @@
             },
             {
               "id": "mos",
-              "type": "breaker",
+              "type": "transistor",
               "x": 330,
               "y": 170,
               "label": "2x MOSFET (AC)"
@@ -6848,14 +6869,14 @@
             {
               "id": "fdd",
               "type": "inductor",
-              "x": 168,
+              "x": 158,
               "y": 54,
               "label": "FDD"
             },
             {
               "id": "amp",
               "type": "amplifier",
-              "x": 278,
+              "x": 276,
               "y": 54,
               "label": "Amplifier"
             },
@@ -6869,8 +6890,8 @@
             {
               "id": "fb",
               "type": "resistor",
-              "x": 210,
-              "y": 184,
+              "x": 214,
+              "y": 190,
               "label": "Regen Feedback"
             }
           ],
@@ -6901,14 +6922,16 @@
               "from": "amp",
               "to": "fb",
               "kind": "access",
-              "label": "Sample"
+              "label": "Sample",
+              "labelAt": 0.48
             },
             {
               "id": "l_fb2",
               "from": "fb",
               "to": "fdd",
               "kind": "access",
-              "label": "Boost"
+              "label": "Boost",
+              "labelAt": 0.24
             }
           ]
         },
@@ -6972,7 +6995,7 @@
             "packets": [
               {
                 "on": "l_fb2",
-                "at": 0.55,
+                "at": 0.66,
                 "label": "Feedback",
                 "toward": "fdd"
               }
@@ -7339,35 +7362,35 @@
               "id": "ctrl",
               "type": "meter",
               "x": 56,
-              "y": 66,
+              "y": 56,
               "label": "Control V"
             },
             {
               "id": "tank",
               "type": "diode",
               "x": 176,
-              "y": 66,
+              "y": 56,
               "label": "Tank+Varactor"
             },
             {
               "id": "rf",
               "type": "wave",
               "x": 334,
-              "y": 66,
+              "y": 56,
               "label": "VCO / FM Out"
             },
             {
               "id": "pll",
               "type": "chip",
               "x": 256,
-              "y": 178,
+              "y": 188,
               "label": "PLL Compare"
             },
             {
               "id": "cmd",
               "type": "calc",
               "x": 82,
-              "y": 178,
+              "y": 188,
               "label": "CPU Freq Cmd"
             }
           ],
@@ -7391,7 +7414,8 @@
               "from": "rf",
               "to": "pll",
               "kind": "access",
-              "label": "Actual f"
+              "label": "Actual f",
+              "labelAt": 0.72
             },
             {
               "id": "l_cmd",
@@ -7405,7 +7429,8 @@
               "from": "pll",
               "to": "tank",
               "kind": "access",
-              "label": "Error V"
+              "label": "Error V",
+              "labelAt": 0.52
             }
           ]
         },
@@ -7458,7 +7483,7 @@
             "packets": [
               {
                 "on": "l_err",
-                "at": 0.55,
+                "at": 0.32,
                 "label": "Error V",
                 "toward": "tank"
               }
@@ -7577,29 +7602,29 @@
             {
               "id": "cs",
               "type": "atom",
-              "x": 74,
+              "x": 70,
               "y": 64,
               "label": "Cesium 9.19 GHz"
             },
             {
               "id": "rb",
               "type": "atom",
-              "x": 204,
+              "x": 210,
               "y": 64,
               "label": "Rubidium 6.83 GHz"
             },
             {
               "id": "qtz",
               "type": "crystal",
-              "x": 332,
+              "x": 338,
               "y": 64,
               "label": "Quartz Clock"
             },
             {
               "id": "net",
               "type": "radio",
-              "x": 204,
-              "y": 184,
+              "x": 210,
+              "y": 194,
               "label": "2-Way Digital Net"
             }
           ],
@@ -7623,14 +7648,16 @@
               "from": "qtz",
               "to": "net",
               "kind": "access",
-              "label": "Sync"
+              "label": "Sync",
+              "labelAt": 0.72
             },
             {
               "id": "l_rn",
               "from": "rb",
               "to": "net",
               "kind": "plain",
-              "label": "GMT Ref"
+              "label": "GMT Ref",
+              "labelAt": 0.36
             }
           ]
         },
@@ -7647,7 +7674,7 @@
             "packets": [
               {
                 "on": "l_cr",
-                "at": 0.5,
+                "at": 0.48,
                 "label": "Calibrate",
                 "toward": "rb"
               }
@@ -7662,7 +7689,7 @@
             "packets": [
               {
                 "on": "l_cr",
-                "at": 0.75,
+                "at": 0.68,
                 "label": "200 ns/24h",
                 "toward": "rb"
               }
@@ -7681,7 +7708,7 @@
             "packets": [
               {
                 "on": "l_rn",
-                "at": 0.55,
+                "at": 0.74,
                 "label": "Atomic Sync",
                 "toward": "net"
               }
@@ -7836,7 +7863,7 @@
             },
             {
               "id": "bi",
-              "type": "chip",
+              "type": "gate",
               "x": 186,
               "y": 196,
               "label": "Bistable (2)"
@@ -7844,7 +7871,7 @@
             {
               "id": "out",
               "type": "scope",
-              "x": 334,
+              "x": 330,
               "y": 124,
               "label": "Square/Rect Out"
             }
@@ -7862,7 +7889,8 @@
               "from": "trig",
               "to": "bi",
               "kind": "access",
-              "label": "2:1"
+              "label": "2:1",
+              "labelAt": 0.3
             },
             {
               "id": "l_ao",
@@ -8193,20 +8221,20 @@
           "stem": "Why must a series RC sweep generator limit capacitor charging to no more than one-tenth of one time constant?",
           "answers": [
             {
-              "text": "To prevent the quartz crystal holder from overheating",
+              "text": "To keep the quartz crystal holder from overheating during long pulses",
               "why": "RC sweep generators do not use a quartz crystal holder."
             },
             {
-              "text": "To stay on the most linear portion of the Universal Time Constant curve",
+              "text": "To keep the ramp on the straightest, most linear rise of the charge curve",
               "why": "The first 10% (0.1 TC) of the first time constant is the most linear part of the RC charge curve, ensuring a linear sawtooth rise.",
               "correct": true
             },
             {
-              "text": "To divide the incoming trigger frequency by two",
+              "text": "To divide the incoming trigger pulse rate in half for binary counters",
               "why": "Frequency division by two is performed by a bistable multivibrator, not an RC sawtooth limit."
             },
             {
-              "text": "To suppress frequencies outside 300 Hz to 3.5 kHz",
+              "text": "To filter out audio frequencies outside the 300 Hz to 3.5 kHz passband",
               "why": "300 Hz to 3.5 kHz is the radio voice passband, unrelated to RC sawtooth linearity."
             }
           ],
@@ -8299,20 +8327,20 @@
             {
               "id": "hi",
               "type": "battery",
-              "x": 64,
+              "x": 66,
               "y": 64,
               "label": "+5V (High / 1)"
             },
             {
               "id": "lo",
               "type": "battery",
-              "x": 64,
+              "x": 66,
               "y": 174,
               "label": "0V (Low / 0)"
             },
             {
               "id": "gate",
-              "type": "transistor",
+              "type": "gate",
               "x": 204,
               "y": 118,
               "label": "Logic Gate"
@@ -8359,13 +8387,13 @@
             "packets": [
               {
                 "on": "l1",
-                "at": 0.3,
+                "at": 0.52,
                 "label": "1 (+5V)",
                 "toward": "gate"
               },
               {
                 "on": "l2",
-                "at": 0.3,
+                "at": 0.52,
                 "label": "0 (0V)",
                 "toward": "gate"
               }
@@ -8578,15 +8606,15 @@
             },
             {
               "id": "inh",
-              "type": "chip",
+              "type": "gate",
               "x": 224,
               "y": 68,
               "label": "Inhibited (In 0)"
             },
             {
               "id": "neg",
-              "type": "chip",
-              "x": 334,
+              "type": "gate",
+              "x": 330,
               "y": 158,
               "label": "Negated (Out 0)"
             }
@@ -8604,7 +8632,8 @@
               "from": "inh",
               "to": "neg",
               "kind": "trunk",
-              "label": "Eval"
+              "label": "Eval",
+              "labelAt": 0.66
             }
           ]
         },
@@ -8725,7 +8754,7 @@
               "page": 120
             }
           ],
-          "hint": "Find the chip labeled for an output-side negation indicator.",
+          "hint": "Find the gate symbol labeled for an output-side negation indicator.",
           "takeaway": "Output negation circle = Negated Gate (produces Low when satisfied).",
           "see": "picture:0"
         }
@@ -8789,14 +8818,14 @@
             },
             {
               "id": "andg",
-              "type": "transistor",
+              "type": "gate",
               "x": 204,
               "y": 68,
               "label": "AND Gate"
             },
             {
               "id": "nandg",
-              "type": "transistor",
+              "type": "gate",
               "x": 204,
               "y": 172,
               "label": "NAND Gate"
@@ -8923,24 +8952,24 @@
       },
       "questions": [
         {
-          "stem": "On an Inhibited NAND gate with a negation bubble on input A, none on B, and one on the output, which input pair produces Low (0)?",
+          "stem": "A transmitter safety interlock feeds three status sensors (cabinet closed, coolant OK, dummy load attached) into a 3-input AND gate. If the cabinet door opens (drops to 0) while the other two sensors stay at 1, what happens to the gate output and how would a 3-input NAND gate respond instead?",
           "answers": [
             {
-              "text": "A = 0 and B = 1",
-              "why": "Low satisfies negated input A and High satisfies input B; with both satisfied, NAND outputs Low (0).",
+              "text": "The AND gate drops to 0, while a NAND gate outputs 1",
+              "why": "An AND gate needs all inputs High to output 1, so any Low input drives it to 0; a NAND gate is the exact inverse and outputs 1.",
               "correct": true
             },
             {
-              "text": "A = 1 and B = 1",
-              "why": "A = 1 fails to satisfy negated input A, so the output stays High (1)."
+              "text": "The AND gate stays at 1, while a NAND gate outputs 0",
+              "why": "That only happens when all three inputs remain satisfied at logic 1."
             },
             {
-              "text": "A = 0 and B = 0",
-              "why": "B = 0 fails to satisfy unnegated input B, so the output stays High (1)."
+              "text": "Both the AND gate and the NAND gate drop to output 0",
+              "why": "NAND always produces the exact opposite output of a standard AND gate."
             },
             {
-              "text": "A = 1 and B = 0",
-              "why": "Neither input is satisfied here, leaving the output High (1)."
+              "text": "Both the AND gate and the NAND gate remain at output 1",
+              "why": "A single Low input prevents a standard AND gate from staying High."
             }
           ],
           "cites": [
@@ -8953,8 +8982,8 @@
               "page": 122
             }
           ],
-          "hint": "Check what satisfies each input first, then apply the output bubble.",
-          "takeaway": "All AND/NAND inputs must be satisfied to trigger the desired output.",
+          "hint": "Remember that AND requires every input to be satisfied, and NAND always outputs the exact opposite.",
+          "takeaway": "Any Low input drops a standard AND gate to 0 and keeps a NAND gate at 1.",
           "see": "picture:0"
         },
         {
@@ -8979,7 +9008,7 @@
             },
             {
               "text": "AND Gate",
-              "why": "This is the standard AND logic chip rather than the inverted output meter.",
+              "why": "This is the standard AND logic gate rather than the inverted output meter.",
               "at": "andg"
             }
           ],
@@ -9049,14 +9078,14 @@
             },
             {
               "id": "org",
-              "type": "transistor",
+              "type": "gate",
               "x": 204,
               "y": 68,
               "label": "OR Gate"
             },
             {
               "id": "norg",
-              "type": "transistor",
+              "type": "gate",
               "x": 204,
               "y": 172,
               "label": "NOR Gate"
@@ -9180,24 +9209,24 @@
       },
       "questions": [
         {
-          "stem": "When does a standard NOR gate produce a logic level High (1) output?",
+          "stem": "An equipment rack wires three over-temp fault sensors (0 = normal, 1 = fault) into a 3-input NOR gate driving an active-High OK lamp. When sensor 2 faults to 1 while sensors 1 and 3 stay at 0, what does the NOR gate output, and what would a standard OR gate output?",
           "answers": [
             {
-              "text": "Whenever at least one input is High (1)",
-              "why": "Any High input satisfies the NOR gate and drives its output to Low (0)."
+              "text": "The NOR gate rises to 1, while a standard OR gate outputs 0",
+              "why": "That reverses both gates: any High input satisfies OR (output 1) and forces NOR low (output 0)."
             },
             {
-              "text": "Whenever all inputs are High (1)",
-              "why": "All inputs High satisfies the NOR gate and produces a Low (0) output."
+              "text": "Both the NOR gate and the standard OR gate output logic 1",
+              "why": "NOR always produces the inverted output of a standard OR gate."
             },
             {
-              "text": "Only when all inputs are Low (0)",
-              "why": "A NOR gate outputs Low when any input is High, so it outputs High only when no inputs are satisfied.",
+              "text": "The NOR gate drops to 0, while a standard OR gate outputs 1",
+              "why": "One High fault input satisfies an OR function, driving a standard OR gate to 1 and its negated NOR counterpart to 0.",
               "correct": true
             },
             {
-              "text": "Whenever the inputs are at opposite levels",
-              "why": "Opposite levels include a High input, which forces a NOR gate output to Low (0)."
+              "text": "Both the NOR gate and the standard OR gate stay at logic 0",
+              "why": "A single High input drives a standard OR gate High rather than Low."
             }
           ],
           "cites": [
@@ -9206,8 +9235,8 @@
               "page": 122
             }
           ],
-          "hint": "Remember that NOR is the exact inverse of OR.",
-          "takeaway": "NOR outputs High (1) only when all inputs are Low (0).",
+          "hint": "One High input satisfies an OR function—then apply the NOR output negation circle.",
+          "takeaway": "Any High input drives OR to 1 and NOR to 0; only all-Low inputs let NOR output 1.",
           "see": "picture:0"
         },
         {
@@ -9242,7 +9271,7 @@
               "page": 122
             }
           ],
-          "hint": "Select the negated OR chip on the lower path.",
+          "hint": "Select the negated OR gate on the lower path.",
           "takeaway": "NOR outputs Low (0) whenever any input is High.",
           "see": "picture:0"
         }
@@ -9547,7 +9576,7 @@
             },
             {
               "id": "buf",
-              "type": "shield",
+              "type": "amplifier",
               "x": 204,
               "y": 68,
               "label": "Buffer"
@@ -9562,14 +9591,14 @@
             {
               "id": "outB",
               "type": "meter",
-              "x": 342,
+              "x": 336,
               "y": 68,
               "label": "Out: 1 (Same)"
             },
             {
               "id": "outI",
               "type": "meter",
-              "x": 342,
+              "x": 336,
               "y": 172,
               "label": "Out: 0 (180°)"
             }
@@ -9704,7 +9733,7 @@
               "at": "src"
             },
             {
-              "text": "Buffer",
+              "text": "Buffer stage",
               "why": "A buffer preserves the logic state without inverting it.",
               "at": "buf"
             },
@@ -9804,21 +9833,21 @@
             },
             {
               "id": "gb",
-              "type": "transistor",
+              "type": "gate",
               "x": 162,
               "y": 150,
               "label": "Gate B"
             },
             {
               "id": "ge",
-              "type": "transistor",
+              "type": "gate",
               "x": 256,
               "y": 150,
               "label": "Gate E"
             },
             {
               "id": "gg",
-              "type": "alert",
+              "type": "gate",
               "x": 344,
               "y": 150,
               "label": "Main Gate G"
@@ -9966,7 +9995,7 @@
               "page": 128
             }
           ],
-          "hint": "Look at the rightmost alert icon in the cascaded chain.",
+          "hint": "Look at the rightmost gate icon in the cascaded chain.",
           "takeaway": "In a fan-in cascade, each gate output drives the next gate input to the final stage.",
           "see": "picture:0"
         }

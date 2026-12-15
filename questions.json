@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "version": "sha256:a5df5d35a72caf1bc37072036380546fd8b2eeb3e06e92c5939c4081d5eb0bdc",
+  "version": "sha256:2547da8b64e5e724d92f3e39e79b76bc29fd034769bc3a06e572eb59127c9108",
   "approval": "Authorized testing subset and novice revision; publication separate",
   "blocks": [
     {
@@ -66,8 +66,8 @@
           "title": "Digital Circuits and Applications"
         }
       ],
-      "questionCount": 250,
-      "standardCount": 128,
+      "questionCount": 267,
+      "standardCount": 145,
       "hardCount": 62,
       "examCount": 60,
       "examFormOrder": [

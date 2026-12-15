@@ -2,7 +2,7 @@
 
 Device-local practice, Scholar lessons, Glossary, Flashcards, Spaced Repetition (SRS) Drill, and timed Exams for Radio Frequency (RF) Transmission Operations.
 
-- **Live site:** https://kessel.pages.dev/
+- **Live site:** https://kesseler.pages.dev/
 - **Runtime:** Zero-dependency static ES modules + Node 22 build/lint/test pipeline.
 - **Privacy:** All progress, scores, flags, SRS intervals, and exam history stay in local browser storage (`kessel:*`).
 

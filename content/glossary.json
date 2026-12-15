@@ -196,8 +196,7 @@
         "B1-H-U1-Q004",
         "B1-H-U1-Q005",
         "B1-H-U1-Q012",
-        "B1-X-U1-Q008",
-        "B1-R-U1-Q001"
+        "B1-X-U1-Q008"
       ]
     },
     {
@@ -278,7 +277,11 @@
         "cfetp"
       ],
       "sourceId": "B1-U1-Q003",
-      "questionIds": []
+      "questionIds": [
+        "B1-U1-Q013",
+        "B1-U1-Q014",
+        "B1-H-U1-Q007"
+      ]
     },
     {
       "id": "rf-transmission-operations",
@@ -364,8 +367,7 @@
       ],
       "sourceId": "B1-U1-Q021",
       "questionIds": [
-        "B1-U1-Q021",
-        "B1-R-U1-Q002"
+        "B1-U1-Q021"
       ]
     },
     {
@@ -421,7 +423,9 @@
       ],
       "sourceId": "B1-U2-Q002",
       "questionIds": [
-        "B1-R-U2-Q001"
+        "B1-U2-Q002",
+        "B1-U2-Q012",
+        "B1-H-U2-Q002"
       ]
     },
     {
@@ -647,8 +651,7 @@
       "sourceId": "B1-U2-Q014",
       "questionIds": [
         "B1-U2-Q014",
-        "B1-H-U2-Q004",
-        "B1-R-U2-Q002"
+        "B1-H-U2-Q004"
       ]
     },
     {
@@ -974,8 +977,7 @@
       "sourceId": "B1-U3-Q021",
       "questionIds": [
         "B1-U3-Q021",
-        "B1-H-U3-Q012",
-        "B1-R-U3-Q001"
+        "B1-H-U3-Q012"
       ]
     },
     {
@@ -1074,8 +1076,7 @@
         "B1-H-U3-Q008",
         "B1-H-U3-Q009",
         "B1-X-U3-Q005",
-        "B1-X-U3-Q010",
-        "B1-R-U3-Q002"
+        "B1-X-U3-Q010"
       ]
     },
     {
@@ -1481,8 +1482,7 @@
       "sourceId": "B1-U4-Q023",
       "questionIds": [
         "B1-U4-Q023",
-        "B1-U4-Q024",
-        "B1-R-U4-Q001"
+        "B1-U4-Q024"
       ]
     },
     {
@@ -1544,8 +1544,7 @@
         "B1-H-U4-Q010",
         "B1-H-U4-Q012",
         "B1-X-U4-Q005",
-        "B1-X-U4-Q010",
-        "B1-R-U4-Q002"
+        "B1-X-U4-Q010"
       ]
     },
     {
@@ -1816,8 +1815,7 @@
       ],
       "sourceId": "B1-U5-Q014",
       "questionIds": [
-        "B1-U5-Q014",
-        "B1-R-U5-Q001"
+        "B1-U5-Q014"
       ]
     },
     {
@@ -1936,8 +1934,7 @@
         "B1-H-U5-Q007",
         "B1-H-U5-Q009",
         "B1-X-U5-Q004",
-        "B1-X-U5-Q009",
-        "B1-R-U5-Q002"
+        "B1-X-U5-Q009"
       ]
     },
     {
@@ -2322,8 +2319,7 @@
         "B1-U6-Q017",
         "B1-U6-Q018",
         "B1-U6-Q019",
-        "B1-X-U6-Q004",
-        "B1-R-U6-Q001"
+        "B1-X-U6-Q004"
       ]
     },
     {
@@ -2440,8 +2436,7 @@
       "sourceId": "B1-U6-Q025",
       "questionIds": [
         "B1-U6-Q025",
-        "B1-H-U6-Q008",
-        "B1-R-U6-Q002"
+        "B1-H-U6-Q008"
       ]
     },
     {
@@ -2519,7 +2514,12 @@
         {
           "doc": "B2-TEXT",
           "page": 7,
-          "text": "Lamps provide visual indication of current; voltmeters, ammeters (requiring the circuit to be broken), and ohmmeters combine in multimeters; terminal strips attach wires to isolated or shorted screw terminals."
+          "text": "A lamp is a load device that provides a visual indicator of current flowing in a circuit by producing light; voltmeters, ammeters (inserted by breaking the circuit), and ohmmeters measure voltage, current, and resistance."
+        },
+        {
+          "doc": "B2-TEXT",
+          "page": 9,
+          "text": "Terminal strips are threaded bolts or screws molded to an assembly for wire attachment, either isolated from one another or linked together with a shorting bar."
         }
       ],
       "unit": 1,
@@ -2530,7 +2530,9 @@
       ],
       "sourceId": "B2-U1-Q003",
       "questionIds": [
-        "B2-U1-Q003"
+        "B2-U1-Q003",
+        "B2-U1-Q041",
+        "B2-U1-Q042"
       ]
     },
     {
@@ -2702,7 +2704,8 @@
       "sourceId": "B2-U1-Q011",
       "questionIds": [
         "B2-U1-Q011",
-        "B2-X-U1-Q004"
+        "B2-X-U1-Q004",
+        "B2-U1-Q043"
       ]
     },
     {
@@ -2902,7 +2905,7 @@
       "sourceId": "B2-H-U1-Q006",
       "questionIds": [
         "B2-H-U1-Q006",
-        "B2-R-U1-Q002"
+        "B2-H-U1-Q005"
       ]
     },
     {
@@ -2961,7 +2964,9 @@
         "B2-U1-Q023",
         "B2-U1-Q024",
         "B2-U1-Q025",
-        "B2-X-U1-Q007"
+        "B2-X-U1-Q007",
+        "B2-U1-Q044",
+        "B2-U1-Q045"
       ]
     },
     {
@@ -3022,7 +3027,9 @@
         "B2-U1-Q028",
         "B2-U1-Q029",
         "B2-U1-Q030",
-        "B2-X-U1-Q017"
+        "B2-X-U1-Q017",
+        "B2-U1-Q046",
+        "B2-U1-Q047"
       ]
     },
     {
@@ -3039,7 +3046,12 @@
         {
           "doc": "B2-TEXT",
           "page": 38,
-          "text": "Turns ratio sets step-up or step-down voltage and inverse current while conserving power; audio transformers match impedances for maximum power transfer, and three-phase transformers provide 120-degree-spaced outputs."
+          "text": "The transformer turns ratio determines step-up or step-down secondary voltage and inverse current while conserving power between primary and secondary windings."
+        },
+        {
+          "doc": "B2-TEXT",
+          "page": 40,
+          "text": "Audio transformers match high-impedance amplifiers to low-impedance speakers for maximum power transfer, and three-phase transformers provide three equal-amplitude voltages 120 degrees out of phase in delta or wye."
         }
       ],
       "unit": 1,
@@ -3055,7 +3067,7 @@
         "B2-H-U1-Q011",
         "B2-H-U1-Q012",
         "B2-X-U1-Q008",
-        "B2-R-U1-Q003"
+        "B2-U1-Q048"
       ]
     },
     {
@@ -3147,8 +3159,8 @@
         "B2-H-U1-Q015",
         "B2-X-U1-Q010",
         "B2-X-U1-Q018",
-        "B2-R-U1-Q001",
-        "B2-R-U1-Q004"
+        "B2-U1-Q049",
+        "B2-U1-Q050"
       ]
     },
     {
@@ -3211,7 +3223,8 @@
         "B2-U1-Q037",
         "B2-U1-Q038",
         "B2-H-U1-Q017",
-        "B2-X-U1-Q020"
+        "B2-X-U1-Q020",
+        "B2-U1-Q051"
       ]
     },
     {
@@ -3240,7 +3253,8 @@
       "questionIds": [
         "B2-U1-Q039",
         "B2-U1-Q040",
-        "B2-H-U1-Q018"
+        "B2-H-U1-Q018",
+        "B2-U1-Q052"
       ]
     },
     {
@@ -3298,8 +3312,7 @@
       "questionIds": [
         "B2-U2-Q002",
         "B2-U2-Q003",
-        "B2-X-U2-Q007",
-        "B2-R-U2-Q001"
+        "B2-X-U2-Q007"
       ]
     },
     {
@@ -3424,7 +3437,8 @@
       "sourceId": "B2-U2-Q012",
       "questionIds": [
         "B2-U2-Q012",
-        "B2-U2-Q013"
+        "B2-U2-Q013",
+        "B2-U2-Q025"
       ]
     },
     {
@@ -3482,7 +3496,8 @@
       "questionIds": [
         "B2-U2-Q015",
         "B2-H-U2-Q004",
-        "B2-X-U2-Q008"
+        "B2-X-U2-Q008",
+        "B2-U2-Q025"
       ]
     },
     {
@@ -3543,7 +3558,8 @@
         "B2-U2-Q017",
         "B2-U2-Q018",
         "B2-H-U2-Q005",
-        "B2-X-U2-Q009"
+        "B2-X-U2-Q009",
+        "B2-U2-Q026"
       ]
     },
     {
@@ -3600,7 +3616,7 @@
       "questionIds": [
         "B2-U2-Q020",
         "B2-X-U2-Q010",
-        "B2-R-U2-Q002"
+        "B2-U2-Q026"
       ]
     },
     {
@@ -3992,7 +4008,8 @@
       "questionIds": [
         "B2-U3-Q018",
         "B2-H-U3-Q005",
-        "B2-X-U3-Q004"
+        "B2-X-U3-Q004",
+        "B2-U3-Q026"
       ]
     },
     {
@@ -4081,8 +4098,7 @@
         "B2-U3-Q021",
         "B2-U3-Q022",
         "B2-H-U3-Q008",
-        "B2-X-U3-Q005",
-        "B2-R-U3-Q001"
+        "B2-X-U3-Q005"
       ]
     },
     {
@@ -4135,7 +4151,8 @@
       ],
       "sourceId": "B2-X-U3-Q011",
       "questionIds": [
-        "B2-X-U3-Q011"
+        "B2-X-U3-Q011",
+        "B2-U3-Q025"
       ]
     },
     {
@@ -4194,7 +4211,7 @@
       "questionIds": [
         "B2-H-U3-Q012",
         "B2-X-U3-Q006",
-        "B2-R-U3-Q002"
+        "B2-U3-Q026"
       ]
     },
     {
@@ -4289,7 +4306,8 @@
         "B2-U4-Q007",
         "B2-U4-Q008",
         "B2-H-U4-Q001",
-        "B2-X-U4-Q002"
+        "B2-X-U4-Q002",
+        "B2-U4-Q021"
       ]
     },
     {
@@ -4439,7 +4457,8 @@
         "B2-U4-Q015",
         "B2-U4-Q016",
         "B2-H-U4-Q005",
-        "B2-X-U4-Q007"
+        "B2-X-U4-Q007",
+        "B2-U4-Q021"
       ]
     },
     {
@@ -4469,8 +4488,7 @@
       "questionIds": [
         "B2-U4-Q017",
         "B2-H-U4-Q007",
-        "B2-X-U4-Q005",
-        "B2-R-U4-Q001"
+        "B2-X-U4-Q005"
       ]
     },
     {
@@ -4558,8 +4576,7 @@
       "sourceId": "B2-U4-Q020",
       "questionIds": [
         "B2-U4-Q020",
-        "B2-H-U4-Q010",
-        "B2-R-U4-Q002"
+        "B2-H-U4-Q010"
       ]
     },
     {
@@ -4767,8 +4784,7 @@
       "sourceId": "B2-U5-Q012",
       "questionIds": [
         "B2-U5-Q012",
-        "B2-H-U5-Q008",
-        "B2-R-U5-Q001"
+        "B2-H-U5-Q008"
       ]
     },
     {
@@ -4798,8 +4814,7 @@
         "B2-U5-Q013",
         "B2-U5-Q014",
         "B2-H-U5-Q003",
-        "B2-H-U5-Q009",
-        "B2-R-U5-Q001"
+        "B2-H-U5-Q009"
       ]
     },
     {
@@ -4854,8 +4869,7 @@
       "sourceId": "B2-U5-Q016",
       "questionIds": [
         "B2-U5-Q016",
-        "B2-H-U5-Q004",
-        "B2-R-U5-Q002"
+        "B2-H-U5-Q004"
       ]
     },
     {
@@ -5109,12 +5123,6 @@
     "B1-X-U3-Q008": "notation-multiply-divide",
     "B1-X-U3-Q009": "large-metric-prefixes",
     "B1-X-U3-Q010": "metric-prefix-conversion",
-    "B1-R-U1-Q001": "cfetp",
-    "B1-R-U1-Q002": "preventive-maintenance",
-    "B1-R-U2-Q001": "ppe",
-    "B1-R-U2-Q002": "non-ionizing-radiation",
-    "B1-R-U3-Q001": "metric-prefixes",
-    "B1-R-U3-Q002": "metric-prefix-conversion",
     "B1-U4-Q001": "atomic-structure",
     "B1-U4-Q002": "ions-and-ionization",
     "B1-U4-Q003": "ions-and-ionization",
@@ -5163,8 +5171,6 @@
     "B1-X-U4-Q008": "inductance",
     "B1-X-U4-Q009": "electrical-power",
     "B1-X-U4-Q010": "kirchhoffs-laws",
-    "B1-R-U4-Q001": "circuit-requirements-and-loads",
-    "B1-R-U4-Q002": "kirchhoffs-laws",
     "B1-U5-Q001": "battery-voltage-source",
     "B1-U5-Q002": "direct-current-dc",
     "B1-U5-Q003": "battery-voltage-source",
@@ -5213,8 +5219,6 @@
     "B1-X-U5-Q008": "dc-power-and-riep-chart",
     "B1-X-U5-Q009": "series-parameter-changes",
     "B1-X-U5-Q010": "parallel-power-calculations",
-    "B1-R-U5-Q001": "radio-dc-power-supplies",
-    "B1-R-U5-Q002": "series-parameter-changes",
     "B1-U6-Q001": "alternating-current-and-generators",
     "B1-U6-Q002": "alternating-current-and-generators",
     "B1-U6-Q003": "ac-versus-dc",
@@ -5263,7 +5267,272 @@
     "B1-X-U6-Q008": "frequency-period-and-phase",
     "B1-X-U6-Q009": "phase-relationships",
     "B1-X-U6-Q010": "capacitive-reactance-xc",
-    "B1-R-U6-Q001": "frequency-spectrum-classifications",
-    "B1-R-U6-Q002": "impedance-and-ac-parameters"
+    "B2-U1-Q001": "schematic-symbols-and-wires",
+    "B2-U1-Q002": "schematic-symbols-and-wires",
+    "B2-U1-Q003": "meters-lamps-and-terminals",
+    "B2-U1-Q004": "switches-pole-and-throw",
+    "B2-U1-Q005": "switches-pole-and-throw",
+    "B2-U1-Q006": "spst-spdt-dpdt-switches",
+    "B2-U1-Q007": "fuses-and-circuit-breakers",
+    "B2-U1-Q008": "fuses-and-circuit-breakers",
+    "B2-U1-Q009": "dc-batteries-and-ac-generators",
+    "B2-U1-Q010": "dc-batteries-and-ac-generators",
+    "B2-U1-Q011": "electrical-ground-types",
+    "B2-U1-Q012": "resistor-factors-and-types",
+    "B2-U1-Q013": "resistor-factors-and-types",
+    "B2-U1-Q014": "resistor-factors-and-types",
+    "B2-U1-Q015": "rheostats-and-potentiometers",
+    "B2-U1-Q016": "voltage-divider-networks",
+    "B2-U1-Q017": "voltage-divider-networks",
+    "B2-U1-Q018": "voltage-divider-networks",
+    "B2-U1-Q019": "inductors-and-magnetic-fields",
+    "B2-U1-Q020": "inductors-and-magnetic-fields",
+    "B2-U1-Q021": "inductors-and-magnetic-fields",
+    "B2-U1-Q022": "inductive-reactance-ac",
+    "B2-U1-Q023": "electromechanical-relays",
+    "B2-U1-Q024": "electromechanical-relays",
+    "B2-U1-Q025": "electromechanical-relays",
+    "B2-U1-Q026": "solenoid-and-holding-relays",
+    "B2-U1-Q027": "transformers-and-mutual-induction",
+    "B2-U1-Q028": "transformers-and-mutual-induction",
+    "B2-U1-Q029": "transformers-and-mutual-induction",
+    "B2-U1-Q030": "transformers-and-mutual-induction",
+    "B2-U1-Q031": "capacitors-and-dielectrics",
+    "B2-U1-Q032": "capacitors-and-dielectrics",
+    "B2-U1-Q033": "capacitors-and-dielectrics",
+    "B2-U1-Q034": "pn-junction-diodes",
+    "B2-U1-Q035": "zener-and-led-diodes",
+    "B2-U1-Q036": "zener-and-led-diodes",
+    "B2-U1-Q037": "bipolar-junction-transistors",
+    "B2-U1-Q038": "bipolar-junction-transistors",
+    "B2-U1-Q039": "integrated-circuits-and-scales",
+    "B2-U1-Q040": "integrated-circuits-and-scales",
+    "B2-U1-Q041": "meters-lamps-and-terminals",
+    "B2-U1-Q042": "meters-lamps-and-terminals",
+    "B2-U1-Q043": "electrical-ground-types",
+    "B2-U1-Q044": "electromechanical-relays",
+    "B2-U1-Q045": "electromechanical-relays",
+    "B2-U1-Q046": "transformers-and-mutual-induction",
+    "B2-U1-Q047": "transformers-and-mutual-induction",
+    "B2-U1-Q048": "turns-ratio-and-impedance-matching",
+    "B2-U1-Q049": "pn-junction-diodes",
+    "B2-U1-Q050": "pn-junction-diodes",
+    "B2-U1-Q051": "bipolar-junction-transistors",
+    "B2-U1-Q052": "integrated-circuits-and-scales",
+    "B2-H-U1-Q001": "voltage-divider-networks",
+    "B2-H-U1-Q002": "voltage-divider-networks",
+    "B2-H-U1-Q003": "variable-voltage-dividers",
+    "B2-H-U1-Q004": "inductance-physical-factors",
+    "B2-H-U1-Q005": "inductive-reactance-ac",
+    "B2-H-U1-Q006": "self-induction-and-cemf",
+    "B2-H-U1-Q007": "solenoid-and-holding-relays",
+    "B2-H-U1-Q008": "overload-relay-protection",
+    "B2-H-U1-Q009": "turns-ratio-and-impedance-matching",
+    "B2-H-U1-Q010": "turns-ratio-and-impedance-matching",
+    "B2-H-U1-Q011": "turns-ratio-and-impedance-matching",
+    "B2-H-U1-Q012": "turns-ratio-and-impedance-matching",
+    "B2-H-U1-Q013": "capacitors-and-dielectrics",
+    "B2-H-U1-Q014": "rc-time-constant-operation",
+    "B2-H-U1-Q015": "pn-junction-diodes",
+    "B2-H-U1-Q016": "zener-and-led-diodes",
+    "B2-H-U1-Q017": "bipolar-junction-transistors",
+    "B2-H-U1-Q018": "integrated-circuits-and-scales",
+    "B2-X-U1-Q001": "schematic-symbols-and-wires",
+    "B2-X-U1-Q002": "spst-spdt-dpdt-switches",
+    "B2-X-U1-Q003": "fuses-and-circuit-breakers",
+    "B2-X-U1-Q004": "electrical-ground-types",
+    "B2-X-U1-Q005": "resistor-factors-and-types",
+    "B2-X-U1-Q006": "inductive-reactance-ac",
+    "B2-X-U1-Q007": "electromechanical-relays",
+    "B2-X-U1-Q008": "turns-ratio-and-impedance-matching",
+    "B2-X-U1-Q009": "rc-time-constant-operation",
+    "B2-X-U1-Q010": "pn-junction-diodes",
+    "B2-X-U1-Q011": "schematic-symbols-and-wires",
+    "B2-X-U1-Q012": "spst-spdt-dpdt-switches",
+    "B2-X-U1-Q013": "dc-batteries-and-ac-generators",
+    "B2-X-U1-Q014": "rheostats-and-potentiometers",
+    "B2-X-U1-Q015": "inductors-and-magnetic-fields",
+    "B2-X-U1-Q016": "solenoid-and-holding-relays",
+    "B2-X-U1-Q017": "transformers-and-mutual-induction",
+    "B2-X-U1-Q018": "pn-junction-diodes",
+    "B2-X-U1-Q019": "zener-and-led-diodes",
+    "B2-X-U1-Q020": "bipolar-junction-transistors",
+    "B2-U2-Q001": "electrical-power-systems",
+    "B2-U2-Q002": "battery-cells-and-schematics",
+    "B2-U2-Q003": "battery-cells-and-schematics",
+    "B2-U2-Q004": "primary-battery-cells",
+    "B2-U2-Q005": "primary-battery-cells",
+    "B2-U2-Q006": "primary-battery-cells",
+    "B2-U2-Q007": "secondary-battery-cells",
+    "B2-U2-Q008": "secondary-battery-cells",
+    "B2-U2-Q009": "secondary-battery-cells",
+    "B2-U2-Q010": "ac-generator-phases",
+    "B2-U2-Q011": "ac-generator-phases",
+    "B2-U2-Q012": "alternator-assemblies",
+    "B2-U2-Q013": "alternator-assemblies",
+    "B2-U2-Q014": "rotating-armature-and-field",
+    "B2-U2-Q015": "alternator-parameters",
+    "B2-U2-Q016": "automatic-transfer-switch",
+    "B2-U2-Q017": "uninterruptible-power-supply",
+    "B2-U2-Q018": "uninterruptible-power-supply",
+    "B2-U2-Q019": "dc-power-supply-stages",
+    "B2-U2-Q020": "half-wave-rectifier",
+    "B2-U2-Q021": "full-wave-bridge-rectifier",
+    "B2-U2-Q022": "ripple-and-capacitor-filters",
+    "B2-U2-Q023": "rc-and-lc-filters",
+    "B2-U2-Q024": "shunt-voltage-regulator",
+    "B2-U2-Q025": "alternator-assemblies",
+    "B2-U2-Q026": "half-wave-rectifier",
+    "B2-H-U2-Q001": "secondary-battery-cells",
+    "B2-H-U2-Q002": "primary-battery-cells",
+    "B2-H-U2-Q003": "rotating-armature-and-field",
+    "B2-H-U2-Q004": "alternator-parameters",
+    "B2-H-U2-Q005": "uninterruptible-power-supply",
+    "B2-H-U2-Q006": "automatic-transfer-switch",
+    "B2-H-U2-Q007": "ripple-and-capacitor-filters",
+    "B2-H-U2-Q008": "full-wave-bridge-rectifier",
+    "B2-H-U2-Q009": "ripple-and-capacitor-filters",
+    "B2-H-U2-Q010": "rc-and-lc-filters",
+    "B2-H-U2-Q011": "shunt-voltage-regulator",
+    "B2-H-U2-Q012": "shunt-voltage-regulator",
+    "B2-X-U2-Q001": "secondary-battery-cells",
+    "B2-X-U2-Q002": "rotating-armature-and-field",
+    "B2-X-U2-Q003": "automatic-transfer-switch",
+    "B2-X-U2-Q004": "full-wave-bridge-rectifier",
+    "B2-X-U2-Q005": "rc-and-lc-filters",
+    "B2-X-U2-Q006": "shunt-voltage-regulator",
+    "B2-X-U2-Q007": "battery-cells-and-schematics",
+    "B2-X-U2-Q008": "ac-generator-phases",
+    "B2-X-U2-Q009": "uninterruptible-power-supply",
+    "B2-X-U2-Q010": "half-wave-rectifier",
+    "B2-X-U2-Q011": "ripple-and-capacitor-filters",
+    "B2-X-U2-Q012": "shunt-voltage-regulator",
+    "B2-U3-Q001": "transistor-bias-operating-conditions",
+    "B2-U3-Q002": "transistor-bias-operating-conditions",
+    "B2-U3-Q003": "transistor-bias-operating-conditions",
+    "B2-U3-Q004": "transistor-bias-operating-conditions",
+    "B2-U3-Q005": "voltage-divider-biasing",
+    "B2-U3-Q006": "voltage-divider-biasing",
+    "B2-U3-Q007": "voltage-divider-biasing",
+    "B2-U3-Q008": "amplifier-gain",
+    "B2-U3-Q009": "fidelity-efficiency-distortion",
+    "B2-U3-Q010": "fidelity-efficiency-distortion",
+    "B2-U3-Q011": "amplifier-classes-of-operation",
+    "B2-U3-Q012": "amplifier-classes-of-operation",
+    "B2-U3-Q013": "amplifier-classes-of-operation",
+    "B2-U3-Q014": "amplifier-classes-of-operation",
+    "B2-U3-Q015": "overdriven-amplifier",
+    "B2-U3-Q016": "amplifier-configurations",
+    "B2-U3-Q017": "common-emitter-amplifier",
+    "B2-U3-Q018": "common-base-amplifier",
+    "B2-U3-Q019": "common-collector-amplifier",
+    "B2-U3-Q020": "cascade-amplifier",
+    "B2-U3-Q021": "amplifier-coupling-types",
+    "B2-U3-Q022": "amplifier-coupling-types",
+    "B2-U3-Q023": "temperature-stabilization",
+    "B2-U3-Q024": "field-effect-transistor",
+    "B2-U3-Q025": "heat-sinks-and-cooling-fans",
+    "B2-U3-Q026": "common-base-amplifier",
+    "B2-H-U3-Q001": "voltage-divider-biasing",
+    "B2-H-U3-Q002": "amplifier-gain",
+    "B2-H-U3-Q003": "overdriven-amplifier",
+    "B2-H-U3-Q004": "common-emitter-amplifier",
+    "B2-H-U3-Q005": "common-base-amplifier",
+    "B2-H-U3-Q006": "common-collector-amplifier",
+    "B2-H-U3-Q007": "cascade-amplifier",
+    "B2-H-U3-Q008": "amplifier-coupling-types",
+    "B2-H-U3-Q009": "temperature-stabilization",
+    "B2-H-U3-Q010": "field-effect-transistor",
+    "B2-H-U3-Q011": "field-effect-transistor",
+    "B2-H-U3-Q012": "solid-state-relay",
+    "B2-X-U3-Q001": "transistor-bias-operating-conditions",
+    "B2-X-U3-Q002": "amplifier-gain",
+    "B2-X-U3-Q003": "amplifier-classes-of-operation",
+    "B2-X-U3-Q004": "common-base-amplifier",
+    "B2-X-U3-Q005": "amplifier-coupling-types",
+    "B2-X-U3-Q006": "solid-state-relay",
+    "B2-X-U3-Q007": "voltage-divider-biasing",
+    "B2-X-U3-Q008": "fidelity-efficiency-distortion",
+    "B2-X-U3-Q009": "amplifier-classes-of-operation",
+    "B2-X-U3-Q010": "common-collector-amplifier",
+    "B2-X-U3-Q011": "heat-sinks-and-cooling-fans",
+    "B2-X-U3-Q012": "field-effect-transistor",
+    "B2-U4-Q001": "oscillator-fundamentals",
+    "B2-U4-Q002": "oscillator-fundamentals",
+    "B2-U4-Q003": "oscillator-fundamentals",
+    "B2-U4-Q004": "oscillator-requirements",
+    "B2-U4-Q005": "oscillator-requirements",
+    "B2-U4-Q006": "crystal-oscillator",
+    "B2-U4-Q007": "crystal-oscillator",
+    "B2-U4-Q008": "crystal-oscillator",
+    "B2-U4-Q009": "voltage-controlled-oscillator",
+    "B2-U4-Q010": "voltage-controlled-oscillator",
+    "B2-U4-Q011": "voltage-controlled-oscillator",
+    "B2-U4-Q012": "phase-lock-loop",
+    "B2-U4-Q013": "audio-frequency-generator",
+    "B2-U4-Q014": "timing-sources-and-standards",
+    "B2-U4-Q015": "atomic-oscillators",
+    "B2-U4-Q016": "atomic-oscillators",
+    "B2-U4-Q017": "astable-multivibrator",
+    "B2-U4-Q018": "monostable-multivibrator",
+    "B2-U4-Q019": "bistable-multivibrator",
+    "B2-U4-Q020": "sweep-generator",
+    "B2-U4-Q021": "crystal-oscillator",
+    "B2-H-U4-Q001": "crystal-oscillator",
+    "B2-H-U4-Q002": "voltage-controlled-oscillator",
+    "B2-H-U4-Q003": "timing-sources-and-standards",
+    "B2-H-U4-Q004": "timing-sources-and-standards",
+    "B2-H-U4-Q005": "atomic-oscillators",
+    "B2-H-U4-Q006": "audio-frequency-generator",
+    "B2-H-U4-Q007": "astable-multivibrator",
+    "B2-H-U4-Q008": "bistable-multivibrator",
+    "B2-H-U4-Q009": "monostable-multivibrator",
+    "B2-H-U4-Q010": "sweep-generator",
+    "B2-X-U4-Q001": "oscillator-requirements",
+    "B2-X-U4-Q002": "crystal-oscillator",
+    "B2-X-U4-Q003": "audio-frequency-generator",
+    "B2-X-U4-Q004": "monostable-multivibrator",
+    "B2-X-U4-Q005": "astable-multivibrator",
+    "B2-X-U4-Q006": "phase-lock-loop",
+    "B2-X-U4-Q007": "atomic-oscillators",
+    "B2-X-U4-Q008": "bistable-multivibrator",
+    "B2-U5-Q001": "digital-logic-levels",
+    "B2-U5-Q002": "logic-gate-fundamentals",
+    "B2-U5-Q003": "logic-gate-fundamentals",
+    "B2-U5-Q004": "digital-logic-levels",
+    "B2-U5-Q005": "truth-tables",
+    "B2-U5-Q006": "truth-tables",
+    "B2-U5-Q007": "negation-indicators",
+    "B2-U5-Q008": "negation-indicators",
+    "B2-U5-Q009": "and-gate",
+    "B2-U5-Q010": "nand-gate",
+    "B2-U5-Q011": "nand-gate",
+    "B2-U5-Q012": "or-gate",
+    "B2-U5-Q013": "nor-gate",
+    "B2-U5-Q014": "nor-gate",
+    "B2-U5-Q015": "xor-gate",
+    "B2-U5-Q016": "xnor-gate",
+    "B2-U5-Q017": "digital-buffer",
+    "B2-U5-Q018": "logic-inverter",
+    "B2-U5-Q019": "digital-waveform-analysis",
+    "B2-U5-Q020": "cascaded-logic-applications",
+    "B2-H-U5-Q001": "truth-tables",
+    "B2-H-U5-Q002": "nand-gate",
+    "B2-H-U5-Q003": "nor-gate",
+    "B2-H-U5-Q004": "xor-gate",
+    "B2-H-U5-Q005": "digital-buffer",
+    "B2-H-U5-Q006": "digital-waveform-analysis",
+    "B2-H-U5-Q007": "digital-waveform-analysis",
+    "B2-H-U5-Q008": "digital-waveform-analysis",
+    "B2-H-U5-Q009": "digital-waveform-analysis",
+    "B2-H-U5-Q010": "cascaded-logic-applications",
+    "B2-X-U5-Q001": "digital-logic-levels",
+    "B2-X-U5-Q002": "negation-indicators",
+    "B2-X-U5-Q003": "nand-gate",
+    "B2-X-U5-Q004": "digital-waveform-analysis",
+    "B2-X-U5-Q005": "truth-tables",
+    "B2-X-U5-Q006": "xor-gate",
+    "B2-X-U5-Q007": "digital-buffer",
+    "B2-X-U5-Q008": "cascaded-logic-applications"
   }
 }

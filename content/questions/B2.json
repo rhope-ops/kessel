@@ -685,12 +685,17 @@
       "units": [
         1
       ],
-      "stem": "What does it mean when a material has a negative temperature coefficient of resistance?",
+      "stem": "How does a fixed resistor differ from a variable resistor in resistance stability and adjustment?",
       "keywords": [
         {
-          "text": "negative temperature coefficient",
+          "text": "fixed resistor",
+          "start": 11,
+          "end": 25
+        },
+        {
+          "text": "variable resistor",
           "start": 40,
-          "end": 72
+          "end": 57
         }
       ],
       "difficulty": "Easy",
@@ -699,28 +704,28 @@
       "answers": [
         {
           "id": "B2-U1-Q013-A1",
-          "text": "Its resistance decreases as its operating temperature increases",
-          "rationale": "A negative temperature coefficient means resistance and temperature change in opposite directions."
+          "text": "Fixed resistors hold virtually constant resistance; variable ones adjust while powered",
+          "rationale": "Fixed resistors maintain a virtually unchanging value (shifting only slightly with temperature, time, or voltage), while variable resistors use a sliding contact arm to adjust resistance or voltage without turning off power."
         },
         {
           "id": "B2-U1-Q013-A2",
-          "text": "Its resistance increases as its operating temperature increases",
-          "rationale": "Resistance increasing with temperature defines a positive temperature coefficient."
+          "text": "Fixed resistors change value by rotating a shaft; variable ones stay permanently set",
+          "rationale": "That reverses the two types: variable resistors adjust via a rotating shaft and sliding contact, while fixed resistors remain set."
         },
         {
           "id": "B2-U1-Q013-A3",
-          "text": "Its resistance remains completely constant at every temperature",
-          "rationale": "A temperature coefficient specifically describes how resistance changes with temperature."
+          "text": "Fixed resistors require a sliding wiper contact; variable ones require turning power off",
+          "rationale": "Sliding wiper contacts belong to variable resistors, which can be adjusted safely while equipment remains powered on."
         },
         {
           "id": "B2-U1-Q013-A4",
-          "text": "Its voltage polarity reverses whenever ambient temperature drops",
-          "rationale": "Temperature coefficient affects resistance magnitude, not voltage polarity."
+          "text": "Fixed resistors operate in AC circuits; variable ones operate in DC voltage circuits",
+          "rationale": "Both fixed and variable resistors operate in either AC or DC circuits depending on circuit design."
         }
       ],
       "correctAnswerId": "B2-U1-Q013-A1",
       "spec": 3,
-      "reviewCue": "Negative temperature coefficient: higher temperature causes lower resistance."
+      "reviewCue": "Fixed resistors hold virtually constant resistance (slight temp/time/voltage drift); variable resistors adjust via a sliding contact with power on."
     },
     {
       "id": "B2-U1-Q014",
@@ -752,7 +757,7 @@
         },
         {
           "id": "B2-U1-Q014-A2",
-          "text": "Remove or turn off circuit power before moving the taps",
+          "text": "Remove or turn off circuit power before making adjustments",
           "rationale": "Because tapped resistors are installed in live circuits, power must be removed before moving taps or leads."
         },
         {
@@ -795,12 +800,12 @@
       "answers": [
         {
           "id": "B2-U1-Q015-A1",
-          "text": "A rheostat varies voltage with three terminals while a potentiometer only opens circuits",
+          "text": "A rheostat varies voltage across three terminals while a potentiometer opens circuits",
           "rationale": "A potentiometer has three terminals to vary voltage, whereas a rheostat adjusts current and resistance."
         },
         {
           "id": "B2-U1-Q015-A2",
-          "text": "A rheostat operates only on AC while a potentiometer operates only on DC",
+          "text": "A rheostat operates in high-frequency AC paths while a potentiometer serves DC paths",
           "rationale": "Both variable resistors can function in DC or AC circuits; they differ in how they control current versus voltage."
         },
         {
@@ -2059,6 +2064,622 @@
       "reviewCue": "SSI <=100, MSI 100-3k, LSI 3k-100k, VLSI 100k-1M, ULSI >1M components."
     },
     {
+      "id": "B2-U1-Q041",
+      "block": 2,
+      "units": [
+        1
+      ],
+      "stem": "What circuit role does a lamp perform when wired into an electronic schematic?",
+      "keywords": [
+        {
+          "text": "lamp",
+          "start": 25,
+          "end": 29
+        },
+        {
+          "text": "electronic schematic",
+          "start": 57,
+          "end": 77
+        }
+      ],
+      "difficulty": "Easy",
+      "sourceGroup": "text",
+      "requiresDiagram": false,
+      "answers": [
+        {
+          "id": "B2-U1-Q041-A1",
+          "text": "It acts as a load device that produces light to show current flow",
+          "rationale": "A lamp is a load device that produces light to give technicians a visual indicator of current flowing in a circuit."
+        },
+        {
+          "id": "B2-U1-Q041-A2",
+          "text": "It acts as a protective fuse that melts open during surge faults",
+          "rationale": "Melting open on excess current describes a fuse, not an indicating lamp."
+        },
+        {
+          "id": "B2-U1-Q041-A3",
+          "text": "It acts as a reference ground that returns voltage to zero volts",
+          "rationale": "Providing a zero-potential reference and return path is the role of ground, not a lamp."
+        },
+        {
+          "id": "B2-U1-Q041-A4",
+          "text": "It acts as a control switch that transfers current between paths",
+          "rationale": "Transferring current between paths is the function of a switch or relay, not a lamp."
+        }
+      ],
+      "correctAnswerId": "B2-U1-Q041-A1",
+      "spec": 3,
+      "reviewCue": "A lamp is a load device producing light as a visual indicator of current flow."
+    },
+    {
+      "id": "B2-U1-Q042",
+      "block": 2,
+      "units": [
+        1
+      ],
+      "stem": "How are individual screw or bolt contacts arranged on a terminal strip assembly?",
+      "keywords": [
+        {
+          "text": "screw or bolt contacts",
+          "start": 19,
+          "end": 41
+        },
+        {
+          "text": "terminal strip",
+          "start": 56,
+          "end": 70
+        }
+      ],
+      "difficulty": "Easy",
+      "sourceGroup": "text",
+      "requiresDiagram": false,
+      "answers": [
+        {
+          "id": "B2-U1-Q042-A1",
+          "text": "They are wired through an internal electromagnet that trips during overloads",
+          "rationale": "Tripping via an internal electromagnet describes a circuit breaker rather than a terminal strip."
+        },
+        {
+          "id": "B2-U1-Q042-A2",
+          "text": "They are either electrically isolated or linked together with a shorting bar",
+          "rationale": "Terminal strips are threaded bolts or screws molded to an assembly, either separated (isolated) or connected together using a shorting bar."
+        },
+        {
+          "id": "B2-U1-Q042-A3",
+          "text": "They are joined by a rotating sliding wiper arm that varies output voltage",
+          "rationale": "A rotating sliding wiper arm describes a potentiometer or rheostat, not a terminal strip."
+        },
+        {
+          "id": "B2-U1-Q042-A4",
+          "text": "They are coupled across an insulated air gap by mutual magnetic flux lines",
+          "rationale": "Coupling circuits through magnetic flux lines describes a transformer, not a terminal strip."
+        }
+      ],
+      "correctAnswerId": "B2-U1-Q042-A2",
+      "spec": 3,
+      "reviewCue": "Terminal strips mount threaded bolts/screws either isolated from each other or joined by a shorting bar."
+    },
+    {
+      "id": "B2-U1-Q043",
+      "block": 2,
+      "units": [
+        1
+      ],
+      "stem": "What structure provides chassis ground in mobile or airborne equipment, and why must a landed aircraft be bonded to earth?",
+      "keywords": [
+        {
+          "text": "chassis ground",
+          "start": 24,
+          "end": 38
+        },
+        {
+          "text": "landed aircraft",
+          "start": 87,
+          "end": 102
+        },
+        {
+          "text": "bonded to earth",
+          "start": 106,
+          "end": 121
+        }
+      ],
+      "difficulty": "Medium",
+      "sourceGroup": "text",
+      "requiresDiagram": false,
+      "answers": [
+        {
+          "id": "B2-U1-Q043-A1",
+          "text": "The battery positive post serves as reference; earth bonding recharges depleted flight batteries",
+          "rationale": "Chassis ground uses the vehicle or aircraft frame rather than the positive battery post, and earth bonding dissipates charge rather than recharging batteries."
+        },
+        {
+          "id": "B2-U1-Q043-A2",
+          "text": "The antenna mast serves as the reference; earth bonding converts AC generator power into smooth DC",
+          "rationale": "Rectifiers and filters convert AC to DC, whereas earth bonding protects personnel by discharging built-up aircraft electrical energy."
+        },
+        {
+          "id": "B2-U1-Q043-A3",
+          "text": "The metal frame serves as the reference; earth bonding safely dissipates built-up electrical energy",
+          "rationale": "Vehicles and aircraft use their frame as a chassis ground, and upon landing the aircraft frame is connected to earth ground to safely dissipate tremendous electrical energy."
+        },
+        {
+          "id": "B2-U1-Q043-A4",
+          "text": "The breaker panel serves as the reference; earth bonding increases radio transmitter output power",
+          "rationale": "Earth bonding upon landing is a safety measure to dissipate electrical energy rather than a way to boost transmitter power."
+        }
+      ],
+      "correctAnswerId": "B2-U1-Q043-A3",
+      "spec": 3,
+      "reviewCue": "Vehicles/aircraft use their frame as chassis ground; landed aircraft connect to earth ground to dissipate electrical energy."
+    },
+    {
+      "id": "B2-U1-Q044",
+      "block": 2,
+      "units": [
+        1
+      ],
+      "stem": "Which five mechanical parts compose a basic relay, and how does the restraining mechanism behave when coil power is applied and removed?",
+      "keywords": [
+        {
+          "text": "five mechanical parts",
+          "start": 6,
+          "end": 27
+        },
+        {
+          "text": "basic relay",
+          "start": 38,
+          "end": 49
+        },
+        {
+          "text": "restraining mechanism",
+          "start": 68,
+          "end": 89
+        }
+      ],
+      "difficulty": "Medium",
+      "sourceGroup": "text",
+      "requiresDiagram": false,
+      "answers": [
+        {
+          "id": "B2-U1-Q044-A1",
+          "text": "Primary, secondary, iron core, slug, and frame; the spring stores AC flux and multiplies secondary voltage",
+          "rationale": "Tuning slugs and voltage multiplication belong to transformers rather than the five mechanical parts of an electromechanical relay."
+        },
+        {
+          "id": "B2-U1-Q044-A2",
+          "text": "Stator, rotor, brushes, rings, and shaft; the spring holds carbon blocks against copper rings during rotation",
+          "rationale": "Stator, rotor, slip rings, and brush springs are alternator construction assemblies rather than relay parts."
+        },
+        {
+          "id": "B2-U1-Q044-A3",
+          "text": "Anode, cathode, junction, casing, and leads; the spring blocks reverse current and regulates DC output levels",
+          "rationale": "Anode, cathode, and junction describe semiconductor diodes rather than mechanical relays."
+        },
+        {
+          "id": "B2-U1-Q044-A4",
+          "text": "Coil, core, armature, spring, and contacts; the spring resists pull-in and returns the armature when de-energized",
+          "rationale": "A basic relay has five parts (coil and core in the primary; armature, spring, and contacts in the secondary); the spring opposes armature motion when energized and restores it to normal position when de-energized."
+        }
+      ],
+      "correctAnswerId": "B2-U1-Q044-A4",
+      "spec": 3,
+      "reviewCue": "Relay 5 parts: coil, core, armature, spring, contacts. Spring opposes energized motion and returns armature when de-energized."
+    },
+    {
+      "id": "B2-U1-Q045",
+      "block": 2,
+      "units": [
+        1
+      ],
+      "stem": "What design trait allows a fast-acting (reed) relay to respond rapidly to changes in magnetic force?",
+      "keywords": [
+        {
+          "text": "fast-acting (reed) relay",
+          "start": 27,
+          "end": 51
+        },
+        {
+          "text": "magnetic force",
+          "start": 85,
+          "end": 99
+        }
+      ],
+      "difficulty": "Easy",
+      "sourceGroup": "text",
+      "requiresDiagram": false,
+      "answers": [
+        {
+          "id": "B2-U1-Q045-A1",
+          "text": "Its lever-mounted armature has very small mass and pivots through an arc",
+          "rationale": "Fast-acting (reed) relays employ a pivoted or flexibly mounted lever armature with very small mass so it moves rapidly in response to magnetic force changes."
+        },
+        {
+          "id": "B2-U1-Q045-A2",
+          "text": "Its heavy iron plunger slides deeply into a rugged hollow solenoid coil",
+          "rationale": "A heavy plunger drawn into a hollow coil describes a rugged high-current solenoid relay rather than a low-mass reed relay."
+        },
+        {
+          "id": "B2-U1-Q045-A3",
+          "text": "Its holding contact latches closed through an external manual pushbutton",
+          "rationale": "Latching through a holding contact describes a holding relay circuit, not reed relay speed."
+        },
+        {
+          "id": "B2-U1-Q045-A4",
+          "text": "Its thick bimetallic strip heats gradually until excess current trips it",
+          "rationale": "Thermal tripping describes an overload protector rather than a fast-acting reed relay."
+        }
+      ],
+      "correctAnswerId": "B2-U1-Q045-A1",
+      "spec": 3,
+      "reviewCue": "Fast-acting (reed) relays use a low-mass, lever-pivoted armature to respond quickly to magnetic field changes."
+    },
+    {
+      "id": "B2-U1-Q046",
+      "block": 2,
+      "units": [
+        1
+      ],
+      "stem": "How are power, audio frequency (AF), and radio frequency (RF) transformers classified by typical operating range?",
+      "keywords": [
+        {
+          "text": "power",
+          "start": 8,
+          "end": 13
+        },
+        {
+          "text": "audio frequency (AF)",
+          "start": 15,
+          "end": 35
+        },
+        {
+          "text": "radio frequency (RF) transformers",
+          "start": 41,
+          "end": 74
+        }
+      ],
+      "difficulty": "Medium",
+      "sourceGroup": "text",
+      "requiresDiagram": false,
+      "answers": [
+        {
+          "id": "B2-U1-Q046-A1",
+          "text": "Power: 15 Hz–20 kHz (12–24 VAC); AF: 20 kHz–300 MHz; RF: 300 MHz–3 THz",
+          "rationale": "15 Hz–20 kHz is the audio frequency range, not the power transformer range, and RF starts at 20 kHz."
+        },
+        {
+          "id": "B2-U1-Q046-A2",
+          "text": "Power: 50 Hz–1600 Hz (110–440 VAC); AF: 15 Hz–20 kHz; RF: 20 kHz–300 GHz",
+          "rationale": "Power transformers operate at 50–1600 Hz and 110–440 VAC, audio frequency transformers cover 15 Hz–20 kHz, and RF transformers span 20 kHz–300 GHz."
+        },
+        {
+          "id": "B2-U1-Q046-A3",
+          "text": "Power: 0 Hz–60 Hz (12–48 VDC); AF: 300 Hz–3 kHz; RF: 50 Hz–1600 Hz",
+          "rationale": "Standard transformers do not operate at 0 Hz DC, and 50–1600 Hz belongs to power transformers rather than RF."
+        },
+        {
+          "id": "B2-U1-Q046-A4",
+          "text": "Power: 20 kHz–300 GHz (110–440 VAC); AF: 50 Hz–1600 Hz; RF: 15 Hz–20 kHz",
+          "rationale": "That scrambles the three operating frequency bands across power, AF, and RF transformer classes."
+        }
+      ],
+      "correctAnswerId": "B2-U1-Q046-A2",
+      "spec": 3,
+      "reviewCue": "Transformers: Power 50–1600 Hz (110–440 VAC), AF 15 Hz–20 kHz, RF 20 kHz–300 GHz."
+    },
+    {
+      "id": "B2-U1-Q047",
+      "block": 2,
+      "units": [
+        1
+      ],
+      "stem": "How is a tuning slug constructed inside a variable RF transformer, and how does moving it adjust secondary output voltage?",
+      "keywords": [
+        {
+          "text": "tuning slug",
+          "start": 9,
+          "end": 20
+        },
+        {
+          "text": "variable RF transformer",
+          "start": 42,
+          "end": 65
+        },
+        {
+          "text": "secondary output voltage",
+          "start": 97,
+          "end": 121
+        }
+      ],
+      "difficulty": "Medium",
+      "sourceGroup": "text",
+      "requiresDiagram": false,
+      "answers": [
+        {
+          "id": "B2-U1-Q047-A1",
+          "text": "Laminated steel sheets bolted to a wiper arm alter the DC resistance of the secondary",
+          "rationale": "Laminated iron cores belong to AF/power transformers, and tuning slugs vary magnetic flux coupling rather than DC resistance."
+        },
+        {
+          "id": "B2-U1-Q047-A2",
+          "text": "Solid copper plates separated by mica sheets alter the electrostatic charge on the coils",
+          "rationale": "Conductive plates separated by mica describe a variable capacitor rather than a variable transformer slug."
+        },
+        {
+          "id": "B2-U1-Q047-A3",
+          "text": "Powdered-iron particles in a non-magnetic binder alter the flux lines cutting the secondary",
+          "rationale": "Variable RF transformers cast powdered-iron particles in a non-magnetic binder into a movable slug that changes the number of flux lines cutting the secondary winding."
+        },
+        {
+          "id": "B2-U1-Q047-A4",
+          "text": "Carbon-graphite blocks pressed by coil springs alter the rotational speed of the winding",
+          "rationale": "Carbon-graphite blocks and springs form alternator brush assemblies, not variable transformer tuning slugs."
+        }
+      ],
+      "correctAnswerId": "B2-U1-Q047-A3",
+      "spec": 3,
+      "reviewCue": "Variable RF transformer tuning slug: powdered iron + non-magnetic binder moved in/out to vary flux cutting secondary."
+    },
+    {
+      "id": "B2-U1-Q048",
+      "block": 2,
+      "units": [
+        1
+      ],
+      "stem": "How are the windings and output voltages organized inside a three-phase transformer used for high-power supplies?",
+      "keywords": [
+        {
+          "text": "windings",
+          "start": 12,
+          "end": 20
+        },
+        {
+          "text": "three-phase transformer",
+          "start": 60,
+          "end": 83
+        },
+        {
+          "text": "high-power supplies",
+          "start": 93,
+          "end": 112
+        }
+      ],
+      "difficulty": "Medium",
+      "sourceGroup": "text",
+      "requiresDiagram": false,
+      "answers": [
+        {
+          "id": "B2-U1-Q048-A1",
+          "text": "One shared tapped winding delivers three unequal DC outputs 90 degrees apart across an open air core",
+          "rationale": "A single tapped winding describes an autotransformer rather than a three-phase transformer, which delivers AC 120 degrees apart."
+        },
+        {
+          "id": "B2-U1-Q048-A2",
+          "text": "Two parallel windings deliver two equal-amplitude outputs 180 degrees apart using a single center tap",
+          "rationale": "Two outputs 180 degrees out of phase come from a single-phase center-tapped transformer, not a three-phase unit."
+        },
+        {
+          "id": "B2-U1-Q048-A3",
+          "text": "Six series-wired windings deliver a single rectified DC output 360 degrees apart in bridge configuration",
+          "rationale": "Three-phase transformers output three AC phases separated by 120 degrees rather than a rectified DC signal."
+        },
+        {
+          "id": "B2-U1-Q048-A4",
+          "text": "Three primary and three secondary windings deliver equal-amplitude outputs 120 degrees apart in delta or wye",
+          "rationale": "Three-phase transformers wind three primary and three secondary coils on one core, wired in delta or wye to deliver three equal voltages 120 degrees out of phase."
+        }
+      ],
+      "correctAnswerId": "B2-U1-Q048-A4",
+      "spec": 3,
+      "reviewCue": "Three-phase transformers have 3 primary and 3 secondary windings on one core: equal outputs 120° apart in delta or wye."
+    },
+    {
+      "id": "B2-U1-Q049",
+      "block": 2,
+      "units": [
+        1
+      ],
+      "stem": "Which schematic letters identify diodes without mixing styles in one circuit, and why is a series resistor wired with a diode?",
+      "keywords": [
+        {
+          "text": "schematic letters",
+          "start": 6,
+          "end": 23
+        },
+        {
+          "text": "diodes",
+          "start": 33,
+          "end": 39
+        },
+        {
+          "text": "series resistor",
+          "start": 91,
+          "end": 106
+        }
+      ],
+      "difficulty": "Easy",
+      "sourceGroup": "text",
+      "requiresDiagram": false,
+      "answers": [
+        {
+          "id": "B2-U1-Q049-A1",
+          "text": "CR (Crystal Rectifier) or D; the resistor limits circuit current and lowers voltage to safe levels",
+          "rationale": "Diodes are labeled CR or D consistently without mixing on a schematic, and a series current-limiting resistor (RL) protects the low-resistance diode from excess current and voltage."
+        },
+        {
+          "id": "B2-U1-Q049-A2",
+          "text": "K (Keyed Rectifier) or L; the resistor boosts reverse voltage so the junction enters breakdown",
+          "rationale": "K identifies relays and L identifies inductors, and a limiting resistor reduces rather than boosts stress on the diode."
+        },
+        {
+          "id": "B2-U1-Q049-A3",
+          "text": "Q (Quartz Diode) or T; the resistor converts steady DC into high-frequency AC across the bar",
+          "rationale": "Q identifies transistors and T identifies transformers, and resistors cannot convert DC into AC."
+        },
+        {
+          "id": "B2-U1-Q049-A4",
+          "text": "Y (Yield Element) or C; the resistor stores electrostatic charge to hold bias after shutdown",
+          "rationale": "Y identifies crystals and C identifies capacitors, and resistors dissipate power rather than storing electrostatic charge."
+        }
+      ],
+      "correctAnswerId": "B2-U1-Q049-A1",
+      "spec": 3,
+      "reviewCue": "Diodes use CR (Crystal Rectifier) or D (never mixed in one schematic); series RL limits current and voltage."
+    },
+    {
+      "id": "B2-U1-Q050",
+      "block": 2,
+      "units": [
+        1
+      ],
+      "stem": "What produces the tiny current flowing across a reverse-biased PN junction, and what occurs if reverse voltage becomes excessive?",
+      "keywords": [
+        {
+          "text": "tiny current",
+          "start": 18,
+          "end": 30
+        },
+        {
+          "text": "reverse-biased PN junction",
+          "start": 48,
+          "end": 74
+        },
+        {
+          "text": "excessive",
+          "start": 119,
+          "end": 128
+        }
+      ],
+      "difficulty": "Medium",
+      "sourceGroup": "text",
+      "requiresDiagram": false,
+      "answers": [
+        {
+          "id": "B2-U1-Q050-A1",
+          "text": "Internal doping ions neutralize the barrier width; excessive voltage creates steady zero-ohm regulated current",
+          "rationale": "Neutralizing barrier ions happens during forward bias, and excessive reverse voltage destroys an ordinary PN diode rather than regulating it."
+        },
+        {
+          "id": "B2-U1-Q050-A2",
+          "text": "External heat or light creates minority electron-hole pairs; excessive voltage triggers destructive avalanche current",
+          "rationale": "External heat or light generates electron-hole pairs that carry tiny reverse minority current, while excessive reverse bias breaks crystal structure and causes destructive avalanche current."
+        },
+        {
+          "id": "B2-U1-Q050-A3",
+          "text": "Mechanical crystal vibration drives majority carriers; excessive voltage reverses the anode and cathode polarity",
+          "rationale": "Mechanical vibration is the piezoelectric effect in quartz oscillators, not PN reverse leakage."
+        },
+        {
+          "id": "B2-U1-Q050-A4",
+          "text": "Magnetic core saturation induces counter-EMF pulses; excessive voltage stops minority flow until cooled down",
+          "rationale": "Magnetic saturation and CEMF occur in inductors, and raising reverse bias increases minority current rather than stopping it."
+        }
+      ],
+      "correctAnswerId": "B2-U1-Q050-A2",
+      "spec": 3,
+      "reviewCue": "Heat/light creates electron-hole pairs causing tiny reverse minority current; excessive reverse voltage causes destructive avalanche current."
+    },
+    {
+      "id": "B2-U1-Q051",
+      "block": 2,
+      "units": [
+        1
+      ],
+      "stem": "How are a BJT's three semiconductor layers sized, what three circuit roles can it fill, and how does the back-to-back diode analogy map to NPN versus PNP?",
+      "keywords": [
+        {
+          "text": "three semiconductor layers",
+          "start": 16,
+          "end": 42
+        },
+        {
+          "text": "three circuit roles",
+          "start": 55,
+          "end": 74
+        },
+        {
+          "text": "back-to-back diode analogy",
+          "start": 105,
+          "end": 131
+        }
+      ],
+      "difficulty": "Medium",
+      "sourceGroup": "text",
+      "requiresDiagram": false,
+      "answers": [
+        {
+          "id": "B2-U1-Q051-A1",
+          "text": "Large emitter, thick base, tiny collector; voltage source, fuse, or inductor; NPN is cathode-to-cathode and PNP is anode-to-anode",
+          "rationale": "That inverts the layer sizes, roles, and back-to-back diode polarity for both NPN and PNP transistors."
+        },
+        {
+          "id": "B2-U1-Q051-A2",
+          "text": "Equal emitter, base, and collector layers; transformer, relay, or capacitor; NPN is cathode-to-anode and PNP is anode-to-cathode",
+          "rationale": "BJT layers differ substantially in size (very thin base, medium emitter, large collector), and the junctions face back-to-back."
+        },
+        {
+          "id": "B2-U1-Q051-A3",
+          "text": "Medium emitter, thin base, large collector; variable resistor, switch, or amplifier; NPN is anode-to-anode and PNP is cathode-to-cathode",
+          "rationale": "A BJT has a medium emitter, very thin lightly doped base, and large collector; it serves as an electronic variable resistor, switch, or amplifier; NPN resembles anode-to-anode diodes and PNP resembles cathode-to-cathode diodes."
+        },
+        {
+          "id": "B2-U1-Q051-A4",
+          "text": "Thin emitter, large base, medium collector; rectifier, oscillator, or filter; NPN and PNP both place two diodes in series forward",
+          "rationale": "The base is the thinnest region (not the largest), and back-to-back diodes oppose rather than point in the same series direction."
+        }
+      ],
+      "correctAnswerId": "B2-U1-Q051-A3",
+      "spec": 3,
+      "reviewCue": "BJT: medium Emitter, thin Base, large Collector; roles: variable resistor, switch, amplifier; NPN anode-to-anode, PNP cathode-to-cathode."
+    },
+    {
+      "id": "B2-U1-Q052",
+      "block": 2,
+      "units": [
+        1
+      ],
+      "stem": "What distinguishes linear, digital, and mixed-signal integrated circuits, and why do ICs have voltage limitations?",
+      "keywords": [
+        {
+          "text": "linear, digital, and mixed-signal",
+          "start": 19,
+          "end": 52
+        },
+        {
+          "text": "voltage limitations",
+          "start": 94,
+          "end": 113
+        }
+      ],
+      "difficulty": "Medium",
+      "sourceGroup": "text",
+      "requiresDiagram": false,
+      "answers": [
+        {
+          "id": "B2-U1-Q052-A1",
+          "text": "Linear handles AC power, digital stores magnetic flux, mixed regulates heat; oversized copper coils crowd the silicon wafer",
+          "rationale": "ICs cannot readily include inductors or coils on silicon, and digital ICs act as on/off switches rather than magnetic storage."
+        },
+        {
+          "id": "B2-U1-Q052-A2",
+          "text": "Linear switches on/off, digital gives proportional output, mixed isolates RF; thick ceramic walls block high input current",
+          "rationale": "That swaps linear and digital classes, and voltage limits stem from weak internal insulation rather than thick ceramic walls."
+        },
+        {
+          "id": "B2-U1-Q052-A3",
+          "text": "Linear replaces fuses, digital replaces batteries, mixed replaces antennas; external wire leads corrode above 12 volts DC",
+          "rationale": "Linear ICs are analog amplifiers/regulators, digital ICs are switching gates, and mixed ICs combine both on one semiconductor."
+        },
+        {
+          "id": "B2-U1-Q052-A4",
+          "text": "Linear gives proportional output, digital switches on/off, mixed combines both; closely packed elements leave weak internal insulation",
+          "rationale": "Linear ICs output signals proportional to input, digital ICs act as on/off switches (gates), and mixed-signal ICs combine both across SSI (<=100), MSI (100–3k), LSI (3k–100k), VLSI (100k–1M), and ULSI (>1M) scales; tightly packed chip elements result in weak internal insulation that limits voltage."
+        }
+      ],
+      "correctAnswerId": "B2-U1-Q052-A4",
+      "spec": 3,
+      "reviewCue": "IC classes: Linear (proportional), Digital (on/off), Mixed (both); weak insulation limits voltage; scales SSI/MSI/LSI/VLSI/ULSI."
+    },
+    {
       "id": "B2-H-U1-Q001",
       "block": 2,
       "units": [
@@ -2619,7 +3240,7 @@
         },
         {
           "id": "B2-H-U1-Q011-A2",
-          "text": "Ohm's Law applies only to alternating current on the primary side",
+          "text": "Ohm's Law applies to alternating voltage on the primary side rather than the secondary",
           "rationale": "Ohm's Law is used on the secondary side with Es and load resistance Rs to find Is."
         },
         {
@@ -2629,7 +3250,7 @@
         },
         {
           "id": "B2-H-U1-Q011-A4",
-          "text": "Secondary voltage is always independent of turns ratio and primary voltage",
+          "text": "Secondary voltage stays independent of the turns ratio and the applied primary voltage",
           "rationale": "Secondary voltage directly depends on primary voltage and turns ratio."
         }
       ],
@@ -2938,22 +3559,22 @@
       "answers": [
         {
           "id": "B2-H-U1-Q017-A1",
-          "text": "EB is forward biased and CB is reverse biased; the very thin base lets emitter carriers cross into the collector",
+          "text": "EB forward biased, CB reverse biased; the thin base lets emitter carriers cross to the collector",
           "rationale": "Forward-biased EB has low resistance, reverse-biased CB has high resistance, and the extremely thin lightly-doped base allows almost all emitter-injected carriers to sweep across to the collector."
         },
         {
           "id": "B2-H-U1-Q017-A2",
-          "text": "EB is reverse biased and CB is forward biased; the thick base blocks emitter carriers",
+          "text": "EB reverse biased, CB forward biased; the thick base blocks emitter carriers from crossing",
           "rationale": "Normal BJT operation requires EB forward biased and CB reverse biased, with a very thin base."
         },
         {
           "id": "B2-H-U1-Q017-A3",
-          "text": "Both EB and CB are reverse biased so only minority thermal current flows",
+          "text": "Both EB and CB reverse biased so thermal minority carriers produce steady output conduction",
           "rationale": "Reverse-biasing both junctions places the transistor in cutoff rather than normal active operation."
         },
         {
           "id": "B2-H-U1-Q017-A4",
-          "text": "Both EB and CB are unbiased so carriers diffuse equally in every direction",
+          "text": "Both EB and CB unbiased so free carriers diffuse equally across the two internal junctions",
           "rationale": "An unbiased transistor has equilibrium depletion barriers and conducts no net circuit current."
         }
       ],
@@ -3035,7 +3656,7 @@
           "end": 98
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -3084,7 +3705,7 @@
           "end": 94
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -3133,7 +3754,7 @@
           "end": 48
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -3182,7 +3803,7 @@
           "end": 105
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -3236,7 +3857,7 @@
           "end": 84
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -3285,7 +3906,7 @@
           "end": 127
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -3339,7 +3960,7 @@
           "end": 101
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -3393,7 +4014,7 @@
           "end": 96
         }
       ],
-      "difficulty": "Hard",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -3442,28 +4063,28 @@
           "end": 106
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
         {
           "id": "B2-X-U1-Q009-A1",
-          "text": "DC charges the plates to source voltage and stops, while reversing AC polarity charges and discharges them continuously",
+          "text": "DC charges the plates to source voltage and stops; reversing AC cycles charge continuously",
           "rationale": "With equal source and capacitor DC voltage, potential difference is zero so current stops; reversing AC polarity keeps charge moving in and out."
         },
         {
           "id": "B2-X-U1-Q009-A2",
-          "text": "DC melts the dielectric insulator, while AC cools the conductive plates",
+          "text": "DC overheats the dielectric insulator; reversing AC cools the conductive capacitor plates",
           "rationale": "A functioning capacitor does not melt its dielectric under rated DC voltage."
         },
         {
           "id": "B2-X-U1-Q009-A3",
-          "text": "DC creates an expanding magnetic core field, while AC eliminates electrostatic potential",
+          "text": "DC builds an expanding magnetic core field; reversing AC cancels electrostatic potential",
           "rationale": "Capacitors store electrostatic fields rather than magnetic core fields."
         },
         {
           "id": "B2-X-U1-Q009-A4",
-          "text": "DC flows only through electrolytic types, while AC flows only through air-core coils",
+          "text": "DC conducts through electrolytic units; reversing AC conducts through air-core inductors",
           "rationale": "Steady DC is blocked by all capacitor types once charged."
         }
       ],
@@ -3496,7 +4117,7 @@
           "end": 128
         }
       ],
-      "difficulty": "Hard",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -3545,7 +4166,7 @@
           "end": 78
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -3594,7 +4215,7 @@
           "end": 122
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -3643,7 +4264,7 @@
           "end": 45
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -3697,7 +4318,7 @@
           "end": 91
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -3746,7 +4367,7 @@
           "end": 105
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -3800,7 +4421,7 @@
           "end": 97
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -3854,7 +4475,7 @@
           "end": 89
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -3903,7 +4524,7 @@
           "end": 109
         }
       ],
-      "difficulty": "Hard",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -3952,7 +4573,7 @@
           "end": 73
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -4001,7 +4622,7 @@
           "end": 145
         }
       ],
-      "difficulty": "Hard",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -4727,22 +5348,22 @@
       "answers": [
         {
           "id": "B2-U2-Q015-A1",
-          "text": "Magnetic field strength and load resistance",
+          "text": "Magnetic field strength and connected load resistance",
           "rationale": "Magnetic field strength affects output voltage, not frequency, and load resistance does not set alternator frequency."
         },
         {
           "id": "B2-U2-Q015-A2",
-          "text": "Brush spring tension and slip ring diameter",
+          "text": "Brush spring tension and copper slip ring diameter",
           "rationale": "Brush mechanics maintain electrical contact and do not determine AC output frequency."
         },
         {
           "id": "B2-U2-Q015-A3",
-          "text": "Total load current and power factor rating",
+          "text": "Total connected load current and power factor rating",
           "rationale": "Load current and power factor describe electrical demand rather than the generated frequency."
         },
         {
           "id": "B2-U2-Q015-A4",
-          "text": "Prime mover rotational speed and number of armature coil pairs",
+          "text": "Prime mover rotational speed and armature coil pairs",
           "rationale": "Alternator output frequency is set by how fast the prime mover spins the rotor and how many pairs of armature coils are present."
         }
       ],
@@ -5025,12 +5646,12 @@
         },
         {
           "id": "B2-U2-Q021-A3",
-          "text": "All four diodes conduct simultaneously, producing 4x input frequency",
+          "text": "Four diodes conduct simultaneously, producing 4x input frequency",
           "rationale": "Only two of the four diodes conduct on any given alternation while the other two block reverse flow."
         },
         {
           "id": "B2-U2-Q021-A4",
-          "text": "Two diodes conduct on positive half-cycles only, producing 1x frequency",
+          "text": "Two diodes conduct on positive peaks, producing 1x input frequency",
           "rationale": "The second pair conducts during the negative half-cycle, doubling the pulse frequency."
         }
       ],
@@ -5181,6 +5802,112 @@
       "correctAnswerId": "B2-U2-Q024-A1",
       "spec": 3,
       "reviewCue": "Shunt regulator: Zener D1 in parallel with load, in series with R1, reverse biased."
+    },
+    {
+      "id": "B2-U2-Q025",
+      "block": 2,
+      "units": [
+        2
+      ],
+      "stem": "What are an alternator's three major assemblies, what does exciter current energize, and which three factors directly determine its output voltage?",
+      "keywords": [
+        {
+          "text": "three major assemblies",
+          "start": 25,
+          "end": 47
+        },
+        {
+          "text": "exciter current",
+          "start": 59,
+          "end": 74
+        },
+        {
+          "text": "output voltage",
+          "start": 132,
+          "end": 146
+        }
+      ],
+      "difficulty": "Medium",
+      "sourceGroup": "text",
+      "requiresDiagram": false,
+      "answers": [
+        {
+          "id": "B2-U2-Q025-A1",
+          "text": "Stator, rotor, and brush; exciter current energizes field windings; voltage depends on speed, total armature coils, and field strength",
+          "rationale": "Alternators have stator, rotor, and brush assemblies; exciter current energizes the field windings; output voltage varies directly with prime mover rotational speed, total armature coils, and magnetic field strength."
+        },
+        {
+          "id": "B2-U2-Q025-A2",
+          "text": "Transformer, diode, and filter; exciter current energizes load lamps; voltage depends on brush width, slip rings, and housing mass",
+          "rationale": "Transformer, diode, and filter are DC power supply stages rather than alternator mechanical assemblies."
+        },
+        {
+          "id": "B2-U2-Q025-A3",
+          "text": "Primary, core, and relay; exciter current energizes starter gears; voltage depends on cable gauge, wire length, and ground rod depth",
+          "rationale": "Alternator output voltage is governed by rotational speed, total armature coils, and magnetic field strength, not cable or ground rod size."
+        },
+        {
+          "id": "B2-U2-Q025-A4",
+          "text": "Anode, cathode, and electrolyte; exciter current energizes backup cells; voltage depends on grid phase, frequency, and room temperature",
+          "rationale": "Anode, cathode, and electrolyte belong to battery cells rather than AC alternator assemblies."
+        }
+      ],
+      "correctAnswerId": "B2-U2-Q025-A1",
+      "spec": 3,
+      "reviewCue": "Alternator: stator, rotor, brush; exciter current energizes field windings; output voltage proportional to speed, total coils, and field strength."
+    },
+    {
+      "id": "B2-U2-Q026",
+      "block": 2,
+      "units": [
+        2
+      ],
+      "stem": "Why is a half-wave rectifier's output at 0 V half the time, and how does a UPS safeguard critical loads during a utility failure?",
+      "keywords": [
+        {
+          "text": "half-wave rectifier",
+          "start": 9,
+          "end": 28
+        },
+        {
+          "text": "0 V half the time",
+          "start": 41,
+          "end": 58
+        },
+        {
+          "text": "UPS safeguard critical loads",
+          "start": 75,
+          "end": 103
+        }
+      ],
+      "difficulty": "Medium",
+      "sourceGroup": "text",
+      "requiresDiagram": false,
+      "answers": [
+        {
+          "id": "B2-U2-Q026-A1",
+          "text": "Its four diodes short every positive peak (double input frequency); a UPS disconnects loads immediately to prevent battery drain",
+          "rationale": "Four diodes belong to a full-wave bridge rectifier, and a UPS sustains power to critical loads rather than dropping them immediately."
+        },
+        {
+          "id": "B2-U2-Q026-A2",
+          "text": "Its single diode blocks one half-cycle (same frequency as input); a UPS delivers steady regulated power through generator transfer or shutdown",
+          "rationale": "A half-wave rectifier blocks one alternation so output sits at 0 V half the time (output frequency = input frequency), while a UPS provides continuous regulated power through generator switchover or graceful equipment shutdown."
+        },
+        {
+          "id": "B2-U2-Q026-A3",
+          "text": "Its transformer drops secondary peak voltage by half (half input frequency); a UPS waits 10 seconds before turning on its inverter",
+          "rationale": "A half-wave rectifier still outputs full secondary peak voltage at 1x input frequency, and a UPS supplies immediate outage coverage without a 10-second gap."
+        },
+        {
+          "id": "B2-U2-Q026-A4",
+          "text": "Its filter capacitor discharges to ground each cycle (zero ripple); a UPS feeds raw battery DC directly into AC wall-powered servers",
+          "rationale": "Half-wave rectifiers have high ripple rather than zero ripple, and a UPS uses an inverter to convert battery DC into AC for servers."
+        }
+      ],
+      "correctAnswerId": "B2-U2-Q026-A2",
+      "spec": 3,
+      "reviewCue": "Half-wave blocks one half-cycle (0 V half the time, f_out = f_in); UPS supplies continuous regulated power through transfer or shutdown."
     },
     {
       "id": "B2-H-U2-Q001",
@@ -5790,7 +6517,7 @@
           "end": 63
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -5839,7 +6566,7 @@
           "end": 122
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -5888,7 +6615,7 @@
           "end": 95
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -5937,7 +6664,7 @@
           "end": 66
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -5986,7 +6713,7 @@
           "end": 70
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -6035,7 +6762,7 @@
           "end": 97
         }
       ],
-      "difficulty": "Hard",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -6084,7 +6811,7 @@
           "end": 81
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -6133,7 +6860,7 @@
           "end": 136
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -6182,7 +6909,7 @@
           "end": 86
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -6231,7 +6958,7 @@
           "end": 64
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -6280,23 +7007,23 @@
           "end": 47
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
         {
           "id": "B2-X-U2-Q011-A1",
-          "text": "It blocks all DC current and passes only high-frequency AC to the load",
+          "text": "It blocks DC flow and routes high-frequency AC pulses straight to the load",
           "rationale": "In a shunt power supply filter, the capacitor stores charge to sustain DC across the load rather than blocking DC from the load."
         },
         {
           "id": "B2-X-U2-Q011-A2",
-          "text": "It steps up the pulsating DC voltage above the transformer primary",
+          "text": "It steps up the pulsating DC voltage above the transformer primary winding",
           "rationale": "A passive filter capacitor cannot step up voltage above the rectified peak."
         },
         {
           "id": "B2-X-U2-Q011-A3",
-          "text": "It reverses diode polarity during every negative alternation",
+          "text": "It reverses rectifier diode polarity during each negative AC alternation",
           "rationale": "Capacitors do not alter diode orientation or polarity."
         },
         {
@@ -6329,7 +7056,7 @@
           "end": 82
         }
       ],
-      "difficulty": "Hard",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -7295,17 +8022,17 @@
       "answers": [
         {
           "id": "B2-U3-Q020-A1",
-          "text": "Transistors cannot physically produce gain above 10",
+          "text": "Individual transistors saturate permanently above a gain of 10",
           "rationale": "A single stage can exceed a gain of 10 (such as 14 or 50), but doing so risks instability."
         },
         {
           "id": "B2-U3-Q020-A2",
-          "text": "Collector load resistors cannot exceed 10 ohms",
+          "text": "Collector load resistors are rated up to a 10-ohm upper limit",
           "rationale": "Load resistors are routinely much larger than 10 ohms; the limit applies to stage gain stability."
         },
         {
           "id": "B2-U3-Q020-A3",
-          "text": "Power supplies cannot bias more than one stage",
+          "text": "Single VCC supplies lack voltage to bias more than one stage",
           "rationale": "A single VCC supply routinely powers multiple cascaded amplifier stages."
         },
         {
@@ -7511,6 +8238,112 @@
       "reviewCue": "FET terminals: Source (~Emitter), Drain (~Collector), and Gate (~Base)."
     },
     {
+      "id": "B2-U3-Q025",
+      "block": 2,
+      "units": [
+        3
+      ],
+      "stem": "When a transistor must operate at higher current levels, how does a heat sink reduce its junction operating temperature?",
+      "keywords": [
+        {
+          "text": "higher current levels",
+          "start": 34,
+          "end": 55
+        },
+        {
+          "text": "heat sink",
+          "start": 68,
+          "end": 77
+        },
+        {
+          "text": "junction operating temperature",
+          "start": 89,
+          "end": 119
+        }
+      ],
+      "difficulty": "Easy",
+      "sourceGroup": "text",
+      "requiresDiagram": false,
+      "answers": [
+        {
+          "id": "B2-U3-Q025-A1",
+          "text": "A series thermal resistor inserts extra opposition in the emitter lead to cut collector current in half",
+          "rationale": "Heat sinks are specifically used when the transistor must keep running at higher current rather than cutting collector current."
+        },
+        {
+          "id": "B2-U3-Q025-A2",
+          "text": "A sealed ceramic sleeve wraps around the plastic package to block ambient heat from reaching the leads",
+          "rationale": "A heat sink conducts internally generated junction heat outward into the air rather than wrapping plastic cases to block outside air."
+        },
+        {
+          "id": "B2-U3-Q025-A3",
+          "text": "Large-surface-area finned metal mounts directly to the metal case to conduct heat into the surrounding air",
+          "rationale": "A heat sink attaches large-surface-area (often finned) metal directly to the transistor metal case so junction heat transfers to the case, heat sink, and surrounding air."
+        },
+        {
+          "id": "B2-U3-Q025-A4",
+          "text": "An internal semiconductor diode reverses emitter-base bias whenever room temperature rises above normal",
+          "rationale": "Bias-reducing thermal circuits lower current, whereas heat sinks physically dissipate heat away from high-current transistor junctions."
+        }
+      ],
+      "correctAnswerId": "B2-U3-Q025-A3",
+      "spec": 3,
+      "reviewCue": "Heat sinks use large-surface-area finned metal attached directly to a metal transistor case to conduct junction heat into air."
+    },
+    {
+      "id": "B2-U3-Q026",
+      "block": 2,
+      "units": [
+        3
+      ],
+      "stem": "What circuit function does capacitor C1 perform in a Common Base amplifier, and what design constraint applies to a Solid-State Relay (SSR)?",
+      "keywords": [
+        {
+          "text": "capacitor C1",
+          "start": 27,
+          "end": 39
+        },
+        {
+          "text": "Common Base amplifier",
+          "start": 53,
+          "end": 74
+        },
+        {
+          "text": "Solid-State Relay (SSR)",
+          "start": 116,
+          "end": 139
+        }
+      ],
+      "difficulty": "Medium",
+      "sourceGroup": "text",
+      "requiresDiagram": false,
+      "answers": [
+        {
+          "id": "B2-U3-Q026-A1",
+          "text": "C1 shifts the emitter signal by 180 degrees; an SSR uses a heavy iron solenoid plunger limited to double-pole normally closed",
+          "rationale": "Common Base amplifiers produce a 0-degree phase shift, and SSRs have no moving parts or solenoid plungers."
+        },
+        {
+          "id": "B2-U3-Q026-A2",
+          "text": "C1 doubles collector DC supply voltage; an SSR uses an autotransformer tap limited to low-voltage direct current circuits",
+          "rationale": "C1 holds base DC steady by bypassing AC variations to ground, and back-to-back MOSFET SSRs switch AC loads as well as DC."
+        },
+        {
+          "id": "B2-U3-Q026-A3",
+          "text": "C1 blocks stray AC variations from reaching ground; an SSR uses replaceable mechanical contacts limited to audio frequency ranges",
+          "rationale": "C1 routes AC variations at the base directly to ground, and SSRs use solid-state optical MOSFET switching with no mechanical contacts."
+        },
+        {
+          "id": "B2-U3-Q026-A4",
+          "text": "C1 ties the base to AC ground to hold base DC steady; an SSR uses LED-to-PDA optical MOSFET coupling limited to SPST normally open",
+          "rationale": "In a Common Base amplifier, C1 connects the base to AC ground to hold base DC steady; an SSR optically couples an LED to a photodiode array driving MOSFETs with no moving parts, restricted to single-pole normally open (SPST NO)."
+        }
+      ],
+      "correctAnswerId": "B2-U3-Q026-A4",
+      "spec": 3,
+      "reviewCue": "CB capacitor C1 ties base to AC ground (steady DC); SSR optically couples LED to PDA driving MOSFETs (SPST NO limit)."
+    },
+    {
       "id": "B2-H-U3-Q001",
       "block": 2,
       "units": [
@@ -7634,22 +8467,22 @@
       "answers": [
         {
           "id": "B2-H-U3-Q003-A1",
-          "text": "Overdriven is the fifth class and clips only the negative peak",
+          "text": "Overdriven is the fifth class and clips the negative alternation peak",
           "rationale": "Overdriven is not a class of operation, and it clips both the top and bottom peaks of the sine wave."
         },
         {
           "id": "B2-H-U3-Q003-A2",
-          "text": "Class AB, B, and C avoid distortion while overdrive raises efficiency",
+          "text": "Class AB, B, and C prevent distortion while overdrive raises efficiency",
           "rationale": "Amplitude distortion always exists in Classes AB, B, and C, and overdriving yields poor fidelity and poor efficiency."
         },
         {
           "id": "B2-H-U3-Q003-A3",
-          "text": "Overdriven is a stage hitting saturation and cutoff, giving poor fidelity and efficiency",
+          "text": "Overdriven hits saturation and cutoff, giving poor fidelity and efficiency",
           "rationale": "Unlike Classes AB/B/C, an overdriven amplifier is a stage driven into both saturation and cutoff by excessive input, clipping top and bottom with poor fidelity and efficiency."
         },
         {
           "id": "B2-H-U3-Q003-A4",
-          "text": "Overdriven only occurs in Class C stages when input voltage is too small",
+          "text": "Overdriven occurs in Class C stages when input amplitude is too small",
           "rationale": "Overdriving is caused by an input signal that is too large, not too small."
         }
       ],
@@ -7987,12 +8820,12 @@
         },
         {
           "id": "B2-H-U3-Q010-A3",
-          "text": "A JFET has four terminals while a MOSFET has only two terminals",
+          "text": "A JFET has four external terminals while a MOSFET uses two diode terminals",
           "rationale": "Both JFETs and MOSFETs are three-terminal devices with Source, Drain, and Gate."
         },
         {
           "id": "B2-H-U3-Q010-A4",
-          "text": "A JFET conducts only AC signals while a MOSFET conducts only DC",
+          "text": "A JFET conducts AC input signals while a MOSFET conducts steady DC signals",
           "rationale": "Both FET types control channel current using gate voltage in AC, DC, or switching roles."
         }
       ],
@@ -8118,7 +8951,7 @@
           "end": 118
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -8167,7 +9000,7 @@
           "end": 88
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -8216,7 +9049,7 @@
           "end": 103
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -8265,7 +9098,7 @@
           "end": 80
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -8314,7 +9147,7 @@
           "end": 67
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -8363,7 +9196,7 @@
           "end": 87
         }
       ],
-      "difficulty": "Hard",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -8412,7 +9245,7 @@
           "end": 124
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -8461,7 +9294,7 @@
           "end": 110
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -8510,7 +9343,7 @@
           "end": 121
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -8559,7 +9392,7 @@
           "end": 111
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -8608,7 +9441,7 @@
           "end": 112
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -8657,23 +9490,23 @@
           "end": 116
         }
       ],
-      "difficulty": "Hard",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
         {
           "id": "B2-X-U3-Q012-A1",
-          "text": "They have low input resistance, lower cost, and mechanical contacts",
+          "text": "They offer low input resistance, lower cost, and mechanical contacts",
           "rationale": "FETs have high input resistance, cost more than BJTs, and have no mechanical contacts."
         },
         {
           "id": "B2-X-U3-Q012-A2",
-          "text": "They amplify only DC voltages and block all AC signals",
+          "text": "They amplify steady DC voltages while attenuating high-frequency AC",
           "rationale": "FETs amplify AC and RF signals effectively in tuners and communications receivers."
         },
         {
           "id": "B2-X-U3-Q012-A3",
-          "text": "They require two batteries and never suffer electrostatic damage",
+          "text": "They require dual power supplies and resist electrostatic discharge",
           "rationale": "MOSFETs are sensitive to electrostatic damage during handling and do not require two batteries."
         },
         {
@@ -9647,6 +10480,59 @@
       "reviewCue": "Sweep (time base/ramp) generators produce a linear-rise sawtooth waveform to sweep an oscilloscope beam."
     },
     {
+      "id": "B2-U4-Q021",
+      "block": 2,
+      "units": [
+        4
+      ],
+      "stem": "How does aging alter a quartz crystal oscillator's resonant frequency over time, and at what atomic resonance frequency does a cesium beam oscillator operate?",
+      "keywords": [
+        {
+          "text": "aging",
+          "start": 9,
+          "end": 14
+        },
+        {
+          "text": "quartz crystal oscillator",
+          "start": 23,
+          "end": 48
+        },
+        {
+          "text": "cesium beam oscillator",
+          "start": 127,
+          "end": 149
+        }
+      ],
+      "difficulty": "Medium",
+      "sourceGroup": "text",
+      "requiresDiagram": false,
+      "answers": [
+        {
+          "id": "B2-U4-Q021-A1",
+          "text": "Aging causes a near-linear shift that can be limited and accounted for; cesium resonates at 9,192,631,770 Hz (~200 ns drift per 24 hours)",
+          "rationale": "Quartz aging produces a near-linear resonant frequency shift over time that cannot be prevented—only limited by manufacturing and accounted for—while cesium beam oscillators resonate at 9,192,631,770 Hz with about 200 ns drift per 24 hours."
+        },
+        {
+          "id": "B2-U4-Q021-A2",
+          "text": "Aging causes random polarity reversals that preventive cleaning eliminates; cesium resonates at 6,834,682,608 Hz (~1 µs drift per 24 hours)",
+          "rationale": "6,834,682,608 Hz and ~1 µs drift belong to rubidium gas cell oscillators, and quartz crystal aging cannot be prevented by cleaning."
+        },
+        {
+          "id": "B2-U4-Q021-A3",
+          "text": "Aging causes abrupt square-wave clipping that an oven halts permanently; cesium resonates at 10,000,000 Hz (~10 ms drift per 24 hours)",
+          "rationale": "Regulated ovens counteract temperature shifts rather than halting crystal aging, and cesium atomic resonance is 9,192,631,770 Hz."
+        },
+        {
+          "id": "B2-U4-Q021-A4",
+          "text": "Aging causes immediate amplitude damping that higher bias stops outright; cesium resonates at 60,000,000 Hz (~24 s drift per 24 hours)",
+          "rationale": "Crystal aging is a gradual near-linear frequency drift rather than amplitude damping, and cesium oscillators drift only 200 ns per 24 hours."
+        }
+      ],
+      "correctAnswerId": "B2-U4-Q021-A1",
+      "spec": 3,
+      "reviewCue": "Quartz aging gives a near-linear frequency shift (cannot prevent, only limit/account for); cesium beam resonates at 9,192,631,770 Hz (200 ns/24 h)."
+    },
+    {
       "id": "B2-H-U4-Q001",
       "block": 2,
       "units": [
@@ -9819,18 +10705,18 @@
       "answers": [
         {
           "id": "B2-H-U4-Q004-A1",
-          "text": "Only a secondary standard because quartz can never be a primary reference",
-          "rationale": "Any frequency source—including quartz—becomes a primary reference for any clock calibrated to it."
+          "text": "Secondary relative to both the rubidium oscillator and the field radio clock",
+          "rationale": "Any timing source calibrated by another clock becomes a primary standard relative to the downstream field radio clock."
         },
         {
           "id": "B2-H-U4-Q004-A2",
-          "text": "Only a primary standard because it is used inside a work center",
-          "rationale": "Because it was first calibrated against the rubidium source, it acts as a secondary standard relative to rubidium."
+          "text": "Primary relative to both the rubidium oscillator and the field radio clock",
+          "rationale": "Because the quartz clock was calibrated to the rubidium oscillator, it acts as a secondary standard relative to rubidium."
         },
         {
           "id": "B2-H-U4-Q004-A3",
-          "text": "Neither standard because only cesium clocks qualify as frequency standards",
-          "rationale": "Primary and secondary classifications depend on calibration role, not exclusively on cesium hardware."
+          "text": "Primary relative to the rubidium oscillator and secondary relative to the field radio clock",
+          "rationale": "That reverses the calibration chain: rubidium calibrated the quartz clock (secondary), and quartz calibrated the radio clock (primary)."
         },
         {
           "id": "B2-H-U4-Q004-A4",
@@ -10156,7 +11042,7 @@
           "end": 74
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -10205,29 +11091,29 @@
           "end": 129
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
         {
           "id": "B2-X-U4-Q002-A1",
-          "text": "Direct resistance coupling and binary pulse division",
+          "text": "Direct resistance coupling and binary pulse rate division",
           "rationale": "Direct resistance coupling and pulse division belong to bistable multivibrators, not thermal stabilization of quartz."
         },
         {
           "id": "B2-X-U4-Q002-A2",
-          "text": "Varactor tank tuning and audio frequency injection",
+          "text": "Varactor tank capacitance tuning and audio signal injection",
           "rationale": "Varactor tuning and audio injection intentionally vary VCO frequency for FM modulation rather than stabilizing quartz temperature."
         },
         {
           "id": "B2-X-U4-Q002-A3",
-          "text": "Photo detector sensing and heated rubidium gas cells",
+          "text": "Optical photo-detector sensing and heated rubidium gas cells",
           "rationale": "Light beams and photo detectors are used in rubidium atomic oscillators, not quartz crystal temperature control."
         },
         {
           "id": "B2-X-U4-Q002-A4",
-          "text": "An electronically regulated oven or a temperature-compensated crystal design",
-          "rationale": "Temperature effects on quartz crystals are solved by enclosing the crystal in an electronically regulated oven or using a temperature-compensated crystal oscillator."
+          "text": "An electronically regulated oven or a TCXO-compensated circuit",
+          "rationale": "Thermal shifts in quartz crystals are solved by enclosing the crystal in an electronically regulated oven or using a temperature-compensated crystal oscillator (TCXO)."
         }
       ],
       "correctAnswerId": "B2-X-U4-Q002-A4",
@@ -10254,7 +11140,7 @@
           "end": 102
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -10303,7 +11189,7 @@
           "end": 149
         }
       ],
-      "difficulty": "Hard",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -10352,7 +11238,7 @@
           "end": 56
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -10401,7 +11287,7 @@
           "end": 122
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -10450,7 +11336,7 @@
           "end": 104
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -10499,7 +11385,7 @@
           "end": 131
         }
       ],
-      "difficulty": "Hard",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -11549,17 +12435,22 @@
         5
       ],
       "studyMode": "Hard",
-      "stem": "On an Inhibited NAND gate with a negation bubble on input A, none on input B, and one on the output, why is the output High when A=0 and B=0?",
+      "stem": "A technician tests a NAND logic circuit whose B input is inverted (bubble on B, none on A, plus an output bubble). Which input pair drives output X to Low (0), and why does (1,1) stay High?",
       "keywords": [
         {
-          "text": "Inhibited NAND gate",
-          "start": 6,
-          "end": 25
+          "text": "NAND logic circuit",
+          "start": 21,
+          "end": 39
         },
         {
-          "text": "A=0 and B=0",
-          "start": 129,
-          "end": 140
+          "text": "bubble on B",
+          "start": 67,
+          "end": 78
+        },
+        {
+          "text": "(1,1)",
+          "start": 173,
+          "end": 178
         }
       ],
       "difficulty": "Hard",
@@ -11568,28 +12459,28 @@
       "answers": [
         {
           "id": "B2-H-U5-Q002-A1",
-          "text": "Neither input is satisfied, so the output defaults Low",
-          "rationale": "Input A IS satisfied by 0, and the output is High rather than Low."
+          "text": "A=0 and B=1 drives output Low; at (1,1), both inputs are satisfied so the gate locks High",
+          "rationale": "With no bubble on A and a bubble on B, A requires 1 and B requires 0, so (0,1) satisfies neither input and outputs High."
         },
         {
           "id": "B2-H-U5-Q002-A2",
-          "text": "Only input A is satisfied, so the AND condition is unmet",
-          "rationale": "Input A is satisfied by 0, but input B requires 1; without all inputs satisfied, the NAND outputs High."
+          "text": "A=1 and B=0 drives output Low; at (1,1), input B is unsatisfied so the AND condition fails",
+          "rationale": "Input A needs 1 (no bubble) and input B needs 0 (bubble), so (1,0) satisfies both inputs for Low (0); at (1,1), B is unsatisfied so output stays High (1)."
         },
         {
           "id": "B2-H-U5-Q002-A3",
-          "text": "Both inputs are satisfied, driving the output to High",
-          "rationale": "When both inputs of a NAND gate are satisfied, the output is driven Low, not High."
+          "text": "A=1 and B=1 drives output Low; at (1,0), negated input B blocks input A from conducting",
+          "rationale": "At (1,1), negated input B is unsatisfied (it requires 0), so the gate outputs High rather than Low."
         },
         {
           "id": "B2-H-U5-Q002-A4",
-          "text": "Input B is satisfied by 0, which blocks input A",
-          "rationale": "Without a negation bubble on B, input B requires High (1) to be satisfied, not 0."
+          "text": "A=0 and B=0 drives output Low; at (1,1), neither input meets the negated output threshold",
+          "rationale": "At (0,0), un-negated input A is unsatisfied (it requires 1), so the NAND output remains High."
         }
       ],
       "correctAnswerId": "B2-H-U5-Q002-A2",
       "spec": 3,
-      "reviewCue": "Inhibited NAND needs ALL inputs satisfied for Low; satisfying only A=0 leaves output High."
+      "reviewCue": "Inhibited NAND with bubble on B only: satisfied at A=1, B=0 -> Low (0); (1,1) leaves B unsatisfied -> High (1)."
     },
     {
       "id": "B2-H-U5-Q003",
@@ -11598,17 +12489,27 @@
         5
       ],
       "studyMode": "Hard",
-      "stem": "An Inhibited NOR gate has a negation bubble on input A, no bubble on input B, and a bubble on the output. What outputs occur for (A=0, B=0) and (A=1, B=0)?",
+      "stem": "During bench testing, a NOR circuit has an inversion bubble on input B and on its output, with no bubble on input A. What output states result for (0,1) and (1,1)?",
       "keywords": [
         {
-          "text": "Inhibited NOR gate",
-          "start": 3,
-          "end": 21
+          "text": "NOR circuit",
+          "start": 24,
+          "end": 35
         },
         {
-          "text": "(A=0, B=0)",
-          "start": 129,
-          "end": 139
+          "text": "inversion bubble on input B",
+          "start": 43,
+          "end": 70
+        },
+        {
+          "text": "(0,1)",
+          "start": 147,
+          "end": 152
+        },
+        {
+          "text": "(1,1)",
+          "start": 157,
+          "end": 162
         }
       ],
       "difficulty": "Hard",
@@ -11617,28 +12518,28 @@
       "answers": [
         {
           "id": "B2-H-U5-Q003-A1",
-          "text": "High for (0,0) and Low for (1,0)",
-          "rationale": "At (0,0), negated input A is satisfied so output is Low; at (1,0), neither input is satisfied so output is High."
+          "text": "Low for (0,1) and High for (1,1)",
+          "rationale": "At (0,1), neither input is satisfied (A needs 1, B needs 0) so output is High; at (1,1), A is satisfied so output is Low."
         },
         {
           "id": "B2-H-U5-Q003-A2",
-          "text": "Low for both (0,0) and (1,0)",
-          "rationale": "At (1,0), neither A (needs 0) nor B (needs 1) is satisfied, so the output must be High."
+          "text": "Low for (0,1) and Low for (1,1)",
+          "rationale": "At (0,1), neither A (needs 1) nor B (needs 0) is satisfied, so the Inhibited NOR output must be High, not Low."
         },
         {
           "id": "B2-H-U5-Q003-A3",
-          "text": "Low for (0,0) and High for (1,0)",
-          "rationale": "At (0,0), input A is satisfied so the NOR outputs Low; at (1,0), neither input is satisfied so it outputs High."
+          "text": "High for (0,1) and Low for (1,1)",
+          "rationale": "At (0,1), neither input is satisfied so the NOR outputs High (1); at (1,1), un-negated input A is satisfied by 1 so the NOR outputs Low (0)."
         },
         {
           "id": "B2-H-U5-Q003-A4",
-          "text": "High for both (0,0) and (1,0)",
-          "rationale": "At (0,0), input A is satisfied by Low (0), which activates the Inhibited NOR output to Low."
+          "text": "High for (0,1) and High for (1,1)",
+          "rationale": "At (1,1), input A (no bubble) is satisfied by High (1), activating the NOR output to Low (0)."
         }
       ],
       "correctAnswerId": "B2-H-U5-Q003-A3",
       "spec": 3,
-      "reviewCue": "Inhibited NOR (bubble on A): A=0 satisfies A (output Low); A=1, B=0 satisfies neither (output High)."
+      "reviewCue": "Inhibited NOR with bubble on B only: A needs 1, B needs 0; (0,1) satisfies neither -> High, (1,1) satisfies A -> Low."
     },
     {
       "id": "B2-H-U5-Q004",
@@ -12008,7 +12909,7 @@
           "end": 102
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -12057,7 +12958,7 @@
           "end": 78
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -12106,7 +13007,7 @@
           "end": 67
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -12155,7 +13056,7 @@
           "end": 101
         }
       ],
-      "difficulty": "Hard",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -12204,7 +13105,7 @@
           "end": 108
         }
       ],
-      "difficulty": "Easy",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -12253,7 +13154,7 @@
           "end": 92
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -12307,7 +13208,7 @@
           "end": 93
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -12356,7 +13257,7 @@
           "end": 71
         }
       ],
-      "difficulty": "Hard",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -12412,7 +13313,7 @@
           "end": 91
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -12461,7 +13362,7 @@
           "end": 69
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -12515,7 +13416,7 @@
           "end": 65
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -12569,7 +13470,7 @@
           "end": 106
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -12618,7 +13519,7 @@
           "end": 38
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -12667,7 +13568,7 @@
           "end": 97
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -12716,7 +13617,7 @@
           "end": 110
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -12727,17 +13628,17 @@
         },
         {
           "id": "B2-R-U3-Q001-A2",
-          "text": "It operates only at VHF frequencies and requires bulky coils",
+          "text": "It operates at VHF radio frequencies and requires bulky tuning coils",
           "rationale": "RF coils belong to LC and transformer coupling rather than direct coupling."
         },
         {
           "id": "B2-R-U3-Q001-A3",
-          "text": "It isolates stages optically but works only as a normally open switch",
+          "text": "It isolates stages optically while acting as a normally open switch",
           "rationale": "Optical isolation and normally open switching describe solid-state relays, not direct coupling."
         },
         {
           "id": "B2-R-U3-Q001-A4",
-          "text": "It doubles voltage gain automatically but blocks all audio frequencies",
+          "text": "It doubles voltage gain automatically while blocking audio frequencies",
           "rationale": "Direct coupling passes DC and low frequencies without automatically doubling gain."
         }
       ],
@@ -12765,7 +13666,7 @@
           "end": 64
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -12814,7 +13715,7 @@
           "end": 92
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -12863,7 +13764,7 @@
           "end": 113
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -12912,7 +13813,7 @@
           "end": 74
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [
@@ -12961,7 +13862,7 @@
           "end": 67
         }
       ],
-      "difficulty": "Medium",
+      "difficulty": "Exam",
       "sourceGroup": "text",
       "requiresDiagram": false,
       "answers": [

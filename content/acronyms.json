@@ -24,6 +24,13 @@
           "afsc",
           "frequency-spectrum-classifications"
         ]
+      },
+      "2": {
+        "expansion": "Audio Frequency",
+        "entry": "transformers-and-mutual-induction",
+        "see": [
+          "audio-frequency-generator"
+        ]
       }
     }
   },
@@ -68,6 +75,17 @@
         "see": [
           "dafecd",
           "afsc-prefix-suffix"
+        ]
+      }
+    }
+  },
+  "AM": {
+    "expansion": "Amplitude Modulation",
+    "blocks": {
+      "2": {
+        "entry": "spst-spdt-dpdt-switches",
+        "see": [
+          "half-wave-rectifier"
         ]
       }
     }
@@ -311,6 +329,10 @@
       "1": {
         "entry": "digital-multimeter-dmm",
         "see": []
+      },
+      "2": {
+        "entry": "meters-lamps-and-terminals",
+        "see": []
       }
     }
   },
@@ -391,6 +413,15 @@
       }
     }
   },
+  "ESD": {
+    "expansion": "Electrostatic Discharge",
+    "blocks": {
+      "2": {
+        "entry": "field-effect-transistor",
+        "see": []
+      }
+    }
+  },
   "FDD": {
     "expansion": "Frequency Determining Device",
     "blocks": {
@@ -420,6 +451,17 @@
       "2": {
         "entry": "voltage-controlled-oscillator",
         "see": []
+      }
+    }
+  },
+  "GHz": {
+    "expansion": "Gigahertz",
+    "blocks": {
+      "2": {
+        "entry": "atomic-oscillators",
+        "see": [
+          "transformers-and-mutual-induction"
+        ]
       }
     }
   },
@@ -458,6 +500,13 @@
       "1": {
         "entry": "frequency-period-and-phase",
         "see": []
+      },
+      "2": {
+        "entry": "alternator-parameters",
+        "see": [
+          "audio-frequency-generator",
+          "atomic-oscillators"
+        ]
       }
     }
   },
@@ -499,34 +548,12 @@
       }
     }
   },
-  "kVA": {
-    "expansion": "Kilovolt-Amperes",
-    "blocks": {
-      "2": {
-        "entry": "alternator-parameters",
-        "see": [
-          "ac-generator-phases"
-        ]
-      }
-    }
-  },
   "KVL": {
     "expansion": "Kirchhoff's Voltage Law",
     "blocks": {
       "1": {
         "entry": "kirchhoffs-laws",
         "see": []
-      }
-    }
-  },
-  "kW": {
-    "expansion": "Kilowatts",
-    "blocks": {
-      "2": {
-        "entry": "alternator-parameters",
-        "see": [
-          "ac-generator-phases"
-        ]
       }
     }
   },
@@ -592,6 +619,17 @@
       }
     }
   },
+  "MHz": {
+    "expansion": "Megahertz",
+    "blocks": {
+      "2": {
+        "entry": "timing-sources-and-standards",
+        "see": [
+          "crystal-oscillator"
+        ]
+      }
+    }
+  },
   "MOSFET": {
     "expansion": "Metal Oxide Semiconductor Field-Effect Transistor",
     "blocks": {
@@ -612,20 +650,20 @@
       }
     }
   },
-  "MSgt": {
-    "expansion": "Master Sergeant",
-    "blocks": {
-      "1": {
-        "entry": "skill-levels",
-        "see": []
-      }
-    }
-  },
   "MSI": {
     "expansion": "Medium-Scale Integration",
     "blocks": {
       "2": {
         "entry": "integrated-circuits-and-scales",
+        "see": []
+      }
+    }
+  },
+  "MSgt": {
+    "expansion": "Master Sergeant",
+    "blocks": {
+      "1": {
+        "entry": "skill-levels",
         "see": []
       }
     }
@@ -649,17 +687,6 @@
         "entry": "electromechanical-relays",
         "see": [
           "overload-relay-protection"
-        ]
-      }
-    }
-  },
-  "Ni-Cd": {
-    "expansion": "Nickel-Cadmium",
-    "blocks": {
-      "2": {
-        "entry": "secondary-battery-cells",
-        "see": [
-          "primary-battery-cells"
         ]
       }
     }
@@ -711,6 +738,28 @@
       }
     }
   },
+  "NTC": {
+    "expansion": "Negative Temperature Coefficient",
+    "blocks": {
+      "2": {
+        "entry": "temperature-stabilization",
+        "see": [
+          "bipolar-junction-transistors"
+        ]
+      }
+    }
+  },
+  "Ni-Cd": {
+    "expansion": "Nickel-Cadmium",
+    "blocks": {
+      "2": {
+        "entry": "secondary-battery-cells",
+        "see": [
+          "primary-battery-cells"
+        ]
+      }
+    }
+  },
   "OI": {
     "expansion": "Operating Instruction",
     "blocks": {
@@ -733,6 +782,15 @@
       }
     }
   },
+  "PCB": {
+    "expansion": "Printed Circuit Board",
+    "blocks": {
+      "2": {
+        "entry": "integrated-circuits-and-scales",
+        "see": []
+      }
+    }
+  },
   "PDA": {
     "expansion": "Photodiode Array",
     "blocks": {
@@ -751,17 +809,6 @@
         "entry": "emrh-program",
         "see": [
           "non-ionizing-radiation"
-        ]
-      }
-    }
-  },
-  "pf": {
-    "expansion": "Power Factor",
-    "blocks": {
-      "2": {
-        "entry": "alternator-parameters",
-        "see": [
-          "ac-generator-phases"
         ]
       }
     }
@@ -822,6 +869,17 @@
       }
     }
   },
+  "PTC": {
+    "expansion": "Positive Temperature Coefficient",
+    "blocks": {
+      "2": {
+        "entry": "resistor-factors-and-types",
+        "see": [
+          "temperature-stabilization"
+        ]
+      }
+    }
+  },
   "RAM": {
     "expansion": "Random Access Memory",
     "blocks": {
@@ -857,6 +915,13 @@
           "non-ionizing-radiation",
           "frequency-spectrum-classifications"
         ]
+      },
+      "2": {
+        "entry": "transformers-and-mutual-induction",
+        "see": [
+          "amplifier-coupling-types",
+          "common-base-amplifier"
+        ]
       }
     }
   },
@@ -886,6 +951,12 @@
       "1": {
         "entry": "rms-effective-voltage",
         "see": []
+      },
+      "2": {
+        "entry": "ac-generator-phases",
+        "see": [
+          "dc-power-supply-stages"
+        ]
       }
     }
   },
@@ -929,15 +1000,6 @@
       }
     }
   },
-  "SSgt": {
-    "expansion": "Staff Sergeant",
-    "blocks": {
-      "1": {
-        "entry": "skill-levels",
-        "see": []
-      }
-    }
-  },
   "SSI": {
     "expansion": "Small-Scale Integration",
     "blocks": {
@@ -956,6 +1018,15 @@
           "zener-and-led-diodes",
           "field-effect-transistor"
         ]
+      }
+    }
+  },
+  "SSgt": {
+    "expansion": "Staff Sergeant",
+    "blocks": {
+      "1": {
+        "entry": "skill-levels",
+        "see": []
       }
     }
   },
@@ -980,6 +1051,17 @@
           "capacitors-and-dielectrics",
           "sweep-generator",
           "astable-multivibrator"
+        ]
+      }
+    }
+  },
+  "TCXO": {
+    "expansion": "Temperature-Compensated Crystal Oscillator",
+    "blocks": {
+      "2": {
+        "entry": "crystal-oscillator",
+        "see": [
+          "oscillator-fundamentals"
         ]
       }
     }
@@ -1054,6 +1136,12 @@
       "1": {
         "entry": "ac-voltage-measurements",
         "see": []
+      },
+      "2": {
+        "entry": "ac-generator-phases",
+        "see": [
+          "turns-ratio-and-impedance-matching"
+        ]
       }
     }
   },
@@ -1085,6 +1173,12 @@
       "1": {
         "entry": "direct-current-dc",
         "see": []
+      },
+      "2": {
+        "entry": "dc-power-supply-stages",
+        "see": [
+          "shunt-voltage-regulator"
+        ]
       }
     }
   },
@@ -1123,6 +1217,12 @@
       "1": {
         "entry": "capacitive-reactance-xc",
         "see": []
+      },
+      "2": {
+        "entry": "capacitors-and-dielectrics",
+        "see": [
+          "rc-and-lc-filters"
+        ]
       }
     }
   },
@@ -1132,6 +1232,12 @@
       "1": {
         "entry": "inductive-and-capacitive-reactance",
         "see": []
+      },
+      "2": {
+        "entry": "inductive-reactance-ac",
+        "see": [
+          "self-induction-and-cemf"
+        ]
       }
     }
   },
@@ -1155,6 +1261,50 @@
         "see": [
           "xnor-gate",
           "or-gate"
+        ]
+      }
+    }
+  },
+  "kHz": {
+    "expansion": "Kilohertz",
+    "blocks": {
+      "2": {
+        "entry": "audio-frequency-generator",
+        "see": [
+          "transformers-and-mutual-induction"
+        ]
+      }
+    }
+  },
+  "kVA": {
+    "expansion": "Kilovolt-Amperes",
+    "blocks": {
+      "2": {
+        "entry": "alternator-parameters",
+        "see": [
+          "ac-generator-phases"
+        ]
+      }
+    }
+  },
+  "kW": {
+    "expansion": "Kilowatts",
+    "blocks": {
+      "2": {
+        "entry": "alternator-parameters",
+        "see": [
+          "ac-generator-phases"
+        ]
+      }
+    }
+  },
+  "pf": {
+    "expansion": "Power Factor",
+    "blocks": {
+      "2": {
+        "entry": "alternator-parameters",
+        "see": [
+          "ac-generator-phases"
         ]
       }
     }

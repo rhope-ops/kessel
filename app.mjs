@@ -398,7 +398,8 @@ try {
     if(shared.exam.submitted){finalizeExam();shared.resultsKind=sessionDone()&&!wasLive?'study':'exam';if(wasLive){shared.step='exam-results';shared.examFilter='missed';shared.groupId=shared.exam.block;shared.sections=allSections();}}
     else{shared.step='exam';shared.groupId=shared.exam.block;shared.sections=allSections();}
   }
-  $('#app-version').textContent = `${APP.name} · v${APP_VERSION} · 11 Dec 2026`;
+  const pubDate = $('#app-version')?.textContent?.split('·')?.[2]?.trim() || '15 Dec 2026';
+  $('#app-version').textContent = `${APP.name} · v${APP_VERSION} · ${pubDate}`;
   render();loadExtras().catch(()=>{});  // optional data never stops the app
 } catch (error) {
   // Offline is the likely cause only when the browser reports it; Diagnostics needs a bank.
