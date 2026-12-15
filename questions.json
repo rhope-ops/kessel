@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "version": "sha256:8936945ff4f83e93508976f6e03e0376aa35f61cb20f368e777b1e6fbb0cbf05",
+  "version": "sha256:2547da8b64e5e724d92f3e39e79b76bc29fd034769bc3a06e572eb59127c9108",
   "approval": "Authorized testing subset and novice revision; publication separate",
   "blocks": [
     {
@@ -40,11 +40,45 @@
         "A",
         "B"
       ]
+    },
+    {
+      "id": 2,
+      "title": "Specialized Circuits",
+      "units": [
+        {
+          "id": 1,
+          "title": "Electronic Components, Symbols, and Drawings"
+        },
+        {
+          "id": 2,
+          "title": "Electrical Power Systems"
+        },
+        {
+          "id": 3,
+          "title": "Transistor Amplifier Circuits"
+        },
+        {
+          "id": 4,
+          "title": "Oscillators"
+        },
+        {
+          "id": 5,
+          "title": "Digital Circuits and Applications"
+        }
+      ],
+      "questionCount": 267,
+      "standardCount": 145,
+      "hardCount": 62,
+      "examCount": 60,
+      "examFormOrder": [
+        "A",
+        "B"
+      ]
     }
   ],
   "hardMode": {
     "status": "approved",
-    "questionCount": 72
+    "questionCount": 134
   },
   "questions": []
 }

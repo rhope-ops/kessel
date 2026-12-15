@@ -1,0 +1,2861 @@
+{
+  "documents": {
+    "B2-TEXT": "Study Guide"
+  },
+  "links": {
+    "B2-H-U1-Q001": [
+      {
+        "doc": "B2-TEXT",
+        "page": 17,
+        "start": 0,
+        "end": 162,
+        "text": "In a 30 V divider with 5, 10, and 15 Ohm series resistors (1 A current) and tap B grounded at 0 V, tap A measures -5 V while taps C and D measure +10 V and +25 V.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U1-Q002": [
+      {
+        "doc": "B2-TEXT",
+        "page": 17,
+        "start": 0,
+        "end": 198,
+        "text": "When ground is connected to the positive end (tap D), all other taps lie between ground and the negative terminal and read negative; grounding the negative end (tap A) makes all other taps positive.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U1-Q003": [
+      {
+        "doc": "B2-TEXT",
+        "page": 18,
+        "start": 0,
+        "end": 210,
+        "text": "Adjusting a rheostat in a divider changes total resistance and circuit current to vary load drop, whereas moving a potentiometer wiper varies output voltage without changing basic circuit resistance or current.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U1-Q004": [
+      {
+        "doc": "B2-TEXT",
+        "page": 22,
+        "start": 0,
+        "end": 169,
+        "text": "Doubling the turns on a coil doubles the magnetic field strength and doubles the turns cut by that field, so inductance varies as the square of the number of turns (4x).",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U1-Q005": [
+      {
+        "doc": "B2-TEXT",
+        "page": 26,
+        "start": 0,
+        "end": 186,
+        "text": "An ohmmeter measures only low DC winding resistance on an AC motor, but when AC is applied, the interacting coils create continuous CEMF (inductive reactance) that limits current safely.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U1-Q006": [
+      {
+        "doc": "B2-TEXT",
+        "page": 25,
+        "start": 0,
+        "end": 229,
+        "text": "At DC turn-on an inductor acts like an open due to expanding-field CEMF, becomes nearly a short at steady state, and at turn-off generates collapsing-field CEMF that keeps current flowing in the original direction until depleted.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U1-Q007": [
+      {
+        "doc": "B2-TEXT",
+        "page": 30,
+        "start": 0,
+        "end": 181,
+        "text": "Pressing NO switch S2 energizes a holding relay so contact A latches current on after S2 is released; temporarily opening NC switch S1 de-energizes the coil and drops out contact A.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U1-Q008": [
+      {
+        "doc": "B2-TEXT",
+        "page": 31,
+        "start": 0,
+        "end": 208,
+        "text": "When fault current exceeds an overload relay's trip threshold, its electromagnet opens the NC contacts and a mechanical latch locks them open until the fault is cleared and the manual reset button is pressed.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U1-Q009": [
+      {
+        "doc": "B2-TEXT",
+        "page": 39,
+        "start": 0,
+        "end": 192,
+        "text": "With a 1:3 turns ratio and 10 VAC primary, secondary voltage is 30 VAC; a 30 Ohm secondary load draws 1 A secondary current, requiring 3 A primary current so primary and secondary power match.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U1-Q010": [
+      {
+        "doc": "B2-TEXT",
+        "page": 38,
+        "start": 0,
+        "end": 168,
+        "text": "With a 2:1 turns ratio and 50 VAC primary, secondary voltage steps down to 25 VAC; a 2 A secondary load corresponds to 1 A primary current so power in equals power out.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U1-Q011": [
+      {
+        "doc": "B2-TEXT",
+        "page": 39,
+        "start": 0,
+        "end": 205,
+        "text": "Transformer voltage calculations begin with primary input voltage and turns ratio to find secondary voltage; current calculations start at the secondary load using Ohm's Law before solving primary current.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U1-Q012": [
+      {
+        "doc": "B2-TEXT",
+        "page": 40,
+        "start": 0,
+        "end": 181,
+        "text": "To match a high-impedance amplifier to a low-impedance speaker for maximum power transfer, an audio transformer uses fewer secondary turns to step voltage down and increase current.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U1-Q013": [
+      {
+        "doc": "B2-TEXT",
+        "page": 43,
+        "start": 0,
+        "end": 194,
+        "text": "Capacitance (C = kA/d) is directly proportional to dielectric constant and plate area and inversely proportional to plate spacing, so doubling area while halving distance quadruples capacitance.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U1-Q014": [
+      {
+        "doc": "B2-TEXT",
+        "page": 45,
+        "start": 0,
+        "end": 133,
+        "text": "An RC time constant equals R times C in seconds, and a capacitor consistently requires 5 time constants to fully charge or discharge.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U1-Q015": [
+      {
+        "doc": "B2-TEXT",
+        "page": 51,
+        "start": 0,
+        "end": 183,
+        "text": "A PN diode is non-linear: raising forward bias from 1 V (5 mA, 200 Ohms) to 3 V (50 mA, 60 Ohms) lowers resistance, and excessive forward current triggers destructive thermal runaway.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U1-Q016": [
+      {
+        "doc": "B2-TEXT",
+        "page": 53,
+        "start": 0,
+        "end": 210,
+        "text": "Operating in its reverse-bias avalanche region (at BVR), a Zener diode experiences drastic current changes for small input shifts while holding its voltage nearly constant, requiring a series limiting resistor.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U1-Q017": [
+      {
+        "doc": "B2-TEXT",
+        "page": 58,
+        "start": 0,
+        "end": 222,
+        "text": "Normal BJT operation requires the Emitter-Base junction forward biased (low resistance) and Collector-Base reverse biased (high resistance); the very thin base lets almost all emitter-injected carriers reach the collector.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U1-Q018": [
+      {
+        "doc": "B2-TEXT",
+        "page": 61,
+        "start": 0,
+        "end": 196,
+        "text": "Silicon ICs cannot practically integrate inductors, transformers, or large capacitors; when troubleshooting confirms good IC inputs and a faulty output, the entire IC or circuit board is replaced.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U2-Q001": [
+      {
+        "doc": "B2-TEXT",
+        "page": 65,
+        "start": 0,
+        "end": 203,
+        "text": "Lead-acid batteries cannot be sealed because recharging generates gases requiring ventilation; they also cannot be recharged at low temperatures and will freeze if left discharged in freezing conditions.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U2-Q002": [
+      {
+        "doc": "B2-TEXT",
+        "page": 65,
+        "start": 0,
+        "end": 213,
+        "text": "Alkaline cells handle heavy current drain and perform well across temperatures, but like all batteries they self-discharge over time and can rupture, leaking corrosive electrolyte that damages sensitive equipment.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U2-Q003": [
+      {
+        "doc": "B2-TEXT",
+        "page": 72,
+        "start": 0,
+        "end": 213,
+        "text": "Rotating-armature alternators send load current through slip rings and brushes, causing arcing and limiting them to low-voltage use; rotating-field alternators take output from the stator to eliminate load arcing.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U2-Q004": [
+      {
+        "doc": "B2-TEXT",
+        "page": 74,
+        "start": 0,
+        "end": 191,
+        "text": "Alternator output frequency depends on prime mover speed and armature coil pairs, while output voltage is directly proportional to prime mover speed, total coils, and magnetic field strength.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U2-Q005": [
+      {
+        "doc": "B2-TEXT",
+        "page": 75,
+        "start": 0,
+        "end": 200,
+        "text": "When utility power fails, the UPS immediately powers protected loads from its battery and inverter while the ATS starts the generator and transfers the load once full power is reached in 5–10 seconds.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U2-Q006": [
+      {
+        "doc": "B2-TEXT",
+        "page": 75,
+        "start": 0,
+        "end": 194,
+        "text": "When utility power returns, the ATS switches the load from the generator back to utility power, after which the disconnected generator completes a cool-down routine and shuts down automatically.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U2-Q007": [
+      {
+        "doc": "B2-TEXT",
+        "page": 77,
+        "start": 0,
+        "end": 203,
+        "text": "Undesirable ripple frequencies from AC-to-DC conversion can cause audible interference in radio receivers, moving wavy lines in analog television video, and reduced resolution visible on an oscilloscope.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U2-Q008": [
+      {
+        "doc": "B2-TEXT",
+        "page": 80,
+        "start": 0,
+        "end": 170,
+        "text": "To change the DC output polarity of a full-wave bridge rectifier, all four diodes must be reversed, while the output pulse frequency remains twice the AC input frequency.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U2-Q009": [
+      {
+        "doc": "B2-TEXT",
+        "page": 81,
+        "start": 0,
+        "end": 194,
+        "text": "A full-wave bridge rectifier feeds twice the pulse frequency into the filter compared to a half-wave rectifier, allowing the filter capacitor to maintain a smoother DC level with smaller ripple.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U2-Q010": [
+      {
+        "doc": "B2-TEXT",
+        "page": 82,
+        "start": 0,
+        "end": 191,
+        "text": "Adding a resistor and second capacitor lowers ripple amplitude and allows smaller capacitors, but the resistor drops DC output voltage based on load current, making RC less efficient than LC.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U2-Q011": [
+      {
+        "doc": "B2-TEXT",
+        "page": 83,
+        "start": 0,
+        "end": 195,
+        "text": "When filter voltage rises in a shunt regulator, the Zener diode diverts the extra current away from the load through series resistor R1, increasing the drop across R1 to keep load voltage steady.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U2-Q012": [
+      {
+        "doc": "B2-TEXT",
+        "page": 83,
+        "start": 0,
+        "end": 220,
+        "text": "A shunt voltage regulator compensates for load current shifts caused by adding or removing parallel branches, but it operates only within a manufacturer-specified input voltage range and cannot handle large fluctuations.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U3-Q001": [
+      {
+        "doc": "B2-TEXT",
+        "page": 87,
+        "start": 0,
+        "end": 199,
+        "text": "With a 20 V VCC supply and 0.6 V across the emitter-base junction, the dropping resistor RD develops 19.4 V and the collector sits 19.4 V more positive than the base, reverse biasing the CB junction.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U3-Q002": [
+      {
+        "doc": "B2-TEXT",
+        "page": 88,
+        "start": 0,
+        "end": 175,
+        "text": "To compute gain, ignore the steady DC starting voltage and divide the peak-to-peak output change (10 V) by the input change (0.7 V), giving a plain unitless ratio of about 14.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U3-Q003": [
+      {
+        "doc": "B2-TEXT",
+        "page": 91,
+        "start": 0,
+        "end": 195,
+        "text": "An overdriven amplifier is an amplifier stage rather than a class; excessive input drives it into both saturation and cutoff, chopping top and bottom peaks with poor fidelity and poor efficiency.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U3-Q004": [
+      {
+        "doc": "B2-TEXT",
+        "page": 94,
+        "start": 0,
+        "end": 200,
+        "text": "On the positive alternation of an NPN Common Emitter input, base voltage and base current rise, increasing collector current and load resistor drop so collector voltage falls 180 degrees out of phase.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U3-Q005": [
+      {
+        "doc": "B2-TEXT",
+        "page": 95,
+        "start": 0,
+        "end": 194,
+        "text": "In an NPN Common Base circuit, a positive input alternation at the emitter reduces forward bias, decreasing emitter current, collector current, and load drop so collector voltage rises in phase.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U3-Q006": [
+      {
+        "doc": "B2-TEXT",
+        "page": 96,
+        "start": 0,
+        "end": 192,
+        "text": "In an NPN Common Collector amplifier, a positive base alternation increases forward bias, raising base and emitter currents so the voltage drop across the emitter load resistor rises in phase.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U3-Q007": [
+      {
+        "doc": "B2-TEXT",
+        "page": 97,
+        "start": 0,
+        "end": 173,
+        "text": "Overall cascade voltage gain equals the product of individual stage gains (AV1 × AV2 × AV3); three gain-of-10 stages yield a total gain of 1000, amplifying 1 µVpp to 1 mVpp.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U3-Q008": [
+      {
+        "doc": "B2-TEXT",
+        "page": 98,
+        "start": 0,
+        "end": 148,
+        "text": "LC coupling is used at higher frequencies because at low frequencies the reactance of the inductor is not large enough to produce good voltage gain.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U3-Q009": [
+      {
+        "doc": "B2-TEXT",
+        "page": 99,
+        "start": 0,
+        "end": 203,
+        "text": "To offset a transistor negative temperature coefficient, thermal stabilization circuits reduce forward bias as temperature increases, raising resistance so current decreases and transistor voltage rises.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U3-Q010": [
+      {
+        "doc": "B2-TEXT",
+        "page": 101,
+        "start": 0,
+        "end": 198,
+        "text": "A JFET controls current through an uninterrupted semiconductor channel without crossing a PN junction, whereas a MOSFET places a metallic or polysilicon gate atop a silicon dioxide insulating layer.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U3-Q011": [
+      {
+        "doc": "B2-TEXT",
+        "page": 102,
+        "start": 0,
+        "end": 218,
+        "text": "A MOSFET fragile insulating layer between the gate and channel makes it highly susceptible to overload voltages and electrostatic damage during handling, though properly designed circuits protect it after installation.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U3-Q012": [
+      {
+        "doc": "B2-TEXT",
+        "page": 103,
+        "start": 0,
+        "end": 196,
+        "text": "Because a single MOSFET cannot block current in both directions, an AC solid-state relay connects two MOSFETs back-to-back with their source pins tied together so they open or close cleanly on AC.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U4-Q001": [
+      {
+        "doc": "B2-TEXT",
+        "page": 108,
+        "start": 0,
+        "end": 205,
+        "text": "In the crystal oscillator circuit, Q2 operates as a common-base amplifier producing the output, while Q1 acts as a common-collector amplifier driving feedback voltage back to crystal Y1 to prevent damping.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U4-Q002": [
+      {
+        "doc": "B2-TEXT",
+        "page": 108,
+        "start": 0,
+        "end": 164,
+        "text": "A tank circuit alternately stores and transfers energy between an inductor and a capacitor to produce a sine wave, an oscillating action called the flywheel effect.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U4-Q003": [
+      {
+        "doc": "B2-TEXT",
+        "page": 110,
+        "start": 0,
+        "end": 183,
+        "text": "Oscillator frequency affects timing accuracy because a 10 MHz clock divides each second into 10 million equal cycles, whereas a 5 kHz clock divides each second into only 5,000 cycles.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U4-Q004": [
+      {
+        "doc": "B2-TEXT",
+        "page": 110,
+        "start": 0,
+        "end": 164,
+        "text": "A frequency source calibrated to a primary standard acts as a secondary standard, yet becomes a primary reference for any other clock subsequently calibrated to it.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U4-Q005": [
+      {
+        "doc": "B2-TEXT",
+        "page": 111,
+        "start": 0,
+        "end": 191,
+        "text": "Rubidium oscillators shine light through a gas cell to a photo detector at 6,834,682,608 Hz, while cesium oscillators heat metal into a beam that generates cavity current at 9,192,631,770 Hz.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U4-Q006": [
+      {
+        "doc": "B2-TEXT",
+        "page": 110,
+        "start": 0,
+        "end": 179,
+        "text": "During receiver testing, a stable, low-harmonic audio oscillator modulates an RF signal that is injected into the receiver to evaluate demodulation performance with minimal noise.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U4-Q007": [
+      {
+        "doc": "B2-TEXT",
+        "page": 113,
+        "start": 0,
+        "end": 188,
+        "text": "In an astable multivibrator, capacitor charge and discharge cycles and the resistor-capacitor relationship set both the switching frequency and whether the output is square or rectangular.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U4-Q008": [
+      {
+        "doc": "B2-TEXT",
+        "page": 115,
+        "start": 0,
+        "end": 174,
+        "text": "Driven by a constant trigger train, a bistable multivibrator divides the input PRF by two and produces square waves 180 degrees out of phase at the two transistor collectors.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U4-Q009": [
+      {
+        "doc": "B2-TEXT",
+        "page": 114,
+        "start": 0,
+        "end": 188,
+        "text": "Adjusting the variable resistor in a monostable multivibrator varies pulse duration to produce square or rectangular outputs while keeping output frequency equal to the input trigger rate.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U4-Q010": [
+      {
+        "doc": "B2-TEXT",
+        "page": 116,
+        "start": 0,
+        "end": 169,
+        "text": "Sawtooth linearity depends on the RC time constant and negative gate length; components should limit charging to no more than one-tenth (10%) of the first time constant.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U5-Q001": [
+      {
+        "doc": "B2-TEXT",
+        "page": 120,
+        "start": 0,
+        "end": 145,
+        "text": "Using 2^n, a four-input gate has 16 input combinations, and an AND gate produces a logic level 1 output for only the single all-High combination.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U5-Q002": [
+      {
+        "doc": "B2-TEXT",
+        "page": 121,
+        "start": 0,
+        "end": 222,
+        "text": "An Inhibited NAND gate outputs Low (0) only when every input meets its bubble requirement; with a negation bubble on B and none on A, (A=1, B=0) satisfies both inputs while (1,1) leaves B unsatisfied and keeps output High.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U5-Q003": [
+      {
+        "doc": "B2-TEXT",
+        "page": 123,
+        "start": 0,
+        "end": 212,
+        "text": "An Inhibited NOR gate can place negation bubbles on any input and outputs Low whenever at least one input is satisfied; with a bubble on B only, (0,1) satisfies neither input (High) while (1,1) satisfies A (Low).",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U5-Q004": [
+      {
+        "doc": "B2-TEXT",
+        "page": 124,
+        "start": 0,
+        "end": 130,
+        "text": "When both inputs are the same logic level, an XOR gate outputs Low (0) while an XNOR gate produces the inverse output of High (1).",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U5-Q005": [
+      {
+        "doc": "B2-TEXT",
+        "page": 124,
+        "start": 0,
+        "end": 142,
+        "text": "A buffer isolates a digital circuit from downstream loads and amplifies the signal without loading down its input or altering the logic state.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U5-Q006": [
+      {
+        "doc": "B2-TEXT",
+        "page": 125,
+        "start": 0,
+        "end": 133,
+        "text": "An Inhibited AND gate with a negation indicator on input C produces a High output only during time intervals where A=1, B=1, and C=0.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U5-Q007": [
+      {
+        "doc": "B2-TEXT",
+        "page": 126,
+        "start": 0,
+        "end": 136,
+        "text": "Across two-input NAND waveforms, the output remains logic level 1 for (0,0), (0,1), and (1,0), dropping to 0 only when both A=1 and B=1.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U5-Q008": [
+      {
+        "doc": "B2-TEXT",
+        "page": 126,
+        "start": 0,
+        "end": 149,
+        "text": "An Inhibited OR gate with negation indicators on both inputs is satisfied by logic level 0 on either input, outputting 0 only when both inputs are 1.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U5-Q009": [
+      {
+        "doc": "B2-TEXT",
+        "page": 127,
+        "start": 0,
+        "end": 143,
+        "text": "A three-input NOR gate produces a logic level 0 whenever one or more inputs are 1, so its output waveform is High only when all inputs are Low.",
+        "cleaned": true
+      }
+    ],
+    "B2-H-U5-Q010": [
+      {
+        "doc": "B2-TEXT",
+        "page": 128,
+        "start": 0,
+        "end": 157,
+        "text": "In a fan-in alarm circuit of cascaded OR gates, a single logic 1 from one window sensor propagates through each successive gate until the main gate triggers.",
+        "cleaned": true
+      }
+    ],
+    "B2-R-U1-Q001": [
+      {
+        "doc": "B2-TEXT",
+        "page": 46,
+        "start": 0,
+        "end": 158,
+        "text": "Diodes are labeled on schematics as CR (Crystal Rectifier) or D (Diode) followed by an identifying number, and CR and D are not mixed within the same circuit.",
+        "cleaned": true
+      }
+    ],
+    "B2-R-U1-Q002": [
+      {
+        "doc": "B2-TEXT",
+        "page": 23,
+        "start": 0,
+        "end": 167,
+        "text": "Electromagnetic induction creates voltage and current in a conductor only when three conditions are present: a conductor (coil), a magnetic field, and relative motion.",
+        "cleaned": true
+      }
+    ],
+    "B2-R-U1-Q003": [
+      {
+        "doc": "B2-TEXT",
+        "page": 40,
+        "start": 0,
+        "end": 195,
+        "text": "A single three-phase transformer weighs less, takes less space, and produces less heat than three single-phase units, but if one required phase burns out, the entire transformer must be replaced.",
+        "cleaned": true
+      }
+    ],
+    "B2-R-U1-Q004": [
+      {
+        "doc": "B2-TEXT",
+        "page": 51,
+        "start": 0,
+        "end": 205,
+        "text": "Because diodes, Zener diodes, and LEDs offer low internal resistance when conducting, a series current-limiting resistor is required to limit current, drop excess voltage, and prevent structural breakdown.",
+        "cleaned": true
+      }
+    ],
+    "B2-R-U2-Q001": [
+      {
+        "doc": "B2-TEXT",
+        "page": 64,
+        "start": 0,
+        "end": 154,
+        "text": "A battery’s lifespan—the time and number of uses before it is dead—depends on its age, operating environment temperature, charge times, and amount of use.",
+        "cleaned": true
+      }
+    ],
+    "B2-R-U2-Q002": [
+      {
+        "doc": "B2-TEXT",
+        "page": 80,
+        "start": 0,
+        "end": 197,
+        "text": "In a half-wave rectifier, placing the diode anode closest to the transformer secondary produces positive DC output, whereas placing the cathode closest to the secondary produces negative DC output.",
+        "cleaned": true
+      }
+    ],
+    "B2-R-U3-Q001": [
+      {
+        "doc": "B2-TEXT",
+        "page": 98,
+        "start": 0,
+        "end": 183,
+        "text": "Direct coupling connects one stage collector directly to the next stage base and passes both DC and AC, but low efficiency and increasing losses with added stages make it rarely used.",
+        "cleaned": true
+      }
+    ],
+    "B2-R-U3-Q002": [
+      {
+        "doc": "B2-TEXT",
+        "page": 103,
+        "start": 0,
+        "end": 131,
+        "text": "Compared with mechanical relays, solid-state relays cost more and are restricted to single-pole, normally open (NO) configurations.",
+        "cleaned": true
+      }
+    ],
+    "B2-R-U4-Q001": [
+      {
+        "doc": "B2-TEXT",
+        "page": 113,
+        "start": 0,
+        "end": 142,
+        "text": "Because an astable multivibrator switches alternately between two transistors, outputs taken from each collector are 180 degrees out of phase.",
+        "cleaned": true
+      }
+    ],
+    "B2-R-U4-Q002": [
+      {
+        "doc": "B2-TEXT",
+        "page": 116,
+        "start": 0,
+        "end": 152,
+        "text": "The linearity of an RC sawtooth waveform depends on two variables: the RC time constant (TC) and the length of the negative gate applied to the circuit.",
+        "cleaned": true
+      }
+    ],
+    "B2-R-U5-Q001": [
+      {
+        "doc": "B2-TEXT",
+        "page": 122,
+        "start": 0,
+        "end": 137,
+        "text": "Comparing the truth tables of an OR gate and a Negated OR (NOR) gate shows that their output columns are the exact inverse of each other.",
+        "cleaned": true
+      }
+    ],
+    "B2-R-U5-Q002": [
+      {
+        "doc": "B2-TEXT",
+        "page": 124,
+        "start": 0,
+        "end": 122,
+        "text": "An Exclusive NOR (XNOR) gate has two inputs and produces a logic level 0 output when the input logic levels are different.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q001": [
+      {
+        "doc": "B2-TEXT",
+        "page": 3,
+        "start": 0,
+        "end": 175,
+        "text": "Electronic symbols represent physical circuit components on a schematic diagram, acting like a blueprint to show technicians how parts are wired and how the circuit functions.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q002": [
+      {
+        "doc": "B2-TEXT",
+        "page": 4,
+        "start": 0,
+        "end": 171,
+        "text": "On schematic drawings, a dot at the intersection shows wires are electrically connected, whereas crossing lines with no dot or with a hump indicate unconnected conductors.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q003": [
+      {
+        "doc": "B2-TEXT",
+        "page": 7,
+        "start": 0,
+        "end": 180,
+        "text": "An ammeter measures current flow and requires breaking the circuit to insert the meter in line, while a voltmeter measures potential difference and an ohmmeter measures resistance.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q004": [
+      {
+        "doc": "B2-TEXT",
+        "page": 5,
+        "start": 0,
+        "end": 168,
+        "text": "Toggle switches maintain a continuous open or closed contact state, whereas spring-loaded push-button switches establish a momentary open or closed state while pressed.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q005": [
+      {
+        "doc": "B2-TEXT",
+        "page": 5,
+        "start": 0,
+        "end": 167,
+        "text": "In switch design, pole refers to the number of completely isolated circuits the switch controls, while throw refers to the number of closed contact positions per pole.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q006": [
+      {
+        "doc": "B2-TEXT",
+        "page": 6,
+        "start": 0,
+        "end": 161,
+        "text": "A double-pole double-throw (DPDT) switch uses a dashed schematic line to show that its two isolated poles are mechanically tied together and move simultaneously.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q007": [
+      {
+        "doc": "B2-TEXT",
+        "page": 6,
+        "start": 0,
+        "end": 158,
+        "text": "When circuit current exceeds a fuse rating, the internal element melts and breaks open (\"blown\"), stopping current flow to protect equipment and prevent fire.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q008": [
+      {
+        "doc": "B2-TEXT",
+        "page": 7,
+        "start": 0,
+        "end": 174,
+        "text": "A circuit breaker uses an electromagnet to trip an internal switch open during overcurrent and can be reset and reused after the fault is corrected, unlike a single-use fuse.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q009": [
+      {
+        "doc": "B2-TEXT",
+        "page": 8,
+        "start": 0,
+        "end": 170,
+        "text": "Batteries convert chemical energy into DC voltage; on schematic symbols, the longer line denotes the positive terminal and the shorter line denotes the negative terminal.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q010": [
+      {
+        "doc": "B2-TEXT",
+        "page": 9,
+        "start": 0,
+        "end": 165,
+        "text": "Generators convert mechanical energy into electrical energy, and AC generators (alternators) typically produce a pure sine wave output voltage of constant frequency.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q011": [
+      {
+        "doc": "B2-TEXT",
+        "page": 10,
+        "start": 0,
+        "end": 160,
+        "text": "Electrical ground is defined both as a common zero-potential reference point from which voltages are measured and as a current return path to the energy source.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q012": [
+      {
+        "doc": "B2-TEXT",
+        "page": 12,
+        "start": 0,
+        "end": 146,
+        "text": "Resistance varies directly with resistor length and inversely with cross-sectional area, alongside material resistivity and operating temperature.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q013": [
+      {
+        "doc": "B2-TEXT",
+        "page": 13,
+        "start": 0,
+        "end": 176,
+        "text": "Fixed resistors provide virtually unchanging resistance—shifting only slightly with temperature, time, or operating voltage—for applications needing a constant resistive value.",
+        "cleaned": true
+      },
+      {
+        "doc": "B2-TEXT",
+        "page": 14,
+        "start": 0,
+        "end": 151,
+        "text": "Variable resistors use a sliding contact arm connected to a rotating shaft so resistance or voltage can be adjusted while equipment remains powered on.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q014": [
+      {
+        "doc": "B2-TEXT",
+        "page": 13,
+        "start": 0,
+        "end": 144,
+        "text": "Tapped resistors allow selecting different resistance values, but technicians must turn off or remove circuit power before moving taps or leads.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q015": [
+      {
+        "doc": "B2-TEXT",
+        "page": 15,
+        "start": 0,
+        "end": 207,
+        "text": "Both rheostats and potentiometers can be adjusted with power on; rheostats control current or resistance (such as light dimmers), whereas three-terminal potentiometers vary voltage (such as volume controls).",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q016": [
+      {
+        "doc": "B2-TEXT",
+        "page": 16,
+        "start": 0,
+        "end": 179,
+        "text": "A voltage divider makes it practical to obtain multiple voltage levels and polarities from a single higher-voltage power supply instead of using separate batteries for each stage.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q017": [
+      {
+        "doc": "B2-TEXT",
+        "page": 17,
+        "start": 0,
+        "end": 193,
+        "text": "In a voltage divider, any tap between ground and the positive source terminal measures positive with respect to ground, while any tap between ground and the negative terminal measures negative.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q018": [
+      {
+        "doc": "B2-TEXT",
+        "page": 16,
+        "start": 0,
+        "end": 151,
+        "text": "An unloaded voltage divider consists of resistors connected in series across a voltage source with no external load device attached to its output taps.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q019": [
+      {
+        "doc": "B2-TEXT",
+        "page": 19,
+        "start": 0,
+        "end": 150,
+        "text": "An inductor (labeled L, measured in Henries) stores energy in an electromagnetic field, opposes changes in current, and can pass DC while opposing AC.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q020": [
+      {
+        "doc": "B2-TEXT",
+        "page": 19,
+        "start": 0,
+        "end": 174,
+        "text": "Inductor core material depends on frequency and power needs: air-core inductors are commonly used in RF circuits, while iron-core inductors are used in AF and power circuits.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q021": [
+      {
+        "doc": "B2-TEXT",
+        "page": 21,
+        "start": 0,
+        "end": 194,
+        "text": "Inserting a soft iron core strengthens an electromagnet because soft iron has high permeability to pass magnetic flux readily and low retentivity so it stays magnetized only while current flows.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q022": [
+      {
+        "doc": "B2-TEXT",
+        "page": 25,
+        "start": 0,
+        "end": 176,
+        "text": "Inductive reactance (XL = 2πfL) is an inductor's opposition to AC in Ohms; it is directly proportional to both frequency and inductance and cannot be measured with an ohmmeter.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q023": [
+      {
+        "doc": "B2-TEXT",
+        "page": 26,
+        "start": 0,
+        "end": 165,
+        "text": "An electromechanical relay has two circuits: the primary circuit (coil and core forming an electromagnet) and the secondary circuit (armature, spring, and contacts).",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q024": [
+      {
+        "doc": "B2-TEXT",
+        "page": 27,
+        "start": 0,
+        "end": 149,
+        "text": "Relays are identified on schematics by the letter K (such as K1, K2) and are always drawn in their de-energized condition unless otherwise indicated.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q025": [
+      {
+        "doc": "B2-TEXT",
+        "page": 28,
+        "start": 0,
+        "end": 163,
+        "text": "Relay contacts are rated by maximum current and voltage based on material, size, and open spacing; exceeding ratings causes arcing, wear, pitting, and malfunction.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q026": [
+      {
+        "doc": "B2-TEXT",
+        "page": 29,
+        "start": 0,
+        "end": 204,
+        "text": "A solenoid relay draws a movable armature (plunger) into a hollow coil when energized; it is ruggedly built for high-current switching (such as starter circuits) or mechanical motion (such as door locks).",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q027": [
+      {
+        "doc": "B2-TEXT",
+        "page": 31,
+        "start": 0,
+        "end": 177,
+        "text": "A transformer is an AC device that transfers electrical power from a primary winding to a secondary winding via an electromagnetic field using the principle of mutual induction.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q028": [
+      {
+        "doc": "B2-TEXT",
+        "page": 32,
+        "start": 0,
+        "end": 175,
+        "text": "An autotransformer uses a single tapped winding as both primary and secondary, creating a common electrical connection that makes it the only transformer type able to pass DC.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q029": [
+      {
+        "doc": "B2-TEXT",
+        "page": 33,
+        "start": 0,
+        "end": 193,
+        "text": "On transformer schematics, phase dots across from each other indicate in-phase signals, opposite dots indicate 180 degrees out of phase, and omitted dots always assume a 180-degree phase shift.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q030": [
+      {
+        "doc": "B2-TEXT",
+        "page": 33,
+        "start": 0,
+        "end": 169,
+        "text": "A center-tapped transformer places a tap at the midpoint of the secondary winding to divide the voltage into two signals equal in amplitude and 180 degrees out of phase.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q031": [
+      {
+        "doc": "B2-TEXT",
+        "page": 42,
+        "start": 0,
+        "end": 170,
+        "text": "All capacitors consist of two conductive plates separated by a non-conductive dielectric insulator and are generally classified according to the dielectric material used.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q032": [
+      {
+        "doc": "B2-TEXT",
+        "page": 43,
+        "start": 0,
+        "end": 174,
+        "text": "Electrolytic capacitors offer very high capacitance for DC filtering and require observing polarity, but have the disadvantages of high power loss and steady leakage current.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q033": [
+      {
+        "doc": "B2-TEXT",
+        "page": 44,
+        "start": 0,
+        "end": 202,
+        "text": "A rotor-stator variable air capacitor adjusts capacitance by changing overlapping plate area (coarse tuning), while a compression capacitor uses an adjustment screw to vary plate distance (fine tuning).",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q034": [
+      {
+        "doc": "B2-TEXT",
+        "page": 46,
+        "start": 0,
+        "end": 164,
+        "text": "On a diode symbol, the arrowhead is the P-type anode and the bar is the N-type cathode; forward-bias electron current flows from cathode to anode against the arrow.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q035": [
+      {
+        "doc": "B2-TEXT",
+        "page": 52,
+        "start": 0,
+        "end": 163,
+        "text": "The primary purpose of a Zener diode is voltage regulation; it is specially doped to operate normally in reverse bias where current flows with the schematic arrow.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q036": [
+      {
+        "doc": "B2-TEXT",
+        "page": 54,
+        "start": 0,
+        "end": 166,
+        "text": "An LED emits photons when forward biased; the specific light color is determined by the semiconductor doping used during manufacturing, not by the plastic lens color.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q037": [
+      {
+        "doc": "B2-TEXT",
+        "page": 57,
+        "start": 0,
+        "end": 174,
+        "text": "Labeled Q on schematics, a BJT emitter arrow always points toward N-type material: pointing away from the base for an NPN transistor and toward the base for a PNP transistor.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q038": [
+      {
+        "doc": "B2-TEXT",
+        "page": 59,
+        "start": 0,
+        "end": 179,
+        "text": "Saturation and cutoff are the two outermost transistor operating points: in saturation the transistor acts like a closed switch (short), and in cutoff it acts like an open switch.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q039": [
+      {
+        "doc": "B2-TEXT",
+        "page": 61,
+        "start": 0,
+        "end": 172,
+        "text": "Integrated circuits are classified as linear (analog), digital, or mixed; digital ICs act as on/off switches (gates) for logic and memory and represent most ICs used today.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q040": [
+      {
+        "doc": "B2-TEXT",
+        "page": 61,
+        "start": 0,
+        "end": 188,
+        "text": "IC integration scales classify chip complexity by component count: SSI (up to 100), MSI (100 to 3,000), LSI (3,000 to 100,000), VLSI (100,000 to 1,000,000), and ULSI (more than 1 million).",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q041": [
+      {
+        "doc": "B2-TEXT",
+        "page": 7,
+        "start": 0,
+        "end": 106,
+        "text": "A lamp is a load device that produces light to provide a visual indicator of current flowing in a circuit.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q042": [
+      {
+        "doc": "B2-TEXT",
+        "page": 9,
+        "start": 0,
+        "end": 175,
+        "text": "Terminal strips are threaded bolts or screws molded to an assembly for attaching wires, either separated (isolated) from one another or connected together with a shorting bar.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q043": [
+      {
+        "doc": "B2-TEXT",
+        "page": 11,
+        "start": 0,
+        "end": 176,
+        "text": "Vehicles and aircraft use their frame as a chassis ground, and upon landing an aircraft frame is connected to earth ground for safety to dissipate its stored electrical energy.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q044": [
+      {
+        "doc": "B2-TEXT",
+        "page": 26,
+        "start": 0,
+        "end": 197,
+        "text": "A basic electromechanical relay has five mechanical parts divided into two circuits: the coil and core form the primary circuit, while the armature, spring, and contacts form the secondary circuit.",
+        "cleaned": true
+      },
+      {
+        "doc": "B2-TEXT",
+        "page": 27,
+        "start": 0,
+        "end": 182,
+        "text": "The relay spring provides the restraining force keeping the armature in its normal de-energized position, opposing motion when energized and returning the armature when de-energized.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q045": [
+      {
+        "doc": "B2-TEXT",
+        "page": 27,
+        "start": 0,
+        "end": 165,
+        "text": "Relays using a pivoted or flexibly mounted lever armature have very small mass; called fast-acting or reed relays, they respond rapidly to changes in magnetic force.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q046": [
+      {
+        "doc": "B2-TEXT",
+        "page": 32,
+        "start": 0,
+        "end": 180,
+        "text": "Power transformers typically operate at 50 Hz to 1600 Hz and 110 to 440 VAC, audio frequency transformers cover 15 Hz to 20 kHz, and RF transformers operate from 20 kHz to 300 GHz.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q047": [
+      {
+        "doc": "B2-TEXT",
+        "page": 34,
+        "start": 0,
+        "end": 193,
+        "text": "Variable RF transformers use a tuning slug molded from powdered-iron particles and a non-magnetic binder; moving the slug varies the flux lines cutting the secondary and changes output voltage.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q048": [
+      {
+        "doc": "B2-TEXT",
+        "page": 40,
+        "start": 0,
+        "end": 211,
+        "text": "Three-phase transformers have three primary and three secondary windings on one iron core, wired in delta or wye to produce three equal-amplitude output voltages 120 degrees out of phase for high-power supplies.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q049": [
+      {
+        "doc": "B2-TEXT",
+        "page": 46,
+        "start": 0,
+        "end": 148,
+        "text": "Diodes are labeled CR (Crystal Rectifier) or D followed by a circuit number, and labeling stays consistent within a circuit without mixing CR and D.",
+        "cleaned": true
+      },
+      {
+        "doc": "B2-TEXT",
+        "page": 51,
+        "start": 0,
+        "end": 167,
+        "text": "A series current-limiting resistor (RL) is required in line with a diode to limit circuit current and reduce voltage to a safe level, protecting the diode from damage.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q050": [
+      {
+        "doc": "B2-TEXT",
+        "page": 50,
+        "start": 0,
+        "end": 158,
+        "text": "External energy such as heat or light generates electron-hole pairs that act as minority carriers, producing a tiny reverse-bias current across a PN junction.",
+        "cleaned": true
+      },
+      {
+        "doc": "B2-TEXT",
+        "page": 51,
+        "start": 0,
+        "end": 145,
+        "text": "When reverse-bias voltage becomes excessive, structural breakdown triggers a rapid destructive surge of reverse current called avalanche current.",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q051": [
+      {
+        "doc": "B2-TEXT",
+        "page": 56,
+        "start": 0,
+        "end": 241,
+        "text": "A transistor serves three purposes—electronically controlled variable resistor, switch, and amplifier—and has a medium emitter, very thin base, and large collector, analogous to anode-to-anode diodes (NPN) or cathode-to-cathode diodes (PNP).",
+        "cleaned": true
+      }
+    ],
+    "B2-U1-Q052": [
+      {
+        "doc": "B2-TEXT",
+        "page": 61,
+        "start": 0,
+        "end": 307,
+        "text": "ICs are grouped into linear (proportional output), digital (on/off switching gates), and mixed-signal classes across SSI (up to 100), MSI (100–3,000), LSI (3,000–100,000), VLSI (100,000–1,000,000), and ULSI (>1 million) scales; closely packed elements cause weak internal insulation and voltage limitations.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q001": [
+      {
+        "doc": "B2-TEXT",
+        "page": 63,
+        "start": 0,
+        "end": 223,
+        "text": "Electrical power systems often include redundant sources—such as batteries, automatic switching devices, and uninterruptible power supplies—to keep equipment operating if primary commercial or facility power drops or fails.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q002": [
+      {
+        "doc": "B2-TEXT",
+        "page": 64,
+        "start": 0,
+        "end": 145,
+        "text": "A battery's lifespan depends on its age, the operating environment temperature, its charge times, and the total amount of use before end-of-life.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q003": [
+      {
+        "doc": "B2-TEXT",
+        "page": 63,
+        "start": 0,
+        "end": 180,
+        "text": "A multi-cell battery connects two or more cells end-to-end in series—negative terminal to positive terminal—to sum their voltages, such as six 2V cells producing a 12V car battery.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q004": [
+      {
+        "doc": "B2-TEXT",
+        "page": 64,
+        "start": 0,
+        "end": 165,
+        "text": "Carbon zinc and alkaline batteries are primary dry cells that use a moist paste electrolyte, are not designed to be recharged, and must be discarded after discharge.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q005": [
+      {
+        "doc": "B2-TEXT",
+        "page": 64,
+        "start": 0,
+        "end": 131,
+        "text": "Carbon zinc (Leclanché) cells deliver 1.5V nominally and degrade over time, though storing them near 40°F extends their shelf life.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q006": [
+      {
+        "doc": "B2-TEXT",
+        "page": 65,
+        "start": 0,
+        "end": 196,
+        "text": "Alkaline cells have very low internal resistance and high service capacity—up to ten times that of carbon zinc—making them ideal for high current drain devices despite costing three times as much.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q007": [
+      {
+        "doc": "B2-TEXT",
+        "page": 65,
+        "start": 0,
+        "end": 143,
+        "text": "A secondary cell can be recharged and reused by passing electrical current through the cell in the opposite direction of its discharge current.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q008": [
+      {
+        "doc": "B2-TEXT",
+        "page": 66,
+        "start": 0,
+        "end": 190,
+        "text": "A lead-acid cell uses reactive sponge lead for the negative electrode, lead dioxide for the positive electrode, and a sulfuric acid solution as electrolyte, yielding 2.0V nominally per cell.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q009": [
+      {
+        "doc": "B2-TEXT",
+        "page": 66,
+        "start": 0,
+        "end": 169,
+        "text": "Lithium-ion cells provide about 3.0V nominally (2.7V discharged to 4.23V charged) and are lightweight, high-capacity, long-lived on the shelf, and free of memory effect.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q010": [
+      {
+        "doc": "B2-TEXT",
+        "page": 70,
+        "start": 0,
+        "end": 169,
+        "text": "Three-phase generators produce three sequential AC waves 120° out of phase, maintaining a continuous flow of energy without the cyclic power drops of single-phase power.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q011": [
+      {
+        "doc": "B2-TEXT",
+        "page": 71,
+        "start": 0,
+        "end": 144,
+        "text": "Industrial three-phase backup generators typically produce 120/208V or 277/480V and can serve as primary power where no local grid is available.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q012": [
+      {
+        "doc": "B2-TEXT",
+        "page": 71,
+        "start": 0,
+        "end": 167,
+        "text": "In alternators, the term armature always refers to the coils supplying the output voltage, which may be either the rotor coils or the stator coils depending on design.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q013": [
+      {
+        "doc": "B2-TEXT",
+        "page": 71,
+        "start": 0,
+        "end": 174,
+        "text": "An alternator brush assembly consists of a carbon-graphite brush to conduct current to each rotating slip ring, a spring to maintain firm contact, and a holder for alignment.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q014": [
+      {
+        "doc": "B2-TEXT",
+        "page": 73,
+        "start": 0,
+        "end": 196,
+        "text": "In a rotating-field alternator, the stationary stator serves as the armature output, eliminating heavy load-current arcing across slip rings and brushes in high-voltage, high-current applications.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q015": [
+      {
+        "doc": "B2-TEXT",
+        "page": 74,
+        "start": 0,
+        "end": 135,
+        "text": "An alternator’s AC output frequency is determined by the rotational speed of the prime mover and the number of pairs of armature coils.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q016": [
+      {
+        "doc": "B2-TEXT",
+        "page": 75,
+        "start": 0,
+        "end": 204,
+        "text": "An Automatic Transfer Switch transfers loads between utility and generator power while keeping the sources isolated to prevent dangerous feedback into the utility system and ensuring full synchronization.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q017": [
+      {
+        "doc": "B2-TEXT",
+        "page": 75,
+        "start": 0,
+        "end": 165,
+        "text": "A basic UPS combines an internal battery, an embedded AC-to-DC battery charger, and a DC-to-AC inverter to deliver instant, clean backup AC power with zero downtime.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q018": [
+      {
+        "doc": "B2-TEXT",
+        "page": 76,
+        "start": 0,
+        "end": 164,
+        "text": "An inverter converts direct current from UPS batteries back into alternating current so connected AC-powered electronics can operate uninterrupted during an outage.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q019": [
+      {
+        "doc": "B2-TEXT",
+        "page": 78,
+        "start": 0,
+        "end": 185,
+        "text": "A DC power supply routes AC input through a transformer to adjust voltage, a rectifier to produce pulsating DC, a filter to smooth the DC, and a voltage regulator to hold output steady.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q020": [
+      {
+        "doc": "B2-TEXT",
+        "page": 79,
+        "start": 0,
+        "end": 193,
+        "text": "A half-wave rectifier uses one diode to pass only half of each AC cycle, so its output frequency equals the input frequency (one pulse per Hertz) while reaching the full secondary peak voltage.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q021": [
+      {
+        "doc": "B2-TEXT",
+        "page": 80,
+        "start": 0,
+        "end": 191,
+        "text": "A full-wave bridge rectifier uses four diodes; on each AC alternation two diodes are forward biased and two are reverse biased, delivering full secondary voltage at twice the input frequency.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q022": [
+      {
+        "doc": "B2-TEXT",
+        "page": 81,
+        "start": 0,
+        "end": 180,
+        "text": "Ripple amplitude is the difference between the minimum and maximum DC voltage in the filter stage; a larger capacitor stores more energy, lowering ripple amplitude for smoother DC.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q023": [
+      {
+        "doc": "B2-TEXT",
+        "page": 82,
+        "start": 0,
+        "end": 187,
+        "text": "Unlike an RC filter whose series resistor drops some DC output voltage, an inductor-capacitor (LC) filter does not significantly reduce DC output voltage and produces the smallest ripple.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q024": [
+      {
+        "doc": "B2-TEXT",
+        "page": 83,
+        "start": 0,
+        "end": 196,
+        "text": "In a shunt voltage regulator, the Zener diode is wired in parallel (shunt) with the load and in series with a current-limiting resistor, using its reverse-bias voltage to hold load voltage steady.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q025": [
+      {
+        "doc": "B2-TEXT",
+        "page": 71,
+        "start": 0,
+        "end": 153,
+        "text": "Alternators have three major assemblies—stator, rotor, and brush—and use exciter current to energize the field windings and establish the magnetic field.",
+        "cleaned": true
+      },
+      {
+        "doc": "B2-TEXT",
+        "page": 74,
+        "start": 0,
+        "end": 163,
+        "text": "Alternator output voltage is directly proportional to the prime mover rotational speed, the total number of armature coils, and the strength of the magnetic field.",
+        "cleaned": true
+      }
+    ],
+    "B2-U2-Q026": [
+      {
+        "doc": "B2-TEXT",
+        "page": 76,
+        "start": 0,
+        "end": 179,
+        "text": "A UPS safeguards critical loads during utility failure by maintaining continuous, stable regulated power through generator switchover or until equipment can be shut down properly.",
+        "cleaned": true
+      },
+      {
+        "doc": "B2-TEXT",
+        "page": 79,
+        "start": 0,
+        "end": 185,
+        "text": "A half-wave rectifier is inefficient because its single diode blocks one half of each AC cycle, leaving output at 0 V half the time and making output frequency equal to input frequency.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q001": [
+      {
+        "doc": "B2-TEXT",
+        "page": 85,
+        "start": 0,
+        "end": 162,
+        "text": "Amplification is a circuit ability to turn a small input change into a larger output change, determined by how much the input signal alters transistor resistance.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q002": [
+      {
+        "doc": "B2-TEXT",
+        "page": 85,
+        "start": 0,
+        "end": 157,
+        "text": "In the static, or quiescent, condition, a transistor circuit is powered on with no input signal, keeping the device in a fixed state with a steady DC output.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q003": [
+      {
+        "doc": "B2-TEXT",
+        "page": 85,
+        "start": 0,
+        "end": 144,
+        "text": "When an input signal is applied to a static transistor circuit, the varying bias places the amplifier into its dynamic, or operating, condition.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q004": [
+      {
+        "doc": "B2-TEXT",
+        "page": 86,
+        "start": 0,
+        "end": 175,
+        "text": "Increasing an NPN transistor forward bias from 0.6 V to 0.7 V lowers transistor resistance and allows more electrons to flow, increasing emitter, base, and collector currents.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q005": [
+      {
+        "doc": "B2-TEXT",
+        "page": 87,
+        "start": 0,
+        "end": 169,
+        "text": "A dropping resistor connected between VCC and the base is mandatory because it forms a voltage divider with emitter-base resistance to set base current and forward bias.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q006": [
+      {
+        "doc": "B2-TEXT",
+        "page": 87,
+        "start": 0,
+        "end": 179,
+        "text": "An optional resistor placed in parallel with the emitter-base junction improves circuit stability, helps develop the 0.6 V forward bias, and can adjust amplifier bias if variable.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q007": [
+      {
+        "doc": "B2-TEXT",
+        "page": 87,
+        "start": 0,
+        "end": 145,
+        "text": "A load resistor wired in series with the transistor carries the controlled circuit current so the transistor can develop a usable output voltage.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q008": [
+      {
+        "doc": "B2-TEXT",
+        "page": 88,
+        "start": 0,
+        "end": 176,
+        "text": "Amplifier gain (A) is the ratio of the change in output to the change in input, expressed as a plain dimensionless number where any value greater than 1 represents an increase.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q009": [
+      {
+        "doc": "B2-TEXT",
+        "page": 89,
+        "start": 0,
+        "end": 99,
+        "text": "Fidelity is the degree to which an amplifier accurately reproduces the signal applied to its input.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q010": [
+      {
+        "doc": "B2-TEXT",
+        "page": 89,
+        "start": 0,
+        "end": 150,
+        "text": "Efficiency is the ratio of output signal power to total input power, where total input power comes from both the input signal and the DC power supply.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q011": [
+      {
+        "doc": "B2-TEXT",
+        "page": 90,
+        "start": 0,
+        "end": 193,
+        "text": "Class A amplifiers are biased between cutoff and saturation so collector current flows during the complete 360-degree (100 percent) cycle, delivering the highest fidelity but lowest efficiency.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q012": [
+      {
+        "doc": "B2-TEXT",
+        "page": 90,
+        "start": 0,
+        "end": 189,
+        "text": "Class AB amplifiers conduct collector current for more than 180 degrees but less than 360 degrees (51% to 99%) of the input cycle and are the most widely used design for audio applications.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q013": [
+      {
+        "doc": "B2-TEXT",
+        "page": 91,
+        "start": 0,
+        "end": 147,
+        "text": "Class B amplifiers are biased so collector current is cut off during one-half of the input signal, conducting for exactly 180 degrees of the cycle.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q014": [
+      {
+        "doc": "B2-TEXT",
+        "page": 91,
+        "start": 0,
+        "end": 181,
+        "text": "Class C amplifiers conduct for less than half of the input cycle, giving them the highest power efficiency and lifecycle duration along with the most distortion and lowest fidelity.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q015": [
+      {
+        "doc": "B2-TEXT",
+        "page": 92,
+        "start": 0,
+        "end": 178,
+        "text": "An overdriven amplifier occurs when an input signal is too large, driving the transistor into saturation and cutoff and clipping both peaks; reducing input amplitude prevents it.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q016": [
+      {
+        "doc": "B2-TEXT",
+        "page": 93,
+        "start": 0,
+        "end": 189,
+        "text": "To identify an amplifier configuration, remember that the input is never applied to the collector, the output is never taken from the base, and the remaining terminal is the common element.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q017": [
+      {
+        "doc": "B2-TEXT",
+        "page": 94,
+        "start": 0,
+        "end": 187,
+        "text": "The Common Emitter (CE) amplifier applies input to the base and takes output from the collector, delivering voltage, current, and power gains greater than 1 with a 180-degree phase shift.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q018": [
+      {
+        "doc": "B2-TEXT",
+        "page": 94,
+        "start": 0,
+        "end": 200,
+        "text": "The Common Base (CB) amplifier produces voltage gain greater than 1 with current gain less than 1 and zero phase shift, making it useful for microphone preamplifiers and UHF/VHF RF impedance matching.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q019": [
+      {
+        "doc": "B2-TEXT",
+        "page": 96,
+        "start": 0,
+        "end": 175,
+        "text": "The Common Collector (CC) or emitter follower amplifier provides high current and power gain with voltage gain always less than 1, excellent stability, and an in-phase output.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q020": [
+      {
+        "doc": "B2-TEXT",
+        "page": 96,
+        "start": 0,
+        "end": 190,
+        "text": "High-gain single amplifier stages become unstable, unpredictable, and prone to noise and distortion, so individual stage voltage gain is normally limited to about 10 and stages are cascaded.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q021": [
+      {
+        "doc": "B2-TEXT",
+        "page": 98,
+        "start": 0,
+        "end": 158,
+        "text": "RC coupling consists of a resistor and a capacitor, is the most widely used interstage coupling method, and is used to amplify the audio range of frequencies.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q022": [
+      {
+        "doc": "B2-TEXT",
+        "page": 99,
+        "start": 0,
+        "end": 176,
+        "text": "Transformer coupling is mainly used at radio frequencies and offers three advantages over LC coupling: easier accurate tuning, isolation between stages, and impedance matching.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q023": [
+      {
+        "doc": "B2-TEXT",
+        "page": 99,
+        "start": 0,
+        "end": 197,
+        "text": "Transistors have a negative temperature coefficient: as temperature rises, transistor resistance decreases, causing collector current to increase and voltage drop across the transistor to decrease.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q024": [
+      {
+        "doc": "B2-TEXT",
+        "page": 100,
+        "start": 0,
+        "end": 164,
+        "text": "A Field-Effect Transistor has three terminals—Source, Drain, and Gate—which correspond roughly to the emitter, collector, and base of a bipolar junction transistor.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q025": [
+      {
+        "doc": "B2-TEXT",
+        "page": 99,
+        "start": 0,
+        "end": 210,
+        "text": "When a transistor must run at higher current, a heat sink—large-surface-area, often finned metal mounted directly to the metal transistor case—conducts junction heat to the case, heat sink, and surrounding air.",
+        "cleaned": true
+      }
+    ],
+    "B2-U3-Q026": [
+      {
+        "doc": "B2-TEXT",
+        "page": 95,
+        "start": 0,
+        "end": 146,
+        "text": "In a Common Base amplifier, capacitor C1 connects the base to AC ground (a filter), shunting AC variations and holding the base DC voltage steady.",
+        "cleaned": true
+      },
+      {
+        "doc": "B2-TEXT",
+        "page": 103,
+        "start": 0,
+        "end": 213,
+        "text": "A Solid-State Relay (SSR) optically couples a primary LED to a photodiode array driving output MOSFETs with no moving parts, though it costs more and is restricted to single-pole normally open (NO) configurations.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q001": [
+      {
+        "doc": "B2-TEXT",
+        "page": 105,
+        "start": 0,
+        "end": 136,
+        "text": "An oscillator converts DC from a power supply into a repetitive AC waveform at a constant peak-to-peak amplitude and specific frequency.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q002": [
+      {
+        "doc": "B2-TEXT",
+        "page": 105,
+        "start": 0,
+        "end": 181,
+        "text": "Oscillators are grouped into sinusoidal oscillators that output sine waves and non-sinusoidal (relaxation) oscillators that generate square, rectangular, trigger, or sawtooth waves.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q003": [
+      {
+        "doc": "B2-TEXT",
+        "page": 105,
+        "start": 0,
+        "end": 173,
+        "text": "Amplitude stability is an oscillator’s ability to maintain a constant output level under normal conditions, preventing voltage or current spikes that could damage equipment.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q004": [
+      {
+        "doc": "B2-TEXT",
+        "page": 106,
+        "start": 0,
+        "end": 163,
+        "text": "Sustaining oscillation at a steady amplitude and set frequency requires a DC power supply, a frequency determining device, an amplifier, and regenerative feedback.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q005": [
+      {
+        "doc": "B2-TEXT",
+        "page": 106,
+        "start": 0,
+        "end": 171,
+        "text": "Regenerative feedback returns signal energy from the FDD to its proper amplitude, providing amplitude stability and compensating for damping caused by internal resistance.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q006": [
+      {
+        "doc": "B2-TEXT",
+        "page": 107,
+        "start": 0,
+        "end": 162,
+        "text": "A quartz crystal operates as a mechanical resonator using the piezoelectric effect, generating an electric charge across the crystal under mechanical compression.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q007": [
+      {
+        "doc": "B2-TEXT",
+        "page": 107,
+        "start": 0,
+        "end": 198,
+        "text": "Temperature and aging are the two primary factors affecting quartz crystal performance; temperature is managed with regulated ovens or compensation, while aging causes a near-linear shift over time.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q008": [
+      {
+        "doc": "B2-TEXT",
+        "page": 107,
+        "start": 0,
+        "end": 149,
+        "text": "Quartz crystals are mounted in holders that support them, shield them from the environment, provide electrical contact, and allow freedom to vibrate.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q009": [
+      {
+        "doc": "B2-TEXT",
+        "page": 108,
+        "start": 0,
+        "end": 173,
+        "text": "A Voltage Controlled Oscillator varies its output frequency with a control voltage: raising the input voltage produces a higher frequency, and lowering it reduces frequency.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q010": [
+      {
+        "doc": "B2-TEXT",
+        "page": 108,
+        "start": 0,
+        "end": 155,
+        "text": "In a VCO tank circuit, a varactor diode functions as a voltage-variable capacitor that changes the output frequency and expands the usable frequency range.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q011": [
+      {
+        "doc": "B2-TEXT",
+        "page": 109,
+        "start": 0,
+        "end": 172,
+        "text": "Using an audio signal as the VCO input lets the audio voltage level control output frequency, offering a direct and simple way to produce a Frequency Modulated (FM) signal.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q012": [
+      {
+        "doc": "B2-TEXT",
+        "page": 109,
+        "start": 0,
+        "end": 162,
+        "text": "A Phase Lock Loop compares the operational frequency commanded by a computer with the actual VCO output and sends an error/tuning voltage to correct any mismatch.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q013": [
+      {
+        "doc": "B2-TEXT",
+        "page": 109,
+        "start": 0,
+        "end": 159,
+        "text": "Audio frequency generators, or audio oscillators, produce sine or square waves across the 20 Hz to 20 kHz human audio range, with some models reaching 200 kHz.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q014": [
+      {
+        "doc": "B2-TEXT",
+        "page": 110,
+        "start": 0,
+        "end": 198,
+        "text": "Any frequency source serves as a primary frequency standard when used as the sole calibration reference for other sources; a secondary standard is calibrated to a primary and then calibrates others.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q015": [
+      {
+        "doc": "B2-TEXT",
+        "page": 110,
+        "start": 0,
+        "end": 165,
+        "text": "Atomic Time produces highly stable uniform one-second intervals and uses Greenwich Mean Time (GMT) as the reference point to begin counting seconds each 24-hour day.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q016": [
+      {
+        "doc": "B2-TEXT",
+        "page": 111,
+        "start": 0,
+        "end": 146,
+        "text": "Cesium beam oscillators resonate at 9,192,631,770 Hz and achieve exceptional long-term stability with a drift of only 200 nanoseconds in 24 hours.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q017": [
+      {
+        "doc": "B2-TEXT",
+        "page": 113,
+        "start": 0,
+        "end": 137,
+        "text": "An astable multivibrator has no stable states and continuously switches between two unstable states, making it a free-running oscillator.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q018": [
+      {
+        "doc": "B2-TEXT",
+        "page": 114,
+        "start": 0,
+        "end": 149,
+        "text": "A monostable multivibrator has one stable state, requires a trigger for each output pulse, and is also called a start-stop or one-shot multivibrator.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q019": [
+      {
+        "doc": "B2-TEXT",
+        "page": 114,
+        "start": 0,
+        "end": 177,
+        "text": "A bistable multivibrator (flip-flop) has two stable states and requires two input triggers to complete one cycle, yielding an output frequency equal to half the input frequency.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q020": [
+      {
+        "doc": "B2-TEXT",
+        "page": 115,
+        "start": 0,
+        "end": 172,
+        "text": "A sweep generator, also called a time base or ramp generator, produces a sawtooth waveform with linear rise characteristics to move an oscilloscope electron beam uniformly.",
+        "cleaned": true
+      }
+    ],
+    "B2-U4-Q021": [
+      {
+        "doc": "B2-TEXT",
+        "page": 107,
+        "start": 0,
+        "end": 181,
+        "text": "Quartz crystal aging causes a near-linear change in resonant frequency with time; deterioration cannot be prevented, only limited through good design and observed and accounted for.",
+        "cleaned": true
+      },
+      {
+        "doc": "B2-TEXT",
+        "page": 111,
+        "start": 0,
+        "end": 143,
+        "text": "Cesium beam atomic oscillators heat cesium into an atomic beam resonating at 9,192,631,770 Hz and drift only about 200 nanoseconds in 24 hours.",
+        "cleaned": true
+      }
+    ],
+    "B2-U5-Q001": [
+      {
+        "doc": "B2-TEXT",
+        "page": 118,
+        "start": 0,
+        "end": 105,
+        "text": "Digital circuits operate with two distinct voltage levels, commonly 0V for binary 0 and +5V for binary 1.",
+        "cleaned": true
+      }
+    ],
+    "B2-U5-Q002": [
+      {
+        "doc": "B2-TEXT",
+        "page": 118,
+        "start": 0,
+        "end": 143,
+        "text": "A logic gate is an elementary digital building block that accepts at least two inputs, performs a logic function, and provides only one output.",
+        "cleaned": true
+      }
+    ],
+    "B2-U5-Q003": [
+      {
+        "doc": "B2-TEXT",
+        "page": 118,
+        "start": 0,
+        "end": 146,
+        "text": "A logic symbol is a pictorial representation of a logic function that simplifies circuit diagrams without indicating specific internal components.",
+        "cleaned": true
+      }
+    ],
+    "B2-U5-Q004": [
+      {
+        "doc": "B2-TEXT",
+        "page": 119,
+        "start": 0,
+        "end": 141,
+        "text": "A logic level is a voltage representing binary 1 or 0, where High (1) is the most positive voltage and Low (0) is the least positive voltage.",
+        "cleaned": true
+      }
+    ],
+    "B2-U5-Q005": [
+      {
+        "doc": "B2-TEXT",
+        "page": 119,
+        "start": 0,
+        "end": 141,
+        "text": "A truth table lists every possible input combination and its resulting output using either 0 and 1 or L and H, but not both at the same time.",
+        "cleaned": true
+      }
+    ],
+    "B2-U5-Q006": [
+      {
+        "doc": "B2-TEXT",
+        "page": 119,
+        "start": 0,
+        "end": 145,
+        "text": "The total number of input combinations in a truth table equals 2^n, where n is the number of inputs; a three-input gate has 2^3 = 8 combinations.",
+        "cleaned": true
+      }
+    ],
+    "B2-U5-Q007": [
+      {
+        "doc": "B2-TEXT",
+        "page": 119,
+        "start": 0,
+        "end": 140,
+        "text": "A negation indicator circle on a gate input shows that a logic level Low (0) is required to satisfy that input, making it an Inhibited Gate.",
+        "cleaned": true
+      }
+    ],
+    "B2-U5-Q008": [
+      {
+        "doc": "B2-TEXT",
+        "page": 120,
+        "start": 0,
+        "end": 141,
+        "text": "When a gate has a negation indicator on its output, it is called a Negated Gate and produces a logic level Low when its inputs are satisfied.",
+        "cleaned": true
+      }
+    ],
+    "B2-U5-Q009": [
+      {
+        "doc": "B2-TEXT",
+        "page": 120,
+        "start": 0,
+        "end": 146,
+        "text": "An AND gate requires all input conditions to be met; with no negation indicators, it outputs logic level 1 only when all inputs are logic level 1.",
+        "cleaned": true
+      }
+    ],
+    "B2-U5-Q010": [
+      {
+        "doc": "B2-TEXT",
+        "page": 121,
+        "start": 0,
+        "end": 136,
+        "text": "A Negated AND (NAND) gate produces a logic level Low when all inputs are High, yielding the exact inverse output of a standard AND gate.",
+        "cleaned": true
+      }
+    ],
+    "B2-U5-Q011": [
+      {
+        "doc": "B2-TEXT",
+        "page": 121,
+        "start": 0,
+        "end": 120,
+        "text": "An Inhibited NAND gate with a negation indicator on input A produces a logic level 0 output only when A is 0 and B is 1.",
+        "cleaned": true
+      }
+    ],
+    "B2-U5-Q012": [
+      {
+        "doc": "B2-TEXT",
+        "page": 122,
+        "start": 0,
+        "end": 140,
+        "text": "An OR gate produces a logic level High whenever any one or more inputs are High, and outputs Low only when none of the inputs are satisfied.",
+        "cleaned": true
+      }
+    ],
+    "B2-U5-Q013": [
+      {
+        "doc": "B2-TEXT",
+        "page": 122,
+        "start": 0,
+        "end": 144,
+        "text": "The Negated OR (NOR) gate produces a logic level 0 anytime one or more inputs are at logic level 1, making its output the inverse of an OR gate.",
+        "cleaned": true
+      }
+    ],
+    "B2-U5-Q014": [
+      {
+        "doc": "B2-TEXT",
+        "page": 123,
+        "start": 0,
+        "end": 139,
+        "text": "For an Inhibited NOR gate satisfied when A is Low or B is High, the only time a High output is produced is when neither input is satisfied.",
+        "cleaned": true
+      }
+    ],
+    "B2-U5-Q015": [
+      {
+        "doc": "B2-TEXT",
+        "page": 123,
+        "start": 0,
+        "end": 136,
+        "text": "An Exclusive OR (XOR) gate never has more than two inputs and produces a High output only when the two input logic levels are different.",
+        "cleaned": true
+      }
+    ],
+    "B2-U5-Q016": [
+      {
+        "doc": "B2-TEXT",
+        "page": 124,
+        "start": 0,
+        "end": 146,
+        "text": "Like XOR, an Exclusive NOR (XNOR) gate has only two inputs; it yields logic level 0 when inputs differ and logic level 1 when inputs are the same.",
+        "cleaned": true
+      }
+    ],
+    "B2-U5-Q017": [
+      {
+        "doc": "B2-TEXT",
+        "page": 124,
+        "start": 0,
+        "end": 153,
+        "text": "A buffer isolates conventional logic gates from downstream circuits and amplifies the input signal without altering its logic state or loading the input.",
+        "cleaned": true
+      }
+    ],
+    "B2-U5-Q018": [
+      {
+        "doc": "B2-TEXT",
+        "page": 124,
+        "start": 0,
+        "end": 140,
+        "text": "An inverter resembles a buffer with a negation indicator on either the input or output and complements the input logic level by 180 degrees.",
+        "cleaned": true
+      }
+    ],
+    "B2-U5-Q019": [
+      {
+        "doc": "B2-TEXT",
+        "page": 125,
+        "start": 0,
+        "end": 133,
+        "text": "When two or more digital waveforms are analyzed or compared on paper, they must share a common point of reference across time frames.",
+        "cleaned": true
+      }
+    ],
+    "B2-U5-Q020": [
+      {
+        "doc": "B2-TEXT",
+        "page": 128,
+        "start": 0,
+        "end": 145,
+        "text": "In a cascaded alarm circuit, logic gates fan in so the output of one gate becomes the input of the next until a logic 1 reaches the main OR gate.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U1-Q001": [
+      {
+        "doc": "B2-TEXT",
+        "page": 4,
+        "start": 0,
+        "end": 154,
+        "text": "When schematic wires cross without connecting, they are depicted either as crossing lines with no dot or with a hump where one line passes over the other.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U1-Q002": [
+      {
+        "doc": "B2-TEXT",
+        "page": 5,
+        "start": 0,
+        "end": 141,
+        "text": "A single-pole double-throw (SPDT) switch connects one input pole to either of two output throws, such as an AM/FM selector switch on a radio.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U1-Q003": [
+      {
+        "doc": "B2-TEXT",
+        "page": 6,
+        "start": 0,
+        "end": 161,
+        "text": "When excessive current passes through a circuit breaker, an internal electromagnet becomes strong enough to trip the internal switch open, stopping current flow.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U1-Q004": [
+      {
+        "doc": "B2-TEXT",
+        "page": 11,
+        "start": 0,
+        "end": 163,
+        "text": "Connecting all grounds in an audio system physically to one common point prevents stray noise from building up between components, ensuring clearer communications.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U1-Q005": [
+      {
+        "doc": "B2-TEXT",
+        "page": 12,
+        "start": 0,
+        "end": 146,
+        "text": "Resistance varies directly with length and inversely with cross-sectional area, so making a resistor longer and narrower increases its resistance.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U1-Q006": [
+      {
+        "doc": "B2-TEXT",
+        "page": 25,
+        "start": 0,
+        "end": 156,
+        "text": "Because inductive reactance (XL = 2πfL) is directly proportional to frequency, decreasing input frequency reduces XL and increases total AC circuit current.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U1-Q007": [
+      {
+        "doc": "B2-TEXT",
+        "page": 28,
+        "start": 0,
+        "end": 169,
+        "text": "On a relay, NO and NC indicate the resting condition of the contacts when de-energized: NO contacts interrupt current and NC contacts conduct current without coil power.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U1-Q008": [
+      {
+        "doc": "B2-TEXT",
+        "page": 36,
+        "start": 0,
+        "end": 152,
+        "text": "An ideal transformer conserves power (Pin = Pout): stepping voltage up in the secondary always reduces secondary current by the same turns-ratio factor.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U1-Q009": [
+      {
+        "doc": "B2-TEXT",
+        "page": 45,
+        "start": 0,
+        "end": 217,
+        "text": "In DC operation a capacitor charges to the applied voltage and then blocks further current because no potential difference remains, whereas in AC operation changing polarity causes continuous charging and discharging.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U1-Q010": [
+      {
+        "doc": "B2-TEXT",
+        "page": 49,
+        "start": 0,
+        "end": 203,
+        "text": "Forward biasing a PN junction connects the positive source terminal to P-type material and negative to N-type material, neutralizing barrier ions to reduce junction resistance and allow majority current.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U1-Q011": [
+      {
+        "doc": "B2-TEXT",
+        "page": 4,
+        "start": 0,
+        "end": 161,
+        "text": "Arrows placed on schematic wires serve as signal flow indicators, letting a technician immediately see the direction in which a signal moves through the circuit.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U1-Q012": [
+      {
+        "doc": "B2-TEXT",
+        "page": 6,
+        "start": 0,
+        "end": 172,
+        "text": "A double-pole double-throw (DPDT) switch mechanically ties two isolated poles together so both signal lines can be switched simultaneously from one radio system to another.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U1-Q013": [
+      {
+        "doc": "B2-TEXT",
+        "page": 8,
+        "start": 0,
+        "end": 152,
+        "text": "Batteries convert chemical energy into electrical energy and serve as a Direct Current voltage (VDC) source for electronic circuits and portable radios.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U1-Q014": [
+      {
+        "doc": "B2-TEXT",
+        "page": 15,
+        "start": 0,
+        "end": 160,
+        "text": "Rheostats use metallic elements for average currents, carbon elements for very small currents, and electrolytic (conducting liquid) elements for large currents.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U1-Q015": [
+      {
+        "doc": "B2-TEXT",
+        "page": 20,
+        "start": 0,
+        "end": 194,
+        "text": "Magnetic lines of force always form complete loops traveling north to south outside the magnet and south to north inside, never cross each other, and pass most easily through magnetic materials.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U1-Q016": [
+      {
+        "doc": "B2-TEXT",
+        "page": 29,
+        "start": 0,
+        "end": 188,
+        "text": "In an automobile starter circuit, a low-current ignition switch energizes the starting relay/solenoid coil so its plunger closes heavy contacts that carry very large starter motor current.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U1-Q017": [
+      {
+        "doc": "B2-TEXT",
+        "page": 32,
+        "start": 0,
+        "end": 163,
+        "text": "AF and power transformers use laminated iron cores made of thin varnished sheets, whereas RF transformers (20 kHz to 300 GHz) use powdered iron cores or air cores.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U1-Q018": [
+      {
+        "doc": "B2-TEXT",
+        "page": 48,
+        "start": 0,
+        "end": 205,
+        "text": "During PN junction formation, electrons diffuse from N to P and recombine with holes, leaving immobile positive ions on the N side and negative ions on the P side that form a carrier-free depletion region.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U1-Q019": [
+      {
+        "doc": "B2-TEXT",
+        "page": 55,
+        "start": 0,
+        "end": 185,
+        "text": "A seven-segment display arranges seven LEDs in a figure-8 pattern, whereas a 5-column by 7-row dot matrix display uses more LEDs to form full alphanumeric letters, numbers, and symbols.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U1-Q020": [
+      {
+        "doc": "B2-TEXT",
+        "page": 59,
+        "start": 0,
+        "end": 232,
+        "text": "Transistors have a negative temperature coefficient: rising temperature lowers junction resistance and increases current, which can shift bias toward saturation or cutoff without heat sinks, cooling fans, or stabilization circuitry.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U2-Q001": [
+      {
+        "doc": "B2-TEXT",
+        "page": 66,
+        "start": 0,
+        "end": 141,
+        "text": "A lithium-ion cell has a nominal voltage of about 3.0V per cell, varying from roughly 2.7V when discharged to about 4.23V when fully charged.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U2-Q002": [
+      {
+        "doc": "B2-TEXT",
+        "page": 73,
+        "start": 0,
+        "end": 182,
+        "text": "In a rotating-field alternator, the stator coils act as the armature supplying output voltage while the rotor creates the moving magnetic field, eliminating arcing under heavy loads.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U2-Q003": [
+      {
+        "doc": "B2-TEXT",
+        "page": 75,
+        "start": 0,
+        "end": 159,
+        "text": "After sensing a sustained utility outage, the ATS starts the emergency generator and transfers the load in 5–10 seconds once the generator produces full power.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U2-Q004": [
+      {
+        "doc": "B2-TEXT",
+        "page": 79,
+        "start": 0,
+        "end": 140,
+        "text": "Because a full-wave bridge rectifier uses both alternations of the AC input, its pulsating DC output frequency is twice the input frequency.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U2-Q005": [
+      {
+        "doc": "B2-TEXT",
+        "page": 82,
+        "start": 0,
+        "end": 147,
+        "text": "An inductor-capacitor (LC) filter does not significantly reduce DC output voltage like an RC filter and produces the smallest ripple at the output.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U2-Q006": [
+      {
+        "doc": "B2-TEXT",
+        "page": 83,
+        "start": 0,
+        "end": 171,
+        "text": "If the filter input voltage decreases in a shunt regulator, decreasing Zener current reduces the voltage drop across series resistor R1, keeping the load voltage constant.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U2-Q007": [
+      {
+        "doc": "B2-TEXT",
+        "page": 64,
+        "start": 0,
+        "end": 107,
+        "text": "A standard 9V battery contains six 1.5V cells connected in series to yield a combined nominal output of 9V.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U2-Q008": [
+      {
+        "doc": "B2-TEXT",
+        "page": 74,
+        "start": 0,
+        "end": 159,
+        "text": "A three-phase alternator spaces three single-phase windings 120° out of phase, and generator available output power is usually rated in kilovolt-amperes (kVA).",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U2-Q009": [
+      {
+        "doc": "B2-TEXT",
+        "page": 75,
+        "start": 0,
+        "end": 173,
+        "text": "During normal operation, utility AC powers connected loads directly and feeds the UPS embedded battery charger, which converts AC to DC to keep the internal battery charged.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U2-Q010": [
+      {
+        "doc": "B2-TEXT",
+        "page": 79,
+        "start": 0,
+        "end": 137,
+        "text": "Half-wave rectifiers are inefficient because the diode blocks one half of each AC cycle, causing output voltage to be zero half the time.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U2-Q011": [
+      {
+        "doc": "B2-TEXT",
+        "page": 81,
+        "start": 0,
+        "end": 185,
+        "text": "Placed across the rectifier output, a filter capacitor resists voltage changes by charging as input rises and discharging through the load as input falls, keeping load voltage steadier.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U2-Q012": [
+      {
+        "doc": "B2-TEXT",
+        "page": 82,
+        "start": 0,
+        "end": 190,
+        "text": "The output voltage of a power source can change either when input voltage varies or when load resistance and current draw change, which is why sensitive circuits require a voltage regulator.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U3-Q001": [
+      {
+        "doc": "B2-TEXT",
+        "page": 86,
+        "start": 0,
+        "end": 161,
+        "text": "Decreasing forward bias on an NPN transistor from 0.6 V to 0.5 V reduces electron flow, causing transistor resistance to increase and IE, IB, and IC to decrease.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U3-Q002": [
+      {
+        "doc": "B2-TEXT",
+        "page": 89,
+        "start": 0,
+        "end": 158,
+        "text": "In a Common Emitter example with a 10 V output difference and a 0.2 V input difference, dividing output change by input change produces a unitless gain of 50.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U3-Q003": [
+      {
+        "doc": "B2-TEXT",
+        "page": 90,
+        "start": 0,
+        "end": 147,
+        "text": "Class A amplifiers conduct during the full 360-degree (100%) input cycle, achieving the highest fidelity while remaining the least efficient class.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U3-Q004": [
+      {
+        "doc": "B2-TEXT",
+        "page": 93,
+        "start": 0,
+        "end": 163,
+        "text": "When the input signal is applied to the emitter and the output is taken from the collector, the remaining element is the base, forming a Common Base configuration.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U3-Q005": [
+      {
+        "doc": "B2-TEXT",
+        "page": 97,
+        "start": 0,
+        "end": 165,
+        "text": "Direct coupling connects the output of one amplifier stage straight to the input of the next without capacitors or transformers, passing DC and very low frequencies.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U3-Q006": [
+      {
+        "doc": "B2-TEXT",
+        "page": 103,
+        "start": 0,
+        "end": 176,
+        "text": "A solid-state relay uses a primary light-emitting diode optically coupled to a photodiode array, which generates the gate-to-source voltage that turns on the secondary MOSFETs.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U3-Q007": [
+      {
+        "doc": "B2-TEXT",
+        "page": 87,
+        "start": 0,
+        "end": 148,
+        "text": "Connecting dropping resistor RD between VCC and the base forms a voltage divider with emitter-base resistance REB to develop the 0.6 V forward bias.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U3-Q008": [
+      {
+        "doc": "B2-TEXT",
+        "page": 89,
+        "start": 0,
+        "end": 152,
+        "text": "When both amplifiers receive a 100 V, 60 Hz signal, an output of 98 V at 59 Hz is closer to the input than 90 V at 55 Hz, demonstrating higher fidelity.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U3-Q009": [
+      {
+        "doc": "B2-TEXT",
+        "page": 91,
+        "start": 0,
+        "end": 148,
+        "text": "Class C amplifiers conduct for less than half of the input cycle, offering the highest efficiency for brief, repeated pulses such as a strobe light.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U3-Q010": [
+      {
+        "doc": "B2-TEXT",
+        "page": 96,
+        "start": 0,
+        "end": 160,
+        "text": "The Common Collector amplifier specializes in current and power amplification with voltage gain always less than 1, excellent stability, and an in-phase output.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U3-Q011": [
+      {
+        "doc": "B2-TEXT",
+        "page": 100,
+        "start": 0,
+        "end": 160,
+        "text": "Cooling fans remove heat from larger components and areas, with maximum airflow and motor power requirements serving as the most important motor specifications.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U3-Q012": [
+      {
+        "doc": "B2-TEXT",
+        "page": 102,
+        "start": 0,
+        "end": 218,
+        "text": "Field-Effect Transistors excel as buffers, isolators, and low-noise tuner stages because they offer high input resistance, low output resistance, lower noise, radiation immunity, and better thermal stability than BJTs.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U4-Q001": [
+      {
+        "doc": "B2-TEXT",
+        "page": 106,
+        "start": 0,
+        "end": 135,
+        "text": "Damping is the steady decrease in oscillation amplitude caused by internal resistance; regenerative feedback compensates for this loss.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U4-Q002": [
+      {
+        "doc": "B2-TEXT",
+        "page": 107,
+        "start": 0,
+        "end": 166,
+        "text": "Two solutions to crystal temperature drift are enclosing the quartz crystal in an electronically regulated oven or using a temperature-compensated crystal oscillator.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U4-Q003": [
+      {
+        "doc": "B2-TEXT",
+        "page": 110,
+        "start": 0,
+        "end": 163,
+        "text": "While audio generators span 20 Hz to 20 kHz, many radios are built to pass voice frequencies between 300 Hz and 3.5 kHz and suppress frequencies outside that band.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U4-Q004": [
+      {
+        "doc": "B2-TEXT",
+        "page": 114,
+        "start": 0,
+        "end": 169,
+        "text": "Monostable (one-shot) multivibrators maintain one stable state, fire one pulse per trigger, and are used extensively in radar timing, computer delay, and gated circuits.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U4-Q005": [
+      {
+        "doc": "B2-TEXT",
+        "page": 112,
+        "start": 0,
+        "end": 159,
+        "text": "Opening and closing a switching circuit for equal lengths of time produces a square wave, whereas unequal open and closed intervals produce a rectangular wave.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U4-Q006": [
+      {
+        "doc": "B2-TEXT",
+        "page": 109,
+        "start": 0,
+        "end": 152,
+        "text": "When the actual VCO frequency does not match the computer control signal, the Phase Lock Loop sends an error or tuning voltage to retune the oscillator.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U4-Q007": [
+      {
+        "doc": "B2-TEXT",
+        "page": 111,
+        "start": 0,
+        "end": 148,
+        "text": "Rubidium gas cell oscillators use atomic resonance at 6,834,682,608 Hz sensed by a photo detector and drift approximately 1 microsecond in 24 hours.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U4-Q008": [
+      {
+        "doc": "B2-TEXT",
+        "page": 115,
+        "start": 0,
+        "end": 149,
+        "text": "Used widely as flip-flops in digital binary counters, a bistable multivibrator holds two stable states and divides a 5 kHz input PRF down to 2.5 kHz.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U5-Q001": [
+      {
+        "doc": "B2-TEXT",
+        "page": 119,
+        "start": 0,
+        "end": 151,
+        "text": "In digital circuits, logic level High (1) is the most positive voltage such as +5V, while logic level Low (0) is the least positive voltage such as 0V.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U5-Q002": [
+      {
+        "doc": "B2-TEXT",
+        "page": 120,
+        "start": 0,
+        "end": 145,
+        "text": "A gate with a negation indicator circle on any input is an Inhibited Gate, whereas a gate with a negation circle on its output is a Negated Gate.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U5-Q003": [
+      {
+        "doc": "B2-TEXT",
+        "page": 121,
+        "start": 0,
+        "end": 127,
+        "text": "A NAND gate produces a logic level Low only when all inputs are High; if any input is Low, the output remains logic level High.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U5-Q004": [
+      {
+        "doc": "B2-TEXT",
+        "page": 125,
+        "start": 0,
+        "end": 151,
+        "text": "For a three-input AND gate, the output waveform is logic level 1 only during the time interval where all three inputs are simultaneously logic level 1.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U5-Q005": [
+      {
+        "doc": "B2-TEXT",
+        "page": 119,
+        "start": 0,
+        "end": 136,
+        "text": "The number of input combinations in a truth table equals 2^n, where n is the number of inputs; a four-input gate requires 2^4 = 16 rows.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U5-Q006": [
+      {
+        "doc": "B2-TEXT",
+        "page": 123,
+        "start": 0,
+        "end": 134,
+        "text": "An Exclusive OR (XOR) gate always has two inputs and outputs a logic level High only when the two inputs are at opposite logic levels.",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U5-Q007": [
+      {
+        "doc": "B2-TEXT",
+        "page": 124,
+        "start": 0,
+        "end": 138,
+        "text": "A buffer does not alter the logic state (1 in yields 1 out), whereas an inverter complements the input by 180 degrees (1 in yields 0 out).",
+        "cleaned": true
+      }
+    ],
+    "B2-X-U5-Q008": [
+      {
+        "doc": "B2-TEXT",
+        "page": 128,
+        "start": 0,
+        "end": 121,
+        "text": "Logic gates can be arranged and cascaded into practical digital circuits including alarm systems, adders, and RAM memory.",
+        "cleaned": true
+      }
+    ]
+  }
+}

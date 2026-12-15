@@ -45,16 +45,47 @@ function bindSectionChoices(name, onChange) {
   choices.forEach(input => { input.onchange = update; });
   update();
 }
+// Clear block-local UI filters and selections when switching blocks so state never leaks across blocks.
+function resetBlockUiState() {
+  shared.glossEntry = null;
+  shared.glossQuery = '';
+  shared.glossSection = 0;
+  shared.glossReturn = null;
+  shared.drillState = null;
+  shared.pickSetId = null;
+  shared.flashSetId = null;
+}
+
 // Open a block with every unit selected, loading its question file on demand if needed.
 async function chooseGroup(id, next = 'units') {
   if (!blockQuestionsLoaded(id) && !await loadBlockQuestions(id)) {
     notice('Block study content could not be loaded. Check the connection and try again.');
-    return;
+    return false;
   }
+  const changed = shared.groupId !== id;
   shared.groupId = id;
+  noteGroup(id);
   shared.sections = allSections();
+  if (changed) resetBlockUiState();
   if (next === 'not-understood-setup') shared.quizScope = 'all';
   navigate(next);
+  return true;
+}
+
+function bindBlockSwitcher(dest) {
+  main.querySelectorAll('[data-switch-block]').forEach(input => {
+    input.onchange = async () => {
+      const id = Number(input.dataset.switchBlock);
+      if (Number.isInteger(id) && id !== shared.groupId) {
+        const ok = await chooseGroup(id, dest);
+        if (!ok) {
+          main.querySelectorAll('[data-switch-block]').forEach(r => {
+            r.checked = Number(r.dataset.switchBlock) === shared.groupId;
+          });
+        }
+      }
+    };
+  });
 }
 /** Draw the Blocks screen and bind it: open a block, the readiness buttons, one open block at a time, For Review and Resume. */
 export function renderGroups() {
@@ -142,7 +173,8 @@ export function renderHub() {
   const missedCount = notUnderstoodQuestions(shared.bank, shared.understanding, allSections(), block.id).length;
   const flaggedCount = collectFlaggedItems(shared.flags, shared.bank, block.id).length;
   const srsDueCount = shared.glossary?.entries ? buildDrillQueue(shared.glossary.entries, block.id, { includeAll: false }).queue.length : 0;
-  main.innerHTML = screens.studyHubHtml({ block, missedCount, flaggedCount, srsDueCount });
+  main.innerHTML = screens.studyHubHtml({ block, blocks: shared.bank.blocks, missedCount, flaggedCount, srsDueCount });
+  bindBlockSwitcher('units');
   const go = { questions: 'mode', cards: 'cards-setup', drill: 'drill', missed: 'missed', flagged: 'flagged' };
   main.querySelectorAll('[data-study]').forEach(b => b.onclick = async () => {
     const dest = go[b.dataset.study];
@@ -159,7 +191,8 @@ export function renderLearnHub() {
   const block = currentGroup();
   const hasScholar = unitsOf(shared.scholar, block.id).length > 0;
   const glossaryCount = (shared.glossary?.entries || []).filter(e => e.block === block.id).length;
-  main.innerHTML = learnHubHtml({ block, scholar: hasScholar, glossaryCount });
+  main.innerHTML = learnHubHtml({ block, blocks: shared.bank.blocks, scholar: hasScholar, glossaryCount });
+  bindBlockSwitcher('learn');
   if ($('#scholar-open')) $('#scholar-open').onclick = () => openScholar(null, null, block.id, null, null, true);
   if ($('#glossary-open')) {
     if (!shared.glossary) $('#glossary-open').setAttribute('disabled', '');
@@ -171,7 +204,8 @@ export function renderLearnHub() {
 export function renderExamHub() {
   const block = currentGroup();
   const hasExamResults = Boolean(shared.exam?.submitted && shared.exam.block === block.id);
-  main.innerHTML = examHubHtml({ block, examSetup: examSetupMarkup(), hasExamResults });
+  main.innerHTML = examHubHtml({ block, blocks: shared.bank.blocks, examSetup: examSetupMarkup(), hasExamResults });
+  bindBlockSwitcher('exam-hub');
   const next = formStatus(shared.examCycles, formsFor(shared.bank, block.id), block.id).next;
   const enough = next || standardPool(shared.bank.questions, block.id).length >= EXAM.size;
   $('#mode-next').disabled = !enough;

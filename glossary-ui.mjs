@@ -32,7 +32,9 @@ const glossQuestions=e=>e.questionIds.map(id=>shared.bank.questions.find(q=>q.id
  */
 export function renderGlossary() {
   if(!shared.glossary){navigate('units');return;}
-  const entry=shared.glossEntry?shared.glossary.byId.get(shared.glossEntry):null;
+  const rawEntry=shared.glossEntry?shared.glossary.byId.get(shared.glossEntry):null;
+  const entry=rawEntry&&rawEntry.block===shared.groupId?rawEntry:null;
+  if(rawEntry&&!entry)shared.glossEntry=null;
   const card=entry&&cardForQuestion(catalogCards(),entry.sourceId);
   const save=card?saveButton({id:'gloss-save',key:cardKey(card),saved:manualHas(shared.cardSets,card)}):'';
   // the entry's card Flag at the far right of the Source row, as on the card back (same flag key and dialog).

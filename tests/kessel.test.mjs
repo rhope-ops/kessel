@@ -160,9 +160,12 @@ test('built Block 1 bank, excerpts, glossary, Scholar, and psychometrics pass in
   }
 });
 
-test('Scholar RF and electronics SVG icons render cleanly and Block 1 uses zero mismatched IT icons', async () => {
+test('Scholar RF and electronics SVG icons render cleanly and Blocks 1–2 use zero mismatched IT icons', async () => {
   const { ICONS, pictureSvg } = await import('../pictures-svg.mjs');
-  const rfIcons = ['antenna', 'radio', 'battery', 'resistor', 'capacitor', 'inductor', 'fuse', 'breaker', 'wave', 'meter', 'scope', 'atom', 'bolt', 'generator', 'calc'];
+  const rfIcons = [
+    'antenna', 'radio', 'battery', 'resistor', 'capacitor', 'inductor', 'fuse', 'breaker', 'wave', 'meter', 'scope', 'atom', 'bolt', 'generator', 'calc',
+    'diode', 'transistor', 'amplifier', 'transformer', 'relay', 'crystal', 'gate', 'lamp', 'ground'
+  ];
   for (const t of rfIcons) {
     assert.ok(ICONS.includes(t), `Missing icon ${t} in ICONS`);
     const pic = { kind: 'steps', alt: t, scene: { nodes: [{ id: 'n1', type: t, x: 100, y: 100, label: t }], links: [] }, steps: [{ caption: t, light: ['n1'] }] };
@@ -170,7 +173,8 @@ test('Scholar RF and electronics SVG icons render cleanly and Block 1 uses zero 
     assert.match(svg, /class="pic-shape"/, `Icon ${t} must draw a .pic-shape element`);
   }
   const s1 = JSON.parse(fs.readFileSync(path.join(ROOT, 'scholar-B1.json'), 'utf8'));
-  const items = Object.values(s1.units).flat();
+  const s2 = JSON.parse(fs.readFileSync(path.join(ROOT, 'scholar-B2.json'), 'utf8'));
+  const items = [...Object.values(s1.units).flat(), ...Object.values(s2.units).flat()];
   const legacyIt = new Set(['pc', 'router', 'server', 'switch', 'cloud']);
   for (const item of items) {
     for (const n of item.picture.scene.nodes) {
@@ -178,4 +182,147 @@ test('Scholar RF and electronics SVG icons render cleanly and Block 1 uses zero 
     }
   }
 });
+
+test('built Block 2 bank, excerpts, glossary, Scholar, and psychometrics pass invariants', async () => {
+  const blocks = discoverBlocks(path.join(ROOT, 'content'));
+  assert.ok(blocks.includes(2), 'Block 2 should be discovered');
+  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'questions.json'), 'utf8'));
+  assert.ok(catalog.blocks.some(b => b.id === 2 && b.title === 'Specialized Circuits'), 'Catalog must include Block 2');
+  const b2 = JSON.parse(fs.readFileSync(path.join(ROOT, 'questions-B2.json'), 'utf8'));
+  assert.ok(b2.questions.length >= 240, `Expected >=240 active B2 questions, got ${b2.questions.length}`);
+  assert.equal(b2.examForms.forms.A.length, 30);
+  assert.equal(b2.examForms.forms.B.length, 30);
+  for (const q of b2.questions) {
+    assert.doesNotMatch(q.stem, /Table\s+\d|Unit\s+\d|Figure\s+\d/i, `Self-referential stem in ${q.id}`);
+    const c = q.answers.find(a => a.id === q.correctAnswerId).text;
+    const dists = q.answers.filter(a => a.id !== q.correctAnswerId).map(a => a.text);
+    const avgD = dists.reduce((s, t) => s + t.length, 0) / dists.length;
+    assert.ok(c.length / Math.max(1, avgD) < 1.8, `Length ratio >= 1.8x in ${q.id}`);
+  }
+  const s2 = JSON.parse(fs.readFileSync(path.join(ROOT, 'scholar-B2.json'), 'utf8'));
+  const sIdx = JSON.parse(fs.readFileSync(path.join(ROOT, 'scholar.json'), 'utf8'));
+  const { restoreScholar, addScholarBlock } = await import('../scholar-data.mjs');
+  const restored = restoreScholar(sIdx);
+  assert.ok(restored, 'scholar.json must pass restoreScholar()');
+  const merged = addScholarBlock(restored, s2);
+  assert.ok(merged, 'scholar-B2.json must pass addScholarBlock()');
+  assert.equal(Object.keys(merged.blocks['2']).length, 5, 'All 5 Block 2 units must load in Scholar');
+  const items = Object.values(s2.units).flat();
+  assert.ok(items.length >= 35, `Expected >=35 Block 2 Scholar items, got ${items.length}`);
+  for (const item of items) {
+    assert.equal(pictureProblem(item.picture), null, `Invalid picture for ${item.entry}`);
+  }
+});
+
+test('multi-block UI renders Block 1 and Block 2 cards and hub block switcher', async () => {
+  const { blocksHtml } = await import('../screens.mjs');
+  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'questions.json'), 'utf8'));
+  const html = blocksHtml({ bank: { ...catalog, questions: [] }, nickname: '', open: false, understanding: {}, missedReview: null, stats: { questions: {} }, current: 2 });
+  assert.match(html, /Block 1/);
+  assert.match(html, /Career Field Fundamentals/);
+  assert.match(html, /Block 2/);
+  assert.match(html, /Specialized Circuits/);
+  const b2 = catalog.blocks.find(b => b.id === 2);
+  for (const hub of [
+    studyHubHtml({ block: b2, blocks: catalog.blocks }),
+    learnHubHtml({ block: b2, blocks: catalog.blocks, scholar: true, glossaryCount: 84 }),
+    examHubHtml({ block: b2, blocks: catalog.blocks, examSetup: '<div>Exam</div>' }),
+  ]) {
+    assert.match(hub, /data-switch-block="1"/, 'Hub switcher must include Block 1');
+    assert.match(hub, /data-switch-block="2" checked/, 'Hub switcher must mark active Block 2 checked');
+  }
+});
+
+test('strict Block 1 and Block 2 scoping prevents cross-block leakage across questions, exams, flags, missed, drill, glossary, and Scholar', async () => {
+  const { eligible, questionsForMode } = await import('../engine.mjs');
+  const { startExam } = await import('../exam.mjs');
+  const { buildDrillQueue } = await import('../drill-ui.mjs');
+  const { restoreGlossary, findLinks, popover } = await import('../glossary.mjs');
+  const { restoreScholar, addScholarBlock } = await import('../scholar-data.mjs');
+  const { itemForEntry } = await import('../scholar.mjs');
+
+  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'questions.json'), 'utf8'));
+  const b1 = JSON.parse(fs.readFileSync(path.join(ROOT, 'questions-B1.json'), 'utf8'));
+  const b2 = JSON.parse(fs.readFileSync(path.join(ROOT, 'questions-B2.json'), 'utf8'));
+  const allQs = [...b1.questions, ...b2.questions];
+
+  // 1. Practice/Hard question pools never mix blocks
+  const b1Std = eligible(questionsForMode(allQs, 'Unassisted'), [1, 2, 3, 4, 5, 6], 'Slides and Text', 1);
+  const b2Std = eligible(questionsForMode(allQs, 'Unassisted'), [1, 2, 3, 4, 5], 'Slides and Text', 2);
+  const b1Hard = eligible(questionsForMode(allQs, 'Hard'), [1, 2, 3, 4, 5, 6], 'Slides and Text', 1);
+  const b2Hard = eligible(questionsForMode(allQs, 'Hard'), [1, 2, 3, 4, 5], 'Slides and Text', 2);
+  assert.ok(b1Std.length > 0 && b1Std.every(q => q.block === 1));
+  assert.ok(b2Std.length > 0 && b2Std.every(q => q.block === 2));
+  assert.ok(b1Hard.length > 0 && b1Hard.every(q => q.block === 1));
+  assert.ok(b2Hard.length > 0 && b2Hard.every(q => q.block === 2));
+
+  // 2. Exam Forms A & B strictly scoped to their block
+  for (const [blk, data] of [[1, b1], [2, b2]]) {
+    for (const form of ['A', 'B']) {
+      const ex = startExam(allQs, { version: catalog.version, block: blk, form, formIds: data.examForms.forms[form], now: 1_000_000, id: `ex-${blk}-${form}` });
+      assert.equal(ex.pool.length, 30);
+      assert.ok(ex.pool.every(qid => allQs.find(q => q.id === qid)?.block === blk), `Exam B${blk} Form ${form} leaked another block`);
+    }
+  }
+
+  // 3. Flagged items exclude unloaded other-block flags (regression for lazy per-block loading)
+  const flags = {
+    'v1/B1-U1-Q001': reviewFlag({ version: 'v1', question: b1.questions[0], questionFlag: true, note: 'B1 note' }),
+    'v1/B2-U1-Q001': reviewFlag({ version: 'v1', question: b2.questions[0], questionFlag: true, note: 'B2 note' }),
+  };
+  const b1OnlyBank = { version: 'v1', questions: b1.questions };
+  const b2OnlyBank = { version: 'v1', questions: b2.questions };
+  const b1Flags = collectFlaggedItems(flags, b1OnlyBank, 1);
+  const b2Flags = collectFlaggedItems(flags, b2OnlyBank, 2);
+  assert.equal(b1Flags.length, 1, 'Block 1 flags must exclude unloaded Block 2 flags');
+  assert.equal(b1Flags[0].question.id, 'B1-U1-Q001');
+  assert.equal(b2Flags.length, 1, 'Block 2 flags must exclude unloaded Block 1 flags');
+  assert.equal(b2Flags[0].question.id, 'B2-U1-Q001');
+
+  // 4. Missed list strictly scoped to block
+  const missedHtmlB1 = missedListScreenHtml({ bank: { questions: allQs }, block: { id: 1 }, missedIds: [b1.questions[0].id, b2.questions[0].id] });
+  assert.match(missedHtmlB1, /Practice 1 missed question/);
+  assert.doesNotMatch(missedHtmlB1, new RegExp(b2.questions[0].stem.slice(0, 25).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
+
+  // 5. SRS Drill & Glossary strictly scoped to block
+  const gRaw = JSON.parse(fs.readFileSync(path.join(ROOT, 'glossary.json'), 'utf8'));
+  const g = restoreGlossary(gRaw);
+  const d1 = buildDrillQueue(g.entries, 1, { includeAll: true }).queue;
+  const d2 = buildDrillQueue(g.entries, 2, { includeAll: true }).queue;
+  assert.ok(d1.length > 0 && d1.every(e => e.block === 1));
+  assert.ok(d2.length > 0 && d2.every(e => e.block === 2));
+  assert.equal(popover(g, 'acr:AFSC', { block: 2 }), null, 'Block 1 acronym AFSC must not resolve in Block 2');
+  assert.equal(popover(g, 'acr:MOSFET', { block: 1 }), null, 'Block 2 acronym MOSFET must not resolve in Block 1');
+  assert.equal(findLinks(g, 'The MOSFET and VCO drive the circuit.', { block: 1 }).length, 0, 'Block 2 terms must not link inside Block 1 text');
+  assert.equal(findLinks(g, 'Check DAFECD and CFETP training standards.', { block: 2 }).length, 0, 'Block 1 terms must not link inside Block 2 text');
+
+  // 6. Scholar strictly scoped to block
+  const sIdx = JSON.parse(fs.readFileSync(path.join(ROOT, 'scholar.json'), 'utf8'));
+  const s1 = JSON.parse(fs.readFileSync(path.join(ROOT, 'scholar-B1.json'), 'utf8'));
+  const s2 = JSON.parse(fs.readFileSync(path.join(ROOT, 'scholar-B2.json'), 'utf8'));
+  const sch = addScholarBlock(addScholarBlock(restoreScholar(sIdx), s1), s2);
+  assert.equal(itemForEntry(sch, 2, 'afsc'), null, 'Block 1 Scholar entry must not resolve in Block 2');
+  assert.equal(itemForEntry(sch, 1, 'pn-junction-diodes'), null, 'Block 2 Scholar entry must not resolve in Block 1');
+});
+
+test('runtime storage.mjs validateBank and mergeBlockQuestions accept every built block and 100% of active questions resolve Key Terms', async () => {
+  const { validateBank, mergeBlockQuestions } = await import('../storage.mjs');
+  const { restoreGlossary, keyTerms } = await import('../glossary.mjs');
+  const catalog = validateBank(JSON.parse(fs.readFileSync(path.join(ROOT, 'questions.json'), 'utf8')));
+  const blocks = discoverBlocks(path.join(ROOT, 'content'));
+  const g = restoreGlossary(JSON.parse(fs.readFileSync(path.join(ROOT, 'glossary.json'), 'utf8')));
+  assert.ok(g, 'glossary.json must pass restoreGlossary()');
+  for (const b of blocks) {
+    const raw = JSON.parse(fs.readFileSync(path.join(ROOT, `questions-B${b}.json`), 'utf8'));
+    mergeBlockQuestions(catalog, raw);
+    const blockQs = catalog.questions.filter(q => q.block === b);
+    assert.ok(blockQs.length >= 240, `Block ${b} must merge >=240 active questions`);
+    for (const q of blockQs) {
+      assert.ok(keyTerms(g, q).length > 0, `${q.id} returned 0 Key Terms at runtime`);
+    }
+  }
+});
+
+
+
 

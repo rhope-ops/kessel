@@ -383,12 +383,12 @@
         },
         {
           "id": "B1-U1-Q006-A3",
-          "text": "An ability, skill, special qualification, or system designator not restricted to a single AFSC",
+          "text": "A special qualification or skill not limited to one AFSC",
           "rationale": "A prefix identifies a special qualification or ability that can apply across multiple AFSCs, such as T for Formal Training Instructor."
         },
         {
           "id": "B1-U1-Q006-A4",
-          "text": "Equipment or functions restricted exclusively to one specialty",
+          "text": "Equipment or functions tied to a single enlisted specialty",
           "rationale": "Equipment or functions tied to a single specialty are identified by a suffix (shred out), not a prefix."
         }
       ],
@@ -421,22 +421,22 @@
       "answers": [
         {
           "id": "B1-U1-Q007-A1",
-          "text": "It indicates that the Airman has merged into the Superintendent tier",
+          "text": "It shows the Airman has merged into the Superintendent tier",
           "rationale": "At the 9-level (SMSgt), 1D7XX specialties drop their suffixes and merge into 1D791."
         },
         {
           "id": "B1-U1-Q007-A2",
-          "text": "It is a suffix (shred out) identifying specific equipment or functions within a single specialty",
+          "text": "It is a shred-out suffix identifying specific equipment or roles",
           "rationale": "The suffix R designates the RF Transmissions shred out within the 1D7X2 specialty."
         },
         {
           "id": "B1-U1-Q007-A3",
-          "text": "It denotes the Career Field Subdivision for Defense",
+          "text": "It denotes the Career Field Subdivision for Cyber Defense",
           "rationale": "The Career Field Subdivision is shown by the third character (7 in 1D7)."
         },
         {
           "id": "B1-U1-Q007-A4",
-          "text": "It is a prefix showing cross-specialty instructor qualification",
+          "text": "It is a prefix denoting cross-specialty instructor duties",
           "rationale": "A prefix appears before the five base characters and applies across multiple AFSCs."
         }
       ],
@@ -757,7 +757,7 @@
       "answers": [
         {
           "id": "B1-U1-Q014-A1",
-          "text": "STS, AFJQS, and AFQTP",
+          "text": "The STS, AFJQS, and AFQTP documents",
           "rationale": "Core tasks, knowledge items, and skill requirements in the STS, AFJQS, and AFQTP are used to create the COL."
         },
         {
@@ -1300,17 +1300,17 @@
         },
         {
           "id": "B1-U2-Q003-A2",
-          "text": "Notify your supervisor",
+          "text": "Notify your supervisor promptly before duty",
           "rationale": "DAFMAN 91-203 requires personnel to notify their supervisor of any medical condition or medication that could interfere with safe performance of assigned duties."
         },
         {
           "id": "B1-U2-Q003-A3",
-          "text": "Wait until the next annual physical exam to mention it",
+          "text": "Wait until your next annual physical exam",
           "rationale": "Supervisors must be notified promptly whenever a condition or medication could affect safe task execution."
         },
         {
           "id": "B1-U2-Q003-A4",
-          "text": "File an AF Form 457 with Bioenvironmental Engineering",
+          "text": "Submit an AF Form 457 to Bioenvironmental",
           "rationale": "AF Form 457 reports workplace hazards or exposure incidents; medical conditions affecting safe work are reported directly to your supervisor."
         }
       ],
@@ -1560,17 +1560,17 @@
         },
         {
           "id": "B1-U2-Q008-A2",
-          "text": "Frequency of the transmitter, antenna height, and distance from the tower",
+          "text": "Transmitter frequency, antenna height, and tower distance",
           "rationale": "Those factors relate to RF radiation exposure rather than electric shock severity."
         },
         {
           "id": "B1-U2-Q008-A3",
-          "text": "Equipment brand, ambient humidity, and age of the power cord",
+          "text": "Equipment brand, room humidity, and age of the power cord",
           "rationale": "Unit 2 specifically identifies current amount, exposure duration, and the body's physical condition."
         },
         {
           "id": "B1-U2-Q008-A4",
-          "text": "Amount of electricity flowing through the body, duration of exposure, and the body's physical condition",
+          "text": "Current amount, exposure duration, and physical condition",
           "rationale": "Electric shock severity depends on current amount, duration of exposure, and the physical condition of the person."
         }
       ],
@@ -1704,17 +1704,17 @@
         },
         {
           "id": "B1-U2-Q011-A2",
-          "text": "Instinctively pushing away from the source, causing falls or abrupt impact with fixed objects",
+          "text": "Recoiling away from the source into falls or fixed objects",
           "rationale": "The natural recoil reaction to shock or arc flash can cause falls or violent contact with fixed objects, resulting in serious or fatal injuries."
         },
         {
           "id": "B1-U2-Q011-A3",
-          "text": "Equipment automatically resetting its circuit breaker",
+          "text": "Equipment automatically resetting its tripped circuit breaker",
           "rationale": "A secondary result refers to the human recoil injury (falls or collisions), not breaker operation."
         },
         {
           "id": "B1-U2-Q011-A4",
-          "text": "Filing an AF Form 457 after maintenance completes",
+          "text": "Filing an AF Form 457 report after maintenance is completed",
           "rationale": "Hazard reporting is an administrative follow-up, not a secondary physical injury."
         }
       ],
@@ -1747,12 +1747,12 @@
       "answers": [
         {
           "id": "B1-U2-Q012-A1",
-          "text": "It uses clamps, locks, and tags to secure equipment from being powered on or transmitting during repairs",
+          "text": "Clamps, locks, and tags keep equipment off during repairs",
           "rationale": "LOTO physically secures breaker panels or antenna systems with clamps, locks, and tags so equipment cannot be energized or transmit while work is underway."
         },
         {
           "id": "B1-U2-Q012-A2",
-          "text": "It replaces the need for PPE when working on live circuits",
+          "text": "It replaces required PPE while troubleshooting live gear",
           "rationale": "LOTO is used on deenergized equipment; live work still requires PPE, special tools, and a second person."
         },
         {
@@ -1762,7 +1762,7 @@
         },
         {
           "id": "B1-U2-Q012-A4",
-          "text": "It relies solely on built-in software interlocks to shut down transmitters",
+          "text": "Built-in software interlocks shut down active transmitters",
           "rationale": "Built-in interlocks can fail; LOTO uses physical clamps, locks, and tags."
         }
       ],
@@ -1795,22 +1795,22 @@
       "answers": [
         {
           "id": "B1-U2-Q013-A1",
-          "text": "Two qualified technicians, or one qualified technician and one safety observer qualified in CPR",
+          "text": "Two qualified techs, or one tech plus a CPR-qualified observer",
           "rationale": "Energized maintenance requires two qualified technicians or one qualified technician plus a CPR-qualified safety observer able to render aid, along with proper PPE and special tools."
         },
         {
           "id": "B1-U2-Q013-A2",
-          "text": "One qualified technician working alone with built-in interlocks enabled",
+          "text": "One qualified tech working solo with cabinet interlocks active",
           "rationale": "You must never rely solely on interlocks or work alone on energized equipment."
         },
         {
           "id": "B1-U2-Q013-A3",
-          "text": "One Apprentice technician and a work center training manager",
+          "text": "One Apprentice tech paired with a work center training manager",
           "rationale": "At least one qualified technician plus a second qualified technician or CPR-qualified safety observer is required."
         },
         {
           "id": "B1-U2-Q013-A4",
-          "text": "Three supervisors observing from outside the building",
+          "text": "Three unit supervisors watching remotely from outside the room",
           "rationale": "The second person must be present and qualified in CPR to render immediate aid."
         }
       ],
@@ -1848,17 +1848,17 @@
         },
         {
           "id": "B1-U2-Q014-A2",
-          "text": "Particulate radiation, which causes external arc burns only",
+          "text": "Particulate radiation, which causes external electrical arc burns",
           "rationale": "RF is electromagnetic non-ionizing radiation, not particulate radiation."
         },
         {
           "id": "B1-U2-Q014-A3",
-          "text": "Acoustic radiation, which affects only the inner ear",
+          "text": "Acoustic radiation, which affects sensitive inner-ear membranes",
           "rationale": "RF is electromagnetic energy, not acoustic energy."
         },
         {
           "id": "B1-U2-Q014-A4",
-          "text": "Non-ionizing radiation, which produces heat in body tissues",
+          "text": "Non-ionizing radiation, which produces internal thermal heating",
           "rationale": "RF is non-ionizing radiation that heats body tissues; absorption depends on frequency and body shape and can heat deep tissue with little skin sensation."
         }
       ],
@@ -1954,7 +1954,7 @@
         },
         {
           "id": "B1-U2-Q016-A4",
-          "text": "RF and X-rays",
+          "text": "Radio frequency (RF) and X-rays",
           "rationale": "Although electromagnetic energy spans a wide spectrum, the two radiated hazards of major concern in C-E equipment operations are RF and X-rays."
         }
       ],
@@ -2035,22 +2035,22 @@
       "answers": [
         {
           "id": "B1-U2-Q018-A1",
-          "text": "Dummy loads absorb most of the emitted RF power, keeping immediate work areas free from significant RF power levels",
+          "text": "Dummy loads absorb RF power to keep work areas safe from exposure",
           "rationale": "Operating emitters into dummy loads absorbs most RF energy and prevents personnel from being overexposed during repair and bench testing."
         },
         {
           "id": "B1-U2-Q018-A2",
-          "text": "Dummy loads automatically fill out AF Form 457 when power exceeds PEL",
+          "text": "Dummy loads automatically generate AF Form 457 above PEL limits",
           "rationale": "Dummy loads are passive power-absorbing devices, not reporting tools."
         },
         {
           "id": "B1-U2-Q018-A3",
-          "text": "Dummy loads amplify transmitter output so interference reaches distant receivers",
+          "text": "Dummy loads amplify transmitter output to test distant receivers",
           "rationale": "Dummy loads absorb RF energy rather than radiating or amplifying it."
         },
         {
           "id": "B1-U2-Q018-A4",
-          "text": "Dummy loads replace LOTO clamps on power distribution panels",
+          "text": "Dummy loads replace LOTO clamps on facility distribution panels",
           "rationale": "Dummy loads absorb RF output during testing; LOTO secures power sources during deenergized repairs."
         }
       ],
@@ -2242,12 +2242,12 @@
         },
         {
           "id": "B1-U2-Q022-A3",
-          "text": "DAFMAN 91-203, Chapter 8",
+          "text": "DAFMAN 91-203",
           "rationale": "DAFMAN 91-203 Chapter 8 addresses electrical hazards rather than the overall RM program."
         },
         {
           "id": "B1-U2-Q022-A4",
-          "text": "CFETP 1D7XX, Part I",
+          "text": "CFETP 1D7XX",
           "rationale": "CFETP Part I covers career field training management."
         }
       ],
@@ -2328,22 +2328,22 @@
       "answers": [
         {
           "id": "B1-U3-Q002-A1",
-          "text": "10",
+          "text": "10^0 = 10",
           "rationale": "10 equals 10^1, not 10^0."
         },
         {
           "id": "B1-U3-Q002-A2",
-          "text": "1",
+          "text": "10^0 = 1",
           "rationale": "Any number raised to the zero power equals 1, so 10^0 = 1 and represents base units with no prefix."
         },
         {
           "id": "B1-U3-Q002-A3",
-          "text": "0",
+          "text": "10^0 = 0",
           "rationale": "Any number to the zero power equals 1, not 0."
         },
         {
           "id": "B1-U3-Q002-A4",
-          "text": "0.1",
+          "text": "10^0 = 0.1",
           "rationale": "0.1 equals 10^-1, not 10^0."
         }
       ],
@@ -2568,8 +2568,8 @@
       "answers": [
         {
           "id": "B1-U3-Q007-A1",
-          "text": "0.0502",
-          "rationale": "0.0502 would be 5.02 × 10^-2."
+          "text": "0.502",
+          "rationale": "0.502 equals 5.02 × 10^-1 (moving the decimal left instead of two places right)."
         },
         {
           "id": "B1-U3-Q007-A2",
@@ -2578,7 +2578,7 @@
         },
         {
           "id": "B1-U3-Q007-A3",
-          "text": "5,020",
+          "text": "5020",
           "rationale": "5,020 equals 5.02 × 10^3."
         },
         {
@@ -2808,22 +2808,22 @@
       "answers": [
         {
           "id": "B1-U3-Q012-A1",
-          "text": "Divide the numerical coefficients and ADD the exponents",
+          "text": "Divide the coefficients and ADD both exponents together",
           "rationale": "Adding exponents is the rule for multiplication, not division."
         },
         {
           "id": "B1-U3-Q012-A2",
-          "text": "Divide the numerical coefficients and SUBTRACT the divisor's exponent from the dividend's exponent",
+          "text": "Divide the coefficients and SUBTRACT the divisor exponent",
           "rationale": "For division, divide the coefficients and subtract the denominator (divisor) exponent from the numerator (dividend) exponent."
         },
         {
           "id": "B1-U3-Q012-A3",
-          "text": "Match both exponents before dividing the coefficients",
+          "text": "Match both exponents first before dividing the coefficients",
           "rationale": "Matching exponents is required for addition and subtraction, not division."
         },
         {
           "id": "B1-U3-Q012-A4",
-          "text": "Divide the numerical coefficients and DIVIDE the exponents",
+          "text": "Divide the coefficients and DIVIDE both exponents directly",
           "rationale": "Exponents are subtracted during division, not divided."
         }
       ],
@@ -3391,23 +3391,23 @@
       "answers": [
         {
           "id": "B1-H-U1-Q002-A1",
-          "text": "Yes, because SSgt meets the minimum rank, 1D752 is held, and 7-level Learning Programs are required only if available",
-          "rationale": "Craftsman (7) requires minimum rank SSgt, possession of 1D752, Qualification Training, and 1D7XX 7-level Learning Programs if available."
+          "text": "Yes; rank and 5-level prerequisites are met, and 7-level programs apply when offered",
+          "rationale": "Craftsman (7) requires minimum rank SSgt, possession of 1D752, Qualification Training, and 1D7XX 7-level Learning Programs only if available."
         },
         {
           "id": "B1-H-U1-Q002-A2",
-          "text": "No, because 7-level Learning Programs are strictly mandatory even when unavailable",
-          "rationale": "The skill level breakdown specifies 1D7XX 7-level Learning Programs (if available)."
+          "text": "Yes; completing unit Qualification Training waives both rank and 5-level criteria",
+          "rationale": "Minimum rank (SSgt) and possession of 1D752 are mandatory prerequisites; completing Qualification Training alone does not waive them."
         },
         {
           "id": "B1-H-U1-Q002-A3",
-          "text": "No, because the Airman must first drop the R suffix before upgrading to 7-level",
-          "rationale": "1D7XX personnel keep their individual AFSCs and suffixes through MSgt."
+          "text": "No; the 7-level Learning Program remains mandatory even when courses are unavailable",
+          "rationale": "The skill level breakdown specifies 1D7XX 7-level Learning Programs only if available, so unavailability does not block award."
         },
         {
           "id": "B1-H-U1-Q002-A4",
-          "text": "No, because promotion to TSgt is required before earning the 7-level",
-          "rationale": "The minimum rank for Craftsman (7) is SSgt, not TSgt."
+          "text": "No; promotion to TSgt and removal of the R suffix are required prior to upgrading",
+          "rationale": "The minimum rank for Craftsman (7) is SSgt (not TSgt), and 1D7XX personnel keep their individual AFSCs and suffixes through MSgt."
         }
       ],
       "correctAnswerId": "B1-H-U1-Q002-A1",
@@ -3460,7 +3460,7 @@
         },
         {
           "id": "B1-H-U1-Q003-A3",
-          "text": "1D772R merges into 1D791 (no suffix) at SMSgt, then becomes 1D700 at CMSgt",
+          "text": "1D772R merges into 1D791 without a suffix at SMSgt, then becomes 1D700 at CMSgt",
           "rationale": "At SMSgt, all 1D7XX AFSCs merge into 1D791 without a suffix; upon becoming CMSgt with 9-level completion and the CMSgt Leadership Course, the code becomes 1D700."
         },
         {
@@ -3504,22 +3504,22 @@
       "answers": [
         {
           "id": "B1-H-U1-Q004-A1",
-          "text": "Part II, Section C (support materials) and Part II, Section D (course index)",
+          "text": "Part II, Section C and Part II, Section D",
           "rationale": "Sections C and D of Part II cover support materials and the training course index."
         },
         {
           "id": "B1-H-U1-Q004-A2",
-          "text": "Part II, Section A (STS) and Part I, Section D (resource constraints)",
+          "text": "Part II, Section A and Part I, Section D",
           "rationale": "Part II Section A is the STS and Part I Section D covers funding/manpower/equipment constraints."
         },
         {
           "id": "B1-H-U1-Q004-A3",
-          "text": "Part II, Sections B (COL/standards) and E (command requirements)",
+          "text": "Part II, Section B and Part II, Section E",
           "rationale": "Part II Section B holds the COL and training standards for verifying requirements, and Part II Section E lists MAJCOM-unique training requirements."
         },
         {
           "id": "B1-H-U1-Q004-A4",
-          "text": "Part I, Section B (career progression) and Part I, Section E (transition training)",
+          "text": "Part I, Section B and Part I, Section E",
           "rationale": "Part I Sections B and E address career path and SSgt–MSgt transition training rather than the COL and MAJCOM-unique tasks."
         }
       ],
@@ -3710,22 +3710,22 @@
       "answers": [
         {
           "id": "B1-H-U1-Q008-A1",
-          "text": "RF Technicians manage Federal and commercial frequency treaties; Spectrum Operations personnel repair transmitters and waveguides",
+          "text": "RF Technicians manage federal spectrum treaties; Spectrum Operations repair transmitters and waveguides",
           "rationale": "That reverses the two roles."
         },
         {
           "id": "B1-H-U1-Q008-A2",
-          "text": "RF Technicians handle only cellular networks; Spectrum Operations personnel handle only satellite systems",
+          "text": "RF Technicians maintain cellular phone networks; Spectrum Operations maintain satellite ground links",
           "rationale": "RF Technicians work across radio, cellular, LOS, HF, SATCOM, and Troposcatter systems."
         },
         {
           "id": "B1-H-U1-Q008-A3",
-          "text": "RF Technicians work only in fixed facilities; Spectrum Operations personnel work only in tactical deployments",
+          "text": "RF Technicians work in permanent base facilities; Spectrum Operations work in tactical field sites",
           "rationale": "RF Technicians operate in both fixed and tactical environments."
         },
         {
           "id": "B1-H-U1-Q008-A4",
-          "text": "RF Technicians install, integrate, maintain, and repair RF equipment and propagation links; Spectrum Operations personnel coordinate frequency allocations and prevent interference across a geographic area",
+          "text": "RF Technicians maintain RF gear and links; Spectrum Operations coordinate frequencies and prevent EMI",
           "rationale": "RF Technicians focus on equipment and propagation (LOS, HF, SATCOM, Troposcatter), while Spectrum Operations personnel manage spectrum access, frequency requests, and interference prevention."
         }
       ],
@@ -3916,12 +3916,12 @@
       "answers": [
         {
           "id": "B1-H-U1-Q012-A1",
-          "text": "In DAFMAN 91-203, Chapter 28",
+          "text": "In DAFMAN 91-203",
           "rationale": "DAFMAN 91-203 Chapter 28 covers communication cable, antenna, and radiation hazards."
         },
         {
           "id": "B1-H-U1-Q012-A2",
-          "text": "In Table 1-1 of the DAFECD prefix list",
+          "text": "In the DAFECD",
           "rationale": "Table 1-1 explains AFSC character positions; DCWF work roles are listed in the CFETP."
         },
         {
@@ -4019,7 +4019,7 @@
       "answers": [
         {
           "id": "B1-H-U2-Q002-A1",
-          "text": "Use a second qualified technician or safety observer with required PPE",
+          "text": "Assign a second qualified person or CPR-trained observer wearing PPE",
           "rationale": "Built-in safety devices and interlocks must be checked but never relied upon because they may fail; live work requires two qualified techs (or one plus a CPR-qualified observer), PPE, and special tools."
         },
         {
@@ -4034,7 +4034,7 @@
         },
         {
           "id": "B1-H-U2-Q002-A4",
-          "text": "Bypass the interlock with a jumper wire and wear only safety-toed boots",
+          "text": "Bypass the interlock with a jumper wire while wearing safety-toed boots",
           "rationale": "Bypassing safety devices and omitting required PPE/observer violates energized equipment rules."
         }
       ],
@@ -4284,22 +4284,22 @@
       "answers": [
         {
           "id": "B1-H-U2-Q007-A1",
-          "text": "Number of supervisors and length of the shift",
+          "text": "Supervisor headcount and work shift duration",
           "rationale": "RM Step 2 specifically measures probability and severity of negative effects."
         },
         {
           "id": "B1-H-U2-Q007-A2",
-          "text": "Equipment purchase cost and warranty length",
+          "text": "Equipment purchase price and warranty period",
           "rationale": "RM Step 2 evaluates probability and severity of negative effects, not procurement warranties."
         },
         {
           "id": "B1-H-U2-Q007-A3",
-          "text": "Probability and severity of negative effects resulting from exposure",
+          "text": "Probability and severity of adverse exposure",
           "rationale": "Step 2 assesses hazards quantitatively and/or qualitatively to determine the probability and severity of negative effects on personnel and mission success."
         },
         {
           "id": "B1-H-U2-Q007-A4",
-          "text": "Frequency band and antenna polarization",
+          "text": "Operating frequency and antenna polarization",
           "rationale": "Those are RF propagation parameters rather than RM assessment dimensions."
         }
       ],
@@ -4431,22 +4431,22 @@
       "answers": [
         {
           "id": "B1-H-U2-Q010-A1",
-          "text": "Equipment type, exposure duration, distance to source, body heating, body parts involved, and history of overexposure",
+          "text": "Equipment type, duration, distance, body heating, affected areas, and history",
           "rationale": "During a BE investigation, expect questions covering equipment type, duration of exposure, distance to the source, heating of the body, body parts involved, and any prior history of overexposure."
         },
         {
           "id": "B1-H-U2-Q010-A2",
-          "text": "Cabinet drawer loading order, ladder height, and furniture condition",
+          "text": "Cabinet drawer order, ladder height, exit clearance, and furniture condition",
           "rationale": "Those relate to office safety rather than radiation exposure."
         },
         {
           "id": "B1-H-U2-Q010-A3",
-          "text": "Tool inventory count, spare parts requisition number, and meter log page",
+          "text": "Tool inventory count, spare part orders, meter logs, and calibration stickers",
           "rationale": "BE investigates physical exposure parameters: equipment, duration, distance, heating, body parts, and prior history."
         },
         {
           "id": "B1-H-U2-Q010-A4",
-          "text": "AFSC skill level, CFETP Part I section, and MAJCOM training index",
+          "text": "AFSC skill level, CFETP Part I sections, upgrade status, and MAJCOM indexes",
           "rationale": "Those are training administration details, not radiation exposure investigation factors."
         }
       ],
@@ -4480,22 +4480,22 @@
       "answers": [
         {
           "id": "B1-H-U2-Q011-A1",
-          "text": "It can cause failure of respiration that continues long after the victim is no longer touching the circuit",
+          "text": "It can halt breathing long after separation from the energized path",
           "rationale": "Temporary nerve-center paralysis may cause respiratory failure that persists long after the victim is separated from the circuit."
         },
         {
           "id": "B1-H-U2-Q011-A2",
-          "text": "It prevents LOTO locks from being removed from the breaker panel",
+          "text": "It prevents safety crews from removing LOTO locks on breaker panels",
           "rationale": "Nerve-center paralysis is a physiological respiratory hazard, not a mechanical LOTO issue."
         },
         {
           "id": "B1-H-U2-Q011-A3",
-          "text": "It only occurs when non-metallic jewelry snags on a ladder",
+          "text": "It triggers delayed muscle spasms whenever jewelry touches a ladder",
           "rationale": "Nerve-center paralysis is a direct physiological effect of electric current passing through the body."
         },
         {
           "id": "B1-H-U2-Q011-A4",
-          "text": "It causes the victim's body to emit X-rays for 72 hours",
+          "text": "It causes residual ionizing X-rays to radiate from the skin for days",
           "rationale": "Electric shock does not cause the body to emit ionizing radiation."
         }
       ],
@@ -4534,22 +4534,22 @@
       "answers": [
         {
           "id": "B1-H-U2-Q012-A1",
-          "text": "Ionizing radiation never occurs around C-E equipment, whereas non-ionizing RF is the only C-E hazard",
+          "text": "Ionizing radiation appears in optical cables, whereas non-ionizing RF affects RF towers",
           "rationale": "Both RF and X-rays (ionizing) are major radiated hazards of concern in C-E equipment."
         },
         {
           "id": "B1-H-U2-Q012-A2",
-          "text": "Ionizing radiation requires physical contact with a circuit, whereas non-ionizing radiation does not",
+          "text": "Ionizing radiation requires direct wire contact, whereas non-ionizing RF travels in air",
           "rationale": "Both ionizing and non-ionizing radiation radiate through space without requiring circuit contact."
         },
         {
           "id": "B1-H-U2-Q012-A3",
-          "text": "Ionizing radiation only heats skin surfaces, whereas non-ionizing RF causes cumulative cellular ionization",
+          "text": "Ionizing radiation warms outer skin layers, whereas non-ionizing RF alters cell chemistry",
           "rationale": "That reverses the biological mechanisms of the two radiation types."
         },
         {
           "id": "B1-H-U2-Q012-A4",
-          "text": "Ionizing radiation causes ionization and chemical changes in cells that can be cumulative and fatal, whereas non-ionizing RF primarily produces heat in body tissues",
+          "text": "Ionizing radiation causes cumulative cell changes, whereas non-ionizing RF heats tissues",
           "rationale": "Ionizing radiation (X-rays, gamma, alpha, beta) causes cellular ionization and cumulative chemical damage, while non-ionizing RF heats tissues."
         }
       ],
@@ -4888,7 +4888,7 @@
         {
           "id": "B1-H-U3-Q007-A2",
           "text": "30,000 µA",
-          "rationale": "30,000 µA equals 30 mA."
+          "rationale": "30,000 µA equals 30 mA (moving the decimal 4 places right instead of 3)."
         },
         {
           "id": "B1-H-U3-Q007-A3",
@@ -5030,12 +5030,12 @@
         {
           "id": "B1-H-U3-Q010-A1",
           "text": "4 × 10^3",
-          "rationale": "4 × 1,000 = 4,000."
+          "rationale": "4 × 10^3 equals 4 × 1,000 = 4,000, so this expression matches 4,000."
         },
         {
           "id": "B1-H-U3-Q010-A2",
           "text": "400 × 10^1",
-          "rationale": "400 × 10 = 4,000."
+          "rationale": "400 × 10^1 equals 400 × 10 = 4,000, so this expression matches 4,000."
         },
         {
           "id": "B1-H-U3-Q010-A3",
@@ -5431,7 +5431,7 @@
         },
         {
           "id": "B1-X-U1-Q006-A2",
-          "text": "Equipment Shred Out",
+          "text": "Equipment Shred Out Suffix",
           "rationale": "The shred out is an optional trailing letter after the five base characters."
         },
         {
@@ -5441,7 +5441,7 @@
         },
         {
           "id": "B1-X-U1-Q006-A4",
-          "text": "Specific AFSC (RF Transmissions and EMA)",
+          "text": "Specific AFSC Designation",
           "rationale": "All five base characters combined identify the Specific AFSC—here 1D732 for Apprentice RF Transmissions and Electromagnetic Activities."
         }
       ],
@@ -5622,22 +5622,22 @@
       "answers": [
         {
           "id": "B1-X-U1-Q010-A1",
-          "text": "Conducting 72-hour medical exams for radiation exposure incidents",
+          "text": "Conducting 72-hour medical exams after suspected radiation overexposure",
           "rationale": "Medical examinations are conducted by medical personnel."
         },
         {
           "id": "B1-X-U1-Q010-A2",
-          "text": "Issuing Major Command-unique training standards in CFETP Part II",
+          "text": "Issuing Major Command-unique training standards in CFETP Part II lists",
           "rationale": "MAJCOM training requirements are set in CFETP Part II Section E."
         },
         {
           "id": "B1-X-U1-Q010-A3",
-          "text": "Establishing the enlisted occupational classification directory and assigning prefixes",
+          "text": "Establishing the enlisted classification directory and assigning prefixes",
           "rationale": "Classification structure is defined by the DAFECD."
         },
         {
           "id": "B1-X-U1-Q010-A4",
-          "text": "Conducting site and equipment surveys, unpacking and positioning gear, erecting antennas, and interconnecting facilities",
+          "text": "Surveying sites, unpacking gear, erecting antennas, and linking systems",
           "rationale": "Mobile deployment duties include referring to plans/specifications for site and equipment surveys, establishing interfaces, unpacking/positioning gear, erecting antennas, and interconnecting facilities."
         }
       ],
@@ -5823,7 +5823,7 @@
       "answers": [
         {
           "id": "B1-X-U2-Q004-A1",
-          "text": "Step 1: Identify the hazards",
+          "text": "Step 1: Identify the hazards in the task",
           "rationale": "Step 1 identifies real or potential hazards."
         },
         {
@@ -5833,12 +5833,12 @@
         },
         {
           "id": "B1-X-U2-Q004-A3",
-          "text": "Step 4: Implement controls",
+          "text": "Step 4: Implement controls into operations",
           "rationale": "Step 4 carries out the controls already selected in Step 3."
         },
         {
           "id": "B1-X-U2-Q004-A4",
-          "text": "Step 2: Assess the hazards",
+          "text": "Step 2: Assess the hazards for severity",
           "rationale": "Step 2 evaluates probability and severity of negative effects."
         }
       ],
@@ -6078,8 +6078,8 @@
         },
         {
           "id": "B1-X-U2-Q009-A3",
-          "text": "Only if Bioenvironmental Engineering requests one",
-          "rationale": "The medical exam is mandatory within 72 hours of suspected exposure."
+          "text": "Within 10 days",
+          "rationale": "A medical examination is mandatory within 72 hours after suspected overexposure, not 10 days."
         },
         {
           "id": "B1-X-U2-Q009-A4",
@@ -6166,22 +6166,22 @@
       "answers": [
         {
           "id": "B1-X-U3-Q001-A1",
-          "text": "The number of times the base number 10 is multiplied by itself",
+          "text": "How many times the base 10 multiplies by itself",
           "rationale": "The exponent (power of ten) indicates how many times the base number 10 is multiplied by itself."
         },
         {
           "id": "B1-X-U3-Q001-A2",
-          "text": "The metric symbol for milli",
-          "rationale": "milli is 10^-3, not +3."
+          "text": "The metric prefix symbol representing milli",
+          "rationale": "Milli represents 10^-3 (one thousandth), not the positive exponent +3."
         },
         {
           "id": "B1-X-U3-Q001-A3",
-          "text": "The number of significant digits in the coefficient",
+          "text": "The count of significant digits in the coefficient",
           "rationale": "The exponent tracks powers of ten, not coefficient digits."
         },
         {
           "id": "B1-X-U3-Q001-A4",
-          "text": "The number preceding the base number",
+          "text": "The numerical value written ahead of the base",
           "rationale": "The number preceding the base number is the numerical coefficient (4)."
         }
       ],
@@ -6378,7 +6378,7 @@
         {
           "id": "B1-X-U3-Q005-A4",
           "text": "0.45 MHz",
-          "rationale": "0.45 MHz equals 450 kHz."
+          "rationale": "0.45 MHz equals 450 kHz (moving the decimal 4 places left instead of 3)."
         }
       ],
       "correctAnswerId": "B1-X-U3-Q005-A2",
@@ -6460,22 +6460,22 @@
       "answers": [
         {
           "id": "B1-X-U3-Q007-A1",
-          "text": "Subtract coefficients directly without matching exponents to get 38 × 10^5",
+          "text": "Subtract coefficients directly without matching powers to get 38 × 10^5",
           "rationale": "Mismatched exponents cannot be combined directly."
         },
         {
           "id": "B1-X-U3-Q007-A2",
-          "text": "Convert both numbers to a common power of ten, yielding 20 × 10^5 (or 2 × 10^6)",
+          "text": "Convert both numbers to a common power of ten to get 20 × 10^5",
           "rationale": "Adjust to the same exponent: (4 × 10^6) − (2 × 10^6) = 2 × 10^6 (or 40 × 10^5 − 20 × 10^5 = 20 × 10^5)."
         },
         {
           "id": "B1-X-U3-Q007-A3",
-          "text": "Subtract exponents directly to get 38 × 10^-1",
+          "text": "Subtract both exponents directly from each other to get 38 × 10^-1",
           "rationale": "Exponents cannot be subtracted when subtracting two terms."
         },
         {
           "id": "B1-X-U3-Q007-A4",
-          "text": "Add exponents to get 38 × 10^11",
+          "text": "Add the two exponents while subtracting numbers to get 38 × 10^11",
           "rationale": "Adding exponents applies only to multiplication."
         }
       ],
@@ -7067,22 +7067,22 @@
       "answers": [
         {
           "id": "B1-U4-Q010-A1",
-          "text": "Difference of potential",
+          "text": "Potential difference",
           "rationale": "Difference of potential is another name for voltage."
         },
         {
           "id": "B1-U4-Q010-A2",
-          "text": "Potential",
+          "text": "Electric potential",
           "rationale": "Potential is used interchangeably with voltage."
         },
         {
           "id": "B1-U4-Q010-A3",
-          "text": "Conductance",
+          "text": "Conductance (G)",
           "rationale": "Conductance measures how easily current flows (the reciprocal of resistance), not electrical force."
         },
         {
           "id": "B1-U4-Q010-A4",
-          "text": "Electromotive force (EMF)",
+          "text": "Electromotive force",
           "rationale": "EMF is a standard synonym for voltage."
         }
       ],
@@ -7206,22 +7206,22 @@
       "answers": [
         {
           "id": "B1-U4-Q013-A1",
-          "text": "Resistance increases directly with area",
+          "text": "Resistance rises because area and resistance vary directly",
           "rationale": "Resistance varies directly with length, not cross-sectional area."
         },
         {
           "id": "B1-U4-Q013-A2",
-          "text": "Resistance decreases because area and resistance are inversely related",
+          "text": "Resistance drops because area and resistance vary inversely",
           "rationale": "A wider conductor gives electrons more room to flow, lowering resistance."
         },
         {
           "id": "B1-U4-Q013-A3",
-          "text": "Resistance stays constant as long as length is unchanged",
+          "text": "Resistance stays constant while wire length stays unchanged",
           "rationale": "Cross-sectional area is one of the four physical factors that directly changes resistance."
         },
         {
           "id": "B1-U4-Q013-A4",
-          "text": "Resistance drops to zero ohms",
+          "text": "Resistance drops to zero ohms regardless of wire material",
           "rationale": "Wider wire lowers resistance but does not eliminate it."
         }
       ],
@@ -7849,7 +7849,7 @@
       "answers": [
         {
           "id": "B1-H-U4-Q001-A1",
-          "text": "It quadruples (4 times the original resistance)",
+          "text": "It increases to four times the original resistance",
           "rationale": "Resistance varies directly with length (x2) and inversely with area (x2), yielding 2 x 2 = 4 times the resistance."
         },
         {
@@ -7859,12 +7859,12 @@
         },
         {
           "id": "B1-H-U4-Q001-A3",
-          "text": "It stays the same because length and area cancel",
+          "text": "It stays unchanged because length and area cancel",
           "rationale": "Doubling length doubles R, and halving area also doubles R; they compound instead of cancelling."
         },
         {
           "id": "B1-H-U4-Q001-A4",
-          "text": "It doubles",
+          "text": "It increases to two times the original resistance",
           "rationale": "Doubling length alone doubles resistance, before accounting for the smaller cross-section."
         }
       ],
@@ -8418,22 +8418,22 @@
       "answers": [
         {
           "id": "B1-H-U4-Q012-A1",
-          "text": "Because adding parallel branches provides additional paths for current, like adding highway lanes",
+          "text": "Parallel branches add extra current paths, like extra highway lanes",
           "rationale": "More parallel paths allow more total current to flow for the same voltage, reducing overall opposition."
         },
         {
           "id": "B1-H-U4-Q012-A2",
-          "text": "Because resistors in parallel cancel out their temperature coefficients",
+          "text": "Resistors wired in parallel cancel their temperature coefficients",
           "rationale": "Temperature coefficients do not explain parallel resistance reduction."
         },
         {
           "id": "B1-H-U4-Q012-A3",
-          "text": "Because current only flows through the largest resistor",
+          "text": "Circuit current flows through the largest branch resistor instead",
           "rationale": "Current divides across all branches, with more current in lower-resistance branches."
         },
         {
           "id": "B1-H-U4-Q012-A4",
-          "text": "Because each branch reduces the source voltage",
+          "text": "Each added branch lowers the applied battery voltage proportionally",
           "rationale": "Source voltage remains common across all parallel branches."
         }
       ],
@@ -8860,7 +8860,7 @@
         {
           "id": "B1-X-U4-Q009-A2",
           "text": "0.33 W",
-          "rationale": "0.33 is I/E, not I x E."
+          "rationale": "0.33 divides current by voltage (I / E = 4 / 12) instead of multiplying I × E."
         },
         {
           "id": "B1-X-U4-Q009-A3",
@@ -9239,22 +9239,22 @@
       "answers": [
         {
           "id": "B1-U5-Q007-A1",
-          "text": "12 V divided by the number of branches",
+          "text": "12 V divided equally among the branches",
           "rationale": "Voltage does not divide across parallel branches."
         },
         {
           "id": "B1-U5-Q007-A2",
-          "text": "12 V across every branch",
+          "text": "12 V across every connected branch",
           "rationale": "Each parallel branch connects directly across the voltage source, so voltage is common."
         },
         {
           "id": "B1-U5-Q007-A3",
-          "text": "A different voltage proportional to each branch's resistance",
+          "text": "Voltage proportional to branch resistance",
           "rationale": "Proportional voltage drops occur in series circuits, not parallel branches."
         },
         {
           "id": "B1-U5-Q007-A4",
-          "text": "Zero volts on branches with higher resistance",
+          "text": "Zero volts across higher-resistance branches",
           "rationale": "Every connected parallel branch sees full source voltage."
         }
       ],
@@ -9795,22 +9795,22 @@
       "answers": [
         {
           "id": "B1-U5-Q019-A1",
-          "text": "Current increases",
+          "text": "Circuit current increases",
           "rationale": "Current and resistance are inversely proportional, so higher resistance lowers current."
         },
         {
           "id": "B1-U5-Q019-A2",
-          "text": "Current decreases",
+          "text": "Circuit current decreases",
           "rationale": "By Ohm's Law (I = E/R), more resistance at constant voltage reduces current."
         },
         {
           "id": "B1-U5-Q019-A3",
-          "text": "Current stays the same",
+          "text": "Circuit current stays unchanged",
           "rationale": "Changing resistance directly alters current when voltage is constant."
         },
         {
           "id": "B1-U5-Q019-A4",
-          "text": "Voltage automatically doubles to keep current constant",
+          "text": "Source voltage doubles instead",
           "rationale": "The problem states voltage remains constant."
         }
       ],
@@ -10837,8 +10837,8 @@
       "answers": [
         {
           "id": "B1-X-U5-Q002-A1",
-          "text": "RT = R1 + R2",
-          "rationale": "Direct addition applies to series circuits."
+          "text": "RT = (R1 + R2) / 2",
+          "rationale": "(R1 + R2) / 2 averages the two resistor values rather than computing equivalent parallel resistance."
         },
         {
           "id": "B1-X-U5-Q002-A2",
@@ -10847,8 +10847,8 @@
         },
         {
           "id": "B1-X-U5-Q002-A3",
-          "text": "RT = R1 x R2",
-          "rationale": "You must divide the product by the sum."
+          "text": "RT = (R1 x R2) / 2",
+          "rationale": "(R1 x R2) / 2 divides the product by 2 instead of dividing by the sum (R1 + R2)."
         },
         {
           "id": "B1-X-U5-Q002-A4",
@@ -10935,12 +10935,12 @@
       "answers": [
         {
           "id": "B1-X-U5-Q004-A1",
-          "text": "Voltage increases to compensate",
+          "text": "Voltage increases",
           "rationale": "Applied voltage is held constant."
         },
         {
           "id": "B1-X-U5-Q004-A2",
-          "text": "Current increases proportionally",
+          "text": "Current increases",
           "rationale": "Current and resistance are inversely proportional."
         },
         {
@@ -10950,7 +10950,7 @@
         },
         {
           "id": "B1-X-U5-Q004-A4",
-          "text": "Current remains unchanged",
+          "text": "Current stays flat",
           "rationale": "Higher opposition always reduces current at fixed voltage."
         }
       ],
@@ -11190,7 +11190,7 @@
         },
         {
           "id": "B1-X-U5-Q009-A4",
-          "text": "Resistance automatically drops to maintain current",
+          "text": "Resistance drops instead",
           "rationale": "Resistance is held constant."
         }
       ],
@@ -11368,22 +11368,22 @@
       "answers": [
         {
           "id": "B1-U6-Q003-A1",
-          "text": "AC has zero frequency while DC has 60 Hz frequency",
+          "text": "AC maintains zero frequency while DC alternates at 60 Hz",
           "rationale": "DC has 0 Hz frequency; AC alternates at a nonzero frequency."
         },
         {
           "id": "B1-U6-Q003-A2",
-          "text": "AC only flows from positive to negative without reversing",
+          "text": "AC flows in one direction from positive to negative poles",
           "rationale": "AC periodically reverses direction every half-cycle."
         },
         {
           "id": "B1-U6-Q003-A3",
-          "text": "AC continually changes amplitude and crosses the zero reference line to reverse direction",
+          "text": "AC varies amplitude and crosses zero to reverse direction",
           "rationale": "Crossing the reference line between positive and negative polarities defines AC; fluctuating DC never crosses zero."
         },
         {
           "id": "B1-U6-Q003-A4",
-          "text": "AC stays flat above zero while DC fluctuates up and down",
+          "text": "AC stays flat above zero while DC alternates up and down",
           "rationale": "A steady flat line above zero is pure DC."
         }
       ],
@@ -11416,22 +11416,22 @@
       "answers": [
         {
           "id": "B1-U6-Q004-A1",
-          "text": "Horizontal represents phase only; vertical represents ohms",
+          "text": "Horizontal shows phase angle; vertical shows resistance",
           "rationale": "Vertical scale plots voltage or current amplitude, not ohms."
         },
         {
           "id": "B1-U6-Q004-A2",
-          "text": "Horizontal represents time (period/duration); vertical represents amplitude (magnitude/voltage)",
+          "text": "Horizontal shows time duration; vertical shows amplitude",
           "rationale": "One cycle spans the horizontal time plane while vertical height shows amplitude or voltage."
         },
         {
           "id": "B1-U6-Q004-A3",
-          "text": "Horizontal represents voltage; vertical represents frequency",
+          "text": "Horizontal shows voltage level; vertical shows frequency",
           "rationale": "Voltage is plotted vertically and time horizontally."
         },
         {
           "id": "B1-U6-Q004-A4",
-          "text": "Horizontal represents resistance; vertical represents power",
+          "text": "Horizontal shows circuit current; vertical shows wattage",
           "rationale": "Waveform graphs plot amplitude versus time."
         }
       ],
@@ -11507,22 +11507,22 @@
       "answers": [
         {
           "id": "B1-U6-Q006-A1",
-          "text": "The physical wire gauge and insulation thickness",
+          "text": "Physical conductor gauge and insulation thickness",
           "rationale": "Vectors represent electrical magnitude and phase, not wire dimensions."
         },
         {
           "id": "B1-U6-Q006-A2",
-          "text": "Only the DC battery chemical charge",
+          "text": "Stored chemical charge inside a DC battery cell",
           "rationale": "Vectors are used to analyze AC sinusoidal quantities."
         },
         {
           "id": "B1-U6-Q006-A3",
-          "text": "The serial numbers of test instruments",
+          "text": "Calibration serial codes on AC test instruments",
           "rationale": "Vectors are mathematical representations of magnitude and phase."
         },
         {
           "id": "B1-U6-Q006-A4",
-          "text": "The amplitude (magnitude) and phase relationships of voltage and current",
+          "text": "Amplitude and phase angles of voltage and current",
           "rationale": "Vectors show both magnitude and phase angle for AC voltages and currents."
         }
       ],
@@ -11742,22 +11742,22 @@
       "answers": [
         {
           "id": "B1-U6-Q011-A1",
-          "text": "Both instruments exclusively measure DC voltage",
+          "text": "Both instruments measure steady DC voltage rather than AC",
           "rationale": "Both instruments measure AC signals in different expressions."
         },
         {
           "id": "B1-U6-Q011-A2",
-          "text": "AC multimeters measure reactance in ohms directly",
+          "text": "AC multimeters read ohms of reactance; scopes read hertz",
           "rationale": "Reactance is a calculated value and cannot be measured directly with a meter."
         },
         {
           "id": "B1-U6-Q011-A3",
-          "text": "AC multimeters measure RMS voltage; oscilloscopes measure Peak or Peak-to-Peak voltages",
+          "text": "AC multimeters measure RMS; scopes show Peak or Peak-to-Peak",
           "rationale": "DMMs display RMS (Effective) AC voltage, while oscilloscopes show Peak and Peak-to-Peak waveforms."
         },
         {
           "id": "B1-U6-Q011-A4",
-          "text": "AC multimeters measure Peak-to-Peak; oscilloscopes measure only RMS",
+          "text": "AC multimeters measure Peak-to-Peak; scopes display RMS",
           "rationale": "This swaps the two test instruments."
         }
       ],
@@ -11838,22 +11838,22 @@
       "answers": [
         {
           "id": "B1-U6-Q013-A1",
-          "text": "Hertz (Hz); 60 complete 360-degree cycles per second",
+          "text": "Hertz (Hz); 60 complete cycles per second",
           "rationale": "Frequency counts complete cycles per second, measured in Hertz (Hz)."
         },
         {
           "id": "B1-U6-Q013-A2",
-          "text": "Henry (H); 60 volts per second",
+          "text": "Henry (H); 60 induced volts per second",
           "rationale": "Henry measures inductance, not frequency."
         },
         {
           "id": "B1-U6-Q013-A3",
-          "text": "Ohm; 60 alternations per minute",
+          "text": "Ohm (Ω); 60 alternations per minute",
           "rationale": "Ohm measures resistance/reactance, not frequency."
         },
         {
           "id": "B1-U6-Q013-A4",
-          "text": "Coulomb; 60 electrons per second",
+          "text": "Coulomb (C); 60 electrons per second",
           "rationale": "Coulombs measure electric charge."
         }
       ],
@@ -11934,22 +11934,22 @@
       "answers": [
         {
           "id": "B1-U6-Q015-A1",
-          "text": "180 degrees out-of-phase",
+          "text": "180-degree out-of-phase",
           "rationale": "180 degrees out-of-phase means one wave is at positive peak while the other is at negative peak."
         },
         {
           "id": "B1-U6-Q015-A2",
-          "text": "Unrelated because their voltages differ",
+          "text": "Unrelated phase angle",
           "rationale": "Phase depends on timing alignment, not equal peak voltages."
         },
         {
           "id": "B1-U6-Q015-A3",
-          "text": "In-phase",
+          "text": "In-phase waveforms",
           "rationale": "Waves of the same frequency crossing zero and peaking together are in-phase even when their amplitudes differ."
         },
         {
           "id": "B1-U6-Q015-A4",
-          "text": "90 degrees out-of-phase",
+          "text": "90-degree out-of-phase",
           "rationale": "90 degrees out-of-phase means one wave is at zero when the other is at peak."
         }
       ],
@@ -11977,22 +11977,22 @@
       "answers": [
         {
           "id": "B1-U6-Q016-A1",
-          "text": "One wave has twice the frequency of the other",
+          "text": "One sine wave runs at double the frequency of the other",
           "rationale": "Phase comparison requires waves of the same frequency."
         },
         {
           "id": "B1-U6-Q016-A2",
-          "text": "One sine wave reaches its positive peak at the exact moment the other reaches its negative peak",
+          "text": "One wave hits its positive peak as the other hits negative",
           "rationale": "180 degrees out-of-phase means opposite polarities occur at the same time."
         },
         {
           "id": "B1-U6-Q016-A3",
-          "text": "Both sine waves reach their positive peaks together",
+          "text": "Both sine waves reach their positive peaks simultaneously",
           "rationale": "That describes in-phase waveforms."
         },
         {
           "id": "B1-U6-Q016-A4",
-          "text": "One sine wave is at zero degrees while the other is at 90 degrees",
+          "text": "One wave crosses zero degrees as the other hits 90 degrees",
           "rationale": "That describes 90 degrees out-of-phase."
         }
       ],
@@ -12260,22 +12260,22 @@
       "answers": [
         {
           "id": "B1-U6-Q022-A1",
-          "text": "Henries and farads; both are read directly on a DMM",
+          "text": "Henries and farads; both are read directly with a DMM",
           "rationale": "Henries and farads measure L and C, whereas reactance is in ohms."
         },
         {
           "id": "B1-U6-Q022-A2",
-          "text": "Watts; both are measured with an oscilloscope",
+          "text": "Watts; both are read directly using an oscilloscope",
           "rationale": "Watts measure power, not reactance."
         },
         {
           "id": "B1-U6-Q022-A3",
-          "text": "Siemens; both are measured with an ohmmeter",
+          "text": "Siemens; both are read directly using an ohmmeter",
           "rationale": "Siemens measure conductance, and ohmmeters cannot measure AC reactance."
         },
         {
           "id": "B1-U6-Q022-A4",
-          "text": "Ohms; they are calculated values and cannot be measured directly with a meter",
+          "text": "Ohms; both are calculated rather than metered directly",
           "rationale": "Both XL and XC oppose AC current in ohms and replace R in Ohm's Law, but must be calculated from frequency and L or C."
         }
       ],
@@ -12923,17 +12923,17 @@
       "answers": [
         {
           "id": "B1-H-U6-Q009-A1",
-          "text": "Voltage across the capacitor drops to zero VAC",
+          "text": "Voltage across the added capacitor drops to zero VAC",
           "rationale": "Every parallel branch connected across the source still receives full EA."
         },
         {
           "id": "B1-H-U6-Q009-A2",
-          "text": "Source frequency doubles because a capacitor was added",
+          "text": "Source frequency doubles after adding the capacitor",
           "rationale": "Adding a reactive component does not alter the source frequency."
         },
         {
           "id": "B1-H-U6-Q009-A3",
-          "text": "Voltage across every parallel branch remains equal to EA unless applied voltage changes",
+          "text": "Voltage across each parallel branch remains equal to EA",
           "rationale": "Kirchhoff's Voltage Law still applies in AC parallel circuits: branch voltage equals EA, while branch current depends on XC."
         },
         {
@@ -13419,7 +13419,7 @@
         {
           "id": "B1-X-U6-Q007-A3",
           "text": "1.414",
-          "rationale": "EPK = 1.414 x ERMS."
+          "rationale": "Peak voltage equals 1.414 times RMS voltage (EPK = 1.414 × ERMS)."
         },
         {
           "id": "B1-X-U6-Q007-A4",
@@ -13555,7 +13555,7 @@
       "answers": [
         {
           "id": "B1-X-U6-Q010-A1",
-          "text": "It stops charging and discharging completely",
+          "text": "It stops charging and blocks alternating flow",
           "rationale": "A capacitor charges and discharges at the applied AC frequency."
         },
         {
@@ -13565,12 +13565,12 @@
         },
         {
           "id": "B1-X-U6-Q010-A3",
-          "text": "It acts like a closed switch allowing current to pass freely",
+          "text": "It acts like a closed switch passing current",
           "rationale": "Because XC = 1/(2*pi*f*C) drops as frequency rises, very high frequency drives XC toward zero."
         },
         {
           "id": "B1-X-U6-Q010-A4",
-          "text": "Its opposition doubles every time frequency doubles",
+          "text": "Its opposition doubles as frequency doubles",
           "rationale": "XC decreases inversely with frequency."
         }
       ],
@@ -13635,17 +13635,22 @@
       "units": [
         1
       ],
-      "stem": "Which duty involves posting entries on maintenance and inspection records, recording meter readings in equipment logs, and managing organizational device accounts?",
+      "stem": "Which RF specialist duty covers posting equipment log entries, tracking meter readings, and managing organizational device accounts?",
       "keywords": [
         {
-          "text": "meter readings",
-          "start": 85,
-          "end": 99
+          "text": "equipment log entries",
+          "start": 40,
+          "end": 61
         },
         {
-          "text": "equipment logs",
-          "start": 103,
-          "end": 117
+          "text": "meter readings",
+          "start": 72,
+          "end": 86
+        },
+        {
+          "text": "organizational device accounts",
+          "start": 101,
+          "end": 131
         }
       ],
       "difficulty": "Exam",
@@ -13704,22 +13709,22 @@
       "answers": [
         {
           "id": "B1-R-U2-Q001-A1",
-          "text": "Torque wrenches, insulated screwdrivers, and dummy loads",
+          "text": "Torque wrenches, insulated screwdrivers, dummy loads, and coaxial probes",
           "rationale": "Those are specialized tools and test loads, not PPE."
         },
         {
           "id": "B1-R-U2-Q001-A2",
-          "text": "Layout drawings, schematics, and technical orders",
+          "text": "Layout drawings, circuit schematics, technical orders, and local guides",
           "rationale": "Those are technical publications and drawings, not PPE."
         },
         {
           "id": "B1-R-U2-Q001-A3",
-          "text": "Clamps, locks, tags, and warning signs",
+          "text": "Breaker clamps, padlocks, danger tags, warning signs, and grounding rods",
           "rationale": "Clamps, locks, and tags are LOTO hardware rather than PPE."
         },
         {
           "id": "B1-R-U2-Q001-A4",
-          "text": "Work gloves, safety-toed boots, hard hats, eye protection, hearing protection, and coveralls",
+          "text": "Work gloves, safety-toed boots, hard hats, eye/ear gear, and coveralls",
           "rationale": "Unit 2 lists work gloves, safety-toed boots, hard hats, eye protection, hearing protection, and coveralls as PPE examples."
         }
       ],
@@ -13994,7 +13999,7 @@
         {
           "id": "B1-R-U5-Q001-A2",
           "text": "G",
-          "rationale": "G denotes conductance."
+          "rationale": "G denotes electrical conductance (measured in Siemens), not an internal DC rail."
         },
         {
           "id": "B1-R-U5-Q001-A3",

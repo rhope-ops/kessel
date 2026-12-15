@@ -4,6 +4,11 @@
 
 import { escape } from './presentation.mjs';
 
+const idBlock = id => {
+  const m = typeof id === 'string' && /^B(\d+)-/.exec(id);
+  return m ? Number(m[1]) : null;
+};
+
 export function collectFlaggedItems(flags = {}, bank = null, blockId = null) {
   const byId = new Map((bank?.questions || []).map(q => [q.id, q]));
   const items = [];
@@ -11,7 +16,8 @@ export function collectFlaggedItems(flags = {}, bank = null, blockId = null) {
     if (!entry || typeof entry !== 'object') continue;
     const qid = entry.questionId || entry.question || null;
     const q = qid ? byId.get(qid) : null;
-    if (blockId != null && q && q.block !== blockId) continue;
+    const itemBlock = q?.block ?? (Number.isInteger(entry.block) ? entry.block : idBlock(qid));
+    if (blockId != null && itemBlock != null && itemBlock !== blockId) continue;
     const isCard = entry.target === 'card' || Boolean(entry.card);
     items.push({
       key,

@@ -288,7 +288,7 @@
             {
               "id": "school",
               "type": "building",
-              "x": 55,
+              "x": 60,
               "y": 115,
               "label": "Tech School"
             },
@@ -302,7 +302,7 @@
             {
               "id": "senior",
               "type": "shield",
-              "x": 345,
+              "x": 332,
               "y": 115,
               "label": "1D791 / 1D700"
             }
@@ -492,14 +492,14 @@
             {
               "id": "p1",
               "type": "doc",
-              "x": 55,
+              "x": 62,
               "y": 115,
               "label": "Part I (Mgmt)"
             },
             {
               "id": "p2",
               "type": "stack",
-              "x": 155,
+              "x": 168,
               "y": 65,
               "w": 110,
               "label": "Part II (Unit)",
@@ -983,20 +983,20 @@
           "stem": "Which tools do technicians use to resolve electromagnetic interference (EMI) during installation spectrum management?",
           "answers": [
             {
-              "text": "Spectrum analysis software and spectrum scanning equipment",
+              "text": "Spectrum analysis software and spectrum scanning gear",
               "why": "Unit 1 specifies resolving EMI using spectrum analysis software and spectrum scanning equipment.",
               "correct": true
             },
             {
-              "text": "LOTO clamps and insulated screwdrivers",
+              "text": "LOTO safety clamps, padlocks, and insulated tools",
               "why": "Those are electrical safety tools, not EMI diagnostic tools."
             },
             {
-              "text": "AF Form 457 and dummy loads only",
+              "text": "AF Form 457 hazard reports and RF dummy loads",
               "why": "AF Form 457 reports safety hazards and dummy loads absorb test RF power."
             },
             {
-              "text": "Course Objectives Lists and layout drawings",
+              "text": "Course Objectives Lists and facility floor layouts",
               "why": "Those are training and installation documents."
             }
           ],
@@ -1075,7 +1075,7 @@
             {
               "id": "sched",
               "type": "clock",
-              "x": 55,
+              "x": 65,
               "y": 115,
               "label": "Interval Check"
             },
@@ -1165,20 +1165,20 @@
           "stem": "Which combination of tasks belongs to preventive maintenance and maintenance recordkeeping?",
           "answers": [
             {
-              "text": "Interval inspections, replacing defective parts, operational checks, and recording meter readings in equipment logs",
+              "text": "Scheduled inspections, part swaps, operational checks, and meter logs",
               "why": "All four actions are explicit preventive maintenance and recordkeeping duties in Unit 1.",
               "correct": true
             },
             {
-              "text": "Only repairing equipment after total mission failure without logging data",
+              "text": "Repairing radios only after total failure without recording entries",
               "why": "Preventive maintenance happens on scheduled intervals and requires data logging."
             },
             {
-              "text": "Drafting international frequency treaties for civil agencies",
+              "text": "Coordinating international frequency allocations for civil users",
               "why": "That is an installation spectrum management duty."
             },
             {
-              "text": "Writing Course Objectives Lists for technical school",
+              "text": "Drafting Course Objectives Lists and career-field policy guides",
               "why": "That is a CFETP training function."
             }
           ],
@@ -1275,7 +1275,7 @@
             {
               "id": "man",
               "type": "doc",
-              "x": 55,
+              "x": 68,
               "y": 115,
               "label": "DAFMAN 91-203"
             },
@@ -1289,7 +1289,7 @@
             {
               "id": "f457",
               "type": "alert",
-              "x": 345,
+              "x": 340,
               "y": 115,
               "label": "AF Form 457"
             }
@@ -1365,7 +1365,7 @@
           "stem": "Which Air Force form is kept readily available in work centers for reporting unsafe procedures, conditions, or radiation exposure incidents?",
           "answers": [
             {
-              "text": "AF Form 457, Hazard Report",
+              "text": "AF Form 457",
               "why": "AF Form 457 enables swift, clear, concise hazard reporting to trigger investigation and mitigation.",
               "correct": true
             },
@@ -1378,7 +1378,7 @@
               "why": "90-802 is the Risk Management AFI."
             },
             {
-              "text": "AF Form 31Z",
+              "text": "AF Form 31Z-10",
               "why": "31Z-10-4 is the EMRH Technical Order."
             }
           ],
@@ -1561,20 +1561,20 @@
           "stem": "What should you do if you wear metal eyeglasses while working near energized equipment?",
           "answers": [
             {
-              "text": "Secure them with a band or cord so they cannot fall onto energized circuits",
+              "text": "Secure them with a band or cord so they cannot drop into live gear",
               "why": "A retaining band or cord keeps metal frames from dropping onto energized components.",
               "correct": true
             },
             {
-              "text": "Leave them loose because eyeglasses are not jewelry",
+              "text": "Leave them loose because metal eyeglasses are not classified jewelry",
               "why": "Metal frames can conduct electricity if they fall into live equipment."
             },
             {
-              "text": "Place them on top of the distribution panel",
+              "text": "Rest them on top of the distribution panel while troubleshooting",
               "why": "Panels must stay clear and unobstructed."
             },
             {
-              "text": "Stand on an office chair to keep your face farther away",
+              "text": "Stand on an office chair to keep your head farther from circuits",
               "why": "Never stand on office furniture."
             }
           ],
@@ -1750,24 +1750,24 @@
       },
       "questions": [
         {
-          "stem": "Which three factors determine the severity of an electric shock?",
+          "stem": "Two technicians brush against the same 120 V chassis bus, yet one suffers far worse internal trauma than the other. Besides the amount of current through the body, which pair of factors explains the difference?",
           "answers": [
             {
-              "text": "Amount of electricity flowing through the body, duration of exposure, and physical condition",
-              "why": "Unit 2 specifies current amount, exposure duration, and the body's physical condition.",
+              "text": "How long contact lasted and the technician's physical condition",
+              "why": "Unit 2 specifies three shock severity factors: current amount, exposure duration, and the body's physical condition.",
               "correct": true
             },
             {
-              "text": "Transmitter frequency, antenna gain, and distance from the mast",
-              "why": "Those factors apply to RF radiation exposure, not electric shock."
+              "text": "Transmitter operating frequency and distance from the antenna",
+              "why": "Frequency and emitter distance apply to RF radiation exposure, not contact electric shock."
             },
             {
-              "text": "Room temperature, ladder height, and tool weight",
-              "why": "Shock severity is governed by current, duration, and physical condition."
+              "text": "Work-center ambient humidity and the tool handle insulation",
+              "why": "Severity inside the body is governed by current magnitude, exposure duration, and physical condition."
             },
             {
-              "text": "Only whether visible external skin burns appear",
-              "why": "Serious internal nerve and bone injuries can occur with little external appearance."
+              "text": "Whether charred external skin burns appear at the touch point",
+              "why": "Severe internal nerve, heart, and limb damage can occur with little external appearance."
             }
           ],
           "cites": [
@@ -1776,8 +1776,8 @@
               "page": 9
             }
           ],
-          "hint": "Remember the three physiological exposure factors on page 9.",
-          "takeaway": "Any electric shock requires immediate medical attention—even without visible burns.",
+          "hint": "Think about the two other exposure and personal factors besides current magnitude.",
+          "takeaway": "Shock severity depends on current amount, duration, and physical condition—seek immediate medical care after any shock.",
           "see": "picture:0"
         },
         {
@@ -1865,7 +1865,7 @@
             {
               "id": "live",
               "type": "person",
-              "x": 345,
+              "x": 340,
               "y": 115,
               "label": "2nd Tech/CPR"
             }
@@ -1938,23 +1938,23 @@
       },
       "questions": [
         {
-          "stem": "Why must you NEVER rely solely on built-in safety devices and interlocks when working on energized equipment?",
+          "stem": "Why must technicians never rely solely on built-in safety devices and interlocks during live maintenance?",
           "answers": [
             {
-              "text": "Because built-in safety devices and interlocks may fail",
+              "text": "Mechanical or electrical cutoffs can fail without warning",
               "why": "Always check interlocks before live work, but never rely on them because they can fail.",
               "correct": true
             },
             {
-              "text": "Because interlocks only work on non-metallic jewelry",
+              "text": "Equipment cutoffs only protect against jewelry snagging",
               "why": "Interlocks are equipment safety cutoffs, not jewelry controls."
             },
             {
-              "text": "Because interlocks emit ionizing gamma rays",
+              "text": "Built-in interlocks emit harmful ionizing gamma rays",
               "why": "Interlocks are mechanical/electrical switches, not radiation sources."
             },
             {
-              "text": "Because interlocks automatically apply LOTO padlocks",
+              "text": "Equipment interlocks automatically install LOTO padlocks",
               "why": "LOTO requires manual clamps, locks, and tags."
             }
           ],
@@ -2157,20 +2157,20 @@
           "stem": "Why can non-ionizing RF overexposure damage deep tissue without warning?",
           "answers": [
             {
-              "text": "Absorption depends on frequency and body shape, so deep organs can heat with little or no skin heating sensation",
+              "text": "Deep organs can heat up with little or no warming felt on the skin",
               "why": "RF energy can selectively heat deep tissues before skin nerve endings feel warmth.",
               "correct": true
             },
             {
-              "text": "RF converts into alpha particles on contact with skin",
+              "text": "RF energy turns into alpha particles upon hitting bare skin",
               "why": "RF is electromagnetic non-ionizing energy, not alpha particles."
             },
             {
-              "text": "RF only heats metal eyeglasses and never body tissue",
+              "text": "RF energy heats only metal frames and never warms human tissue",
               "why": "RF directly heats biological tissue."
             },
             {
-              "text": "RF causes instant frostbite rather than heating",
+              "text": "RF exposure causes rapid tissue freezing instead of thermal heat",
               "why": "Non-ionizing RF produces heat in body tissues."
             }
           ],
@@ -2216,7 +2216,7 @@
               "page": 11
             }
           ],
-          "hint": "Select the lower warning triangle branch.",
+          "hint": "Select the lower radiation branch.",
           "takeaway": "Ionizing = X-rays, gamma, alpha, beta; Non-ionizing = RF.",
           "see": "picture:0"
         }
@@ -2259,21 +2259,21 @@
             {
               "id": "to",
               "type": "doc",
-              "x": 55,
+              "x": 66,
               "y": 115,
               "label": "T.O. 31Z-10-4"
             },
             {
               "id": "dummy",
               "type": "resistor",
-              "x": 200,
+              "x": 198,
               "y": 115,
               "label": "Dummy Load"
             },
             {
               "id": "be",
               "type": "clock",
-              "x": 345,
+              "x": 328,
               "y": 115,
               "label": "BE / 72-Hr Exam"
             }
@@ -2349,20 +2349,20 @@
           "stem": "If mission-critical operations cannot be stopped after suspected RF overexposure, what must the supervisor do for Bioenvironmental Engineering (BE)?",
           "answers": [
             {
-              "text": "Record the equipment settings so BE can investigate, file AF Form 457, and ensure a medical exam within 72 hours",
+              "text": "Record the settings for BE, file AF Form 457, and schedule a 72-hr exam",
               "why": "When mission-critical operations prevent leaving settings intact, the supervisor records the settings for BE.",
               "correct": true
             },
             {
-              "text": "Reset the transmitter to factory defaults and cancel the BE investigation",
+              "text": "Reset the emitter to defaults and cancel the BE site investigation",
               "why": "Settings must be recorded for BE—never erased."
             },
             {
-              "text": "Wait 30 days to see if symptoms appear before reporting",
+              "text": "Wait 30 days to check for delayed symptoms before submitting forms",
               "why": "Overexposure must be reported immediately with a mandatory 72-hour medical exam."
             },
             {
-              "text": "Attach a dummy load and skip AF Form 457",
+              "text": "Connect a dummy load and waive both AF Form 457 and medical checks",
               "why": "AF Form 457 and the 72-hour exam are still mandatory."
             }
           ],
@@ -2408,7 +2408,7 @@
               "page": 12
             }
           ],
-          "hint": "Select the protective shield in the center.",
+          "hint": "Select the bench-testing resistor load in the center.",
           "takeaway": "Always test RF emitters into dummy loads unless actual antenna radiation is required.",
           "see": "picture:0"
         }
@@ -2441,9 +2441,9 @@
             {
               "id": "haz",
               "type": "alert",
-              "x": 50,
+              "x": 64,
               "y": 115,
-              "label": "1-2 Identify/Assess"
+              "label": "1-2 Identify"
             },
             {
               "id": "ctrl",
@@ -2455,9 +2455,9 @@
             {
               "id": "eval",
               "type": "clock",
-              "x": 350,
+              "x": 336,
               "y": 115,
-              "label": "5 Supervise/Eval"
+              "label": "5 Supervise"
             }
           ],
           "links": [
@@ -2563,13 +2563,13 @@
           "stem": "Tap the stage where leaders sustain controls and periodically reevaluate them across the mission life cycle.",
           "answers": [
             {
-              "text": "5 Supervise/Eval",
+              "text": "5 Supervise",
               "at": "eval",
               "why": "Step 5 keeps controls effective and mission supportive over time.",
               "correct": true
             },
             {
-              "text": "1-2 Identify/Assess",
+              "text": "1-2 Identify",
               "at": "haz",
               "why": "Steps 1 and 2 find and score hazards before controls exist."
             },
@@ -3792,20 +3792,20 @@
           "stem": "Why are valence electrons the easiest electrons to free from an atom?",
           "answers": [
             {
-              "text": "They occupy the outermost shell with the weakest nuclear attraction and highest energy",
+              "text": "They sit in the outer shell with high energy and weak nuclear pull",
               "why": "Outer-shell electrons need the least extra energy to escape the nucleus.",
               "correct": true
             },
             {
-              "text": "They sit inside the nucleus beside the neutrons",
+              "text": "They sit inside the central nucleus right beside the neutrons",
               "why": "Electrons orbit outside the nucleus."
             },
             {
-              "text": "They carry a positive charge that repels protons",
+              "text": "They hold a positive electrical charge that repels all protons",
               "why": "All electrons are negatively charged."
             },
             {
-              "text": "They have zero energy compared to inner shells",
+              "text": "They carry zero orbital energy compared with the inner shells",
               "why": "Outer-shell electrons have the most energy, not zero."
             }
           ],
@@ -4073,7 +4073,7 @@
               "at": "ins"
             },
             {
-              "text": "Source",
+              "text": "Battery source",
               "why": "This represents the source in the diagram, not the target element asked for.",
               "at": "src"
             }
@@ -4222,20 +4222,20 @@
           "stem": "What quantity of charge passes a point in 1 second when current is 1 ampere?",
           "answers": [
             {
-              "text": "1 coulomb (6.28 x 10^18 electrons)",
+              "text": "1 coulomb (6.28 × 10^18 electrons)",
               "why": "One ampere is defined as one coulomb of charge per second.",
               "correct": true
             },
             {
-              "text": "1 volt of EMF",
+              "text": "1 volt (potential pressure drop)",
               "why": "Volts measure electrical pressure, not charge."
             },
             {
-              "text": "1 ohm of resistance",
+              "text": "1 ohm (opposition to electron flow)",
               "why": "Ohms measure opposition to current."
             },
             {
-              "text": "1 watt of heat",
+              "text": "1 watt (electrical work per second)",
               "why": "Watts measure the rate of doing work."
             }
           ],
@@ -4292,7 +4292,7 @@
       "covers": [
         {
           "entry": "temperature-coefficient",
-          "part": 1
+          "part": 2
         }
       ],
       "summary": "Resistance (R, in ohms) opposes electron flow and depends on material, length, cross-sectional area, and temperature. Conductance (G, in siemens or mhos) is the reciprocal of resistance and expresses how easily current flows.",
@@ -4695,12 +4695,12 @@
               "at": "ind"
             },
             {
-              "text": "Source",
+              "text": "Voltage source",
               "why": "The source provides voltage or current rather than defining C = kA / d.",
               "at": "src"
             },
             {
-              "text": "Circuit",
+              "text": "Circuit load",
               "why": "This represents the circuit in the diagram, not the target element asked for.",
               "at": "load"
             }
@@ -4905,7 +4905,7 @@
       "covers": [
         {
           "entry": "circuit-requirements-and-loads",
-          "part": 1
+          "part": 2
         }
       ],
       "summary": "Ohm's Law connects voltage, current, and resistance in any complete circuit: I = E/R, E = I x R, and R = E/I. A working circuit requires at minimum a power supply, a load device, and a continuous conductor.",
@@ -5027,7 +5027,7 @@
             ]
           },
           {
-            "caption": "Current determined by Ohm's Law (I = E/R) flows into the load device.",
+            "caption": "With all three minimum circuit requirements complete (power supply, conductor, and load device), current flows into the load per Ohm's Law (I = E/R).",
             "light": [
               "sw",
               "l3",
@@ -5232,7 +5232,7 @@
             ]
           },
           {
-            "caption": "By KCL, IT splits into branch currents IR1 and IR2 based on each branch's resistance.",
+            "caption": "Unlike a single-path series circuit, a parallel circuit splits total current IT at the junction by KCL into branch currents IR1 and IR2 based on each branch's resistance.",
             "light": [
               "junc",
               "l1",
@@ -5358,7 +5358,7 @@
       "covers": [
         {
           "entry": "battery-voltage-source",
-          "part": 1
+          "part": 0
         }
       ],
       "summary": "Direct Current (DC) applies electron theory using a unidirectional voltage source such as a battery, annotated as VDC. Internal chemical reactions build excess electrons on the negative terminal and a shortage on the positive terminal.",
@@ -5477,20 +5477,20 @@
           "stem": "How does a battery establish the voltage that drives DC electron flow?",
           "answers": [
             {
-              "text": "Chemical reactions create excess electrons on the negative terminal and a shortage on the positive terminal",
+              "text": "Chemical reactions put extra electrons at (-) and a shortage at (+)",
               "why": "This charge difference produces the EMF measured in VDC.",
               "correct": true
             },
             {
-              "text": "A spinning rotor cuts a stationary magnetic field",
+              "text": "A rotating armature cuts across a stationary magnetic stator field",
               "why": "That describes an AC generator, not a battery."
             },
             {
-              "text": "Alternating polarity reverses electrons 60 times per second",
+              "text": "Reversing terminal polarity flips electron flow 60 times each second",
               "why": "DC never reverses direction."
             },
             {
-              "text": "Dielectric plates compress electrons mechanically",
+              "text": "Dielectric plates mechanically squeeze free electrons down the wire",
               "why": "Plates and dielectrics describe a capacitor."
             }
           ],
@@ -6220,7 +6220,7 @@
       "covers": [
         {
           "entry": "hold-up-battery-hub",
-          "part": 1
+          "part": 2
         }
       ],
       "summary": "Most RF radios run on DC from external battery packs routed into an internal power supply that outputs multiple regulated DC rails (3.3 VDC, 5 VDC, 6.5 VDC, 13 VDC, Vcc). A separate small Hold Up Battery (HUB) keeps memory circuits powered.",
@@ -6362,20 +6362,20 @@
           "stem": "Why must a technician maintain the Hold Up Battery (HUB) inside a radio?",
           "answers": [
             {
-              "text": "To keep memory circuits powered so programmed settings are retained",
+              "text": "To power memory circuits and keep programmed settings",
               "why": "Without a working HUB, programmed radio data is lost when main batteries are disconnected.",
               "correct": true
             },
             {
-              "text": "To generate 13 VDC for the main transmitter amplifier",
+              "text": "To supply 13 VDC directly to the main RF power stage",
               "why": "The internal power supply generates 13 VDC from the main battery pack."
             },
             {
-              "text": "To convert AC wall power into DC",
+              "text": "To convert alternating wall power into steady DC",
               "why": "The HUB is a small DC memory battery, not an AC converter."
             },
             {
-              "text": "To measure antenna SWR",
+              "text": "To measure transmitter forward power and antenna SWR",
               "why": "The HUB has no RF measurement role."
             }
           ],
@@ -6400,12 +6400,12 @@
               "correct": true
             },
             {
-              "text": "HUB",
+              "text": "HUB (Memory)",
               "why": "The HUB powers memory retention only.",
               "at": "hub"
             },
             {
-              "text": "Memory",
+              "text": "Memory block",
               "why": "Memory is the load backed up by the HUB.",
               "at": "mem"
             },
@@ -7076,10 +7076,10 @@
         },
         {
           "type": "tap",
-          "stem": "Tap the trunk link whose total current increases when the New Branch is added.",
+          "stem": "Tap the main supply path whose total current rises when the New Branch is added.",
           "answers": [
             {
-              "text": "IT trunk link",
+              "text": "IT line",
               "why": "Total source current IT on the main feed rises to supply the new branch.",
               "at": "l0",
               "correct": true
@@ -7117,7 +7117,7 @@
       "covers": [
         {
           "entry": "ac-versus-dc",
-          "part": 1
+          "part": 2
         }
       ],
       "summary": "Alternating Current (AC) continually changes amplitude and periodically reverses direction across the zero reference line. An AC generator uses a prime mover (engine, turbine, or windmill) to spin a rotor coil inside a stationary magnetic stator via electromagnetic induction.",
@@ -7221,7 +7221,7 @@
             ]
           },
           {
-            "caption": "As the rotor passes 180 degrees, polarity crosses zero and reverses for the negative half-cycle.",
+            "caption": "At 180 degrees, the AC waveform crosses the zero reference line and reverses polarity—unlike steady or fluctuating DC waveforms, which never cross zero.",
             "light": [
               "gen",
               "l2",
@@ -7244,20 +7244,20 @@
           "stem": "How can you tell a fluctuating DC waveform apart from an AC waveform on a graph?",
           "answers": [
             {
-              "text": "AC crosses the zero reference line and reverses direction; fluctuating DC never crosses zero",
+              "text": "AC crosses the zero reference line; fluctuating DC stays on one side",
               "why": "Crossing zero polarity defines alternating current.",
               "correct": true
             },
             {
-              "text": "DC always forms a sine wave while AC is always flat",
+              "text": "Fluctuating DC always forms a sine wave while AC stays flat",
               "why": "A flat line is steady DC, and sine waves are AC."
             },
             {
-              "text": "AC has zero frequency while DC alternates at 60 Hz",
+              "text": "AC operates at zero frequency while fluctuating DC alternates at 60 Hz",
               "why": "DC has 0 Hz frequency."
             },
             {
-              "text": "Fluctuating DC reverses direction twice per cycle",
+              "text": "Fluctuating DC reverses polarity twice during every complete cycle",
               "why": "DC never reverses direction."
             }
           ],
@@ -7969,11 +7969,11 @@
       "covers": [
         {
           "entry": "phase-relationships",
-          "part": 1
+          "part": 2
         },
         {
           "entry": "frequency-time-shortcut",
-          "part": 2
+          "part": 1
         }
       ],
       "summary": "Frequency (f, in Hertz) counts complete 360-degree cycles per second and is inversely related to cycle time/period/duration (t = 1/f, f = 1/t). Phase compares timing alignment of same-frequency waves (in-phase, 90° out-of-phase, or 180° out-of-phase).",
@@ -8087,7 +8087,7 @@
             ]
           },
           {
-            "caption": "Going the reverse way from 40 ns (ns pairs with MHz), 1000 / 40 = 25 MHz.",
+            "caption": "Going the reverse way from 40 ns yields 25 MHz (1000 / 40); same-frequency waves peaking together are in-phase, while opposite peaks are 180° out-of-phase (phase relationships).",
             "light": [
               "time",
               "l2",
@@ -8229,21 +8229,21 @@
             {
               "id": "ant1",
               "type": "antenna",
-              "x": 165,
+              "x": 158,
               "y": 120,
               "label": "TX Antenna"
             },
             {
               "id": "em",
               "type": "wave",
-              "x": 265,
+              "x": 254,
               "y": 120,
               "label": "EM Wave"
             },
             {
               "id": "rx",
               "type": "antenna",
-              "x": 355,
+              "x": 350,
               "y": 120,
               "label": "RX Antenna"
             }
@@ -8399,7 +8399,7 @@
       "covers": [
         {
           "entry": "capacitive-reactance-xc",
-          "part": 1
+          "part": 2
         }
       ],
       "summary": "Reactance is frequency-dependent AC opposition measured in ohms (calculated, never measured directly with a meter). Inductive reactance XL = 2*pi*f*L rises with frequency (acting like an open switch at high f), while capacitive reactance XC = 1/(2*pi*f*C) falls with frequency (acting like a closed switch at high f).",
@@ -8456,14 +8456,14 @@
             {
               "id": "open",
               "type": "breaker",
-              "x": 345,
+              "x": 338,
               "y": 65,
               "label": "Open Switch"
             },
             {
               "id": "closed",
               "type": "breaker",
-              "x": 345,
+              "x": 338,
               "y": 175,
               "label": "Closed Switch"
             }
@@ -8638,7 +8638,7 @@
       "covers": [
         {
           "entry": "ac-ohms-law-and-parameters",
-          "part": 1
+          "part": 2
         }
       ],
       "summary": "Impedance (Z, in ohms) is the total opposition an AC circuit offers, combining constant resistance (R) with opposing reactances XL and XC via the Pythagorean theorem. Ohm's and Kirchhoff's Laws still apply using VAC/VRMS, and frequency and voltage remain independent.",
@@ -8784,7 +8784,7 @@
             ]
           },
           {
-            "caption": "Because Z changes with frequency, RLC combinations let designers build custom frequency filters.",
+            "caption": "Under AC Ohm's Law (I = E / Z), shifting frequency changes Z to form RLC filters while input voltage and frequency stay completely independent (parameter independence).",
             "light": [
               "l4",
               "flt"
@@ -8806,20 +8806,20 @@
           "stem": "Which statement is true about AC circuit parameter changes?",
           "answers": [
             {
-              "text": "Input frequency and input voltage are completely independent, and Ohm's/Kirchhoff's Laws still apply",
+              "text": "Voltage and frequency are independent, and Ohm's/Kirchhoff's Laws apply",
               "why": "Changing frequency never alters input voltage, and changing voltage never alters frequency.",
               "correct": true
             },
             {
-              "text": "Raising applied AC voltage increases the signal frequency",
+              "text": "Raising applied AC voltage directly increases the operating frequency",
               "why": "Voltage and frequency are independent."
             },
             {
-              "text": "Ohm's Law no longer works once AC is used",
+              "text": "Ohm's and Kirchhoff's Laws stop working once AC waveforms are applied",
               "why": "Ohm's and Kirchhoff's Laws apply to AC circuits using VAC/VRMS."
             },
             {
-              "text": "All three components (R, L, and C) must be present to calculate impedance Z",
+              "text": "All three parts (R, L, and C) must exist before Z can be calculated",
               "why": "Any combination of R, XL, and XC can be placed into the impedance formula."
             }
           ],
