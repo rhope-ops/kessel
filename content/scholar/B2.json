@@ -4398,28 +4398,28 @@
             {
               "id": "sec",
               "type": "inductor",
-              "x": 58,
+              "x": 50,
               "y": 120,
               "label": "Sec Coil"
             },
             {
               "id": "brg",
               "type": "diode",
-              "x": 154,
+              "x": 146,
               "y": 120,
               "label": "4-Diode Bridge"
             },
             {
               "id": "cap",
               "type": "capacitor",
-              "x": 254,
+              "x": 252,
               "y": 120,
               "label": "Filter Cap"
             },
             {
               "id": "rl",
               "type": "resistor",
-              "x": 344,
+              "x": 354,
               "y": 120,
               "label": "Load RL"
             }

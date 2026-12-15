@@ -7,6 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { discoverBlocks, loadSiteConfig } from './build.mjs';
 import { pictureProblem } from '../pictures.mjs';
+import { VIEW, BAND_H, SIZE, textW, packetBounds } from '../pictures-svg.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const BLOCKS = discoverBlocks(path.join(ROOT, 'content'));
@@ -269,6 +270,116 @@ let totalScholarItems = 0;
 let totalFrozenTransitions = 0;
 let totalDirectionalPackets = 0;
 
+const SVG_BOXES = new Set(['frame', 'panel', 'stack', 'timeline']);
+const svgNodeBox = n => n.type === 'text' ? { x: n.x - textW(n.label) / 2, y: n.y - 12, w: textW(n.label), h: 16 }
+  : n.type === 'frame' ? { x: n.x, y: n.y, w: n.segments.reduce((a, s) => a + s.w, 0), h: 22 }
+  : n.type === 'panel' ? { x: n.x, y: n.y, w: n.w, h: 14 * n.lines.length + 10 }
+  : n.type === 'stack' ? { x: n.x, y: n.y, w: n.w, h: BAND_H * n.layers.length }
+  : n.type === 'timeline' ? { x: n.x, y: n.y - 6, w: n.w, h: 28 }
+  : { x: n.x - SIZE[n.type][0] / 2, y: n.y - SIZE[n.type][1] / 2, w: SIZE[n.type][0], h: SIZE[n.type][1] };
+const svgOverlap = (a, b) => {
+  const dx = Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0);
+  const dy = Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0);
+  return dx > 0 && dy > 0 ? dx * dy : 0;
+};
+function checkPictureGeometry(p, sFile, entryId) {
+  const nodes = new Map(p.scene.nodes.map(n => [n.id, n]));
+  const carried = new Set((p.steps || []).flatMap(x => (x.packets || []).map(k => k.on)));
+  const iconRects = [], labelRects = [], groupRects = [];
+  for (const n of p.scene.nodes) {
+    const b = svgNodeBox(n);
+    if (n.type === 'text') {
+      if (!n.label) continue;
+      const w = textW(n.label);
+      labelRects.push({ kind: 'text', id: n.id, ownerId: n.id, text: n.label, x0: b.x, y0: b.y, x1: b.x + b.w, y1: b.y + b.h, phoneX0: n.x - w * 0.6, phoneX1: n.x + w * 0.6 });
+      continue;
+    }
+    iconRects.push({ kind: n.type, id: n.id, text: n.label || n.id, x0: b.x, y0: b.y, x1: b.x + b.w, y1: b.y + b.h });
+    if (n.label && !SVG_BOXES.has(n.type)) {
+      const w = textW(n.label);
+      labelRects.push({ kind: 'node-label', id: n.id, ownerId: n.id, text: n.label, x0: n.x - w / 2, y0: b.y + b.h + 2, x1: n.x + w / 2, y1: b.y + b.h + 14, phoneX0: n.x - w * 0.6, phoneX1: n.x + w * 0.6 });
+    } else if ((n.type === 'frame' || n.type === 'stack') && n.label) {
+      const w = textW(n.label), wd = w * 0.88, cx = b.x + b.w / 2;
+      labelRects.push({ kind: `${n.type}-label`, id: n.id, ownerId: n.id, text: n.label, x0: cx - wd / 2, y0: n.y - 16, x1: cx + wd / 2, y1: n.y - 4, phoneX0: cx - w / 2, phoneX1: cx + w / 2 });
+    } else if (n.type === 'timeline') {
+      const k = n.marks.length;
+      n.marks.forEach((m, i) => {
+        const mx = n.x + n.w * (i + 0.5) / k, w = textW(m.label), mw = w * 0.85;
+        labelRects.push({ kind: 'timeline-mark', id: `${n.id}.${m.id}`, ownerId: n.id, text: m.label, x0: mx - mw / 2, y0: n.y + 9, x1: mx + mw / 2, y1: n.y + 21, phoneX0: mx - w / 2, phoneX1: mx + w / 2 });
+      });
+    } else if (n.type === 'panel') {
+      for (const l of n.lines) {
+        l.cells.forEach((c, ci) => {
+          if (!c) return;
+          if (n.cols[ci] < 0 || 6 + n.cols[ci] + c.length * 6.2 > n.w + 2) {
+            fail(`${sFile}: ${entryId} SVG panel "${n.id}" cell "${c}" overflows panel width (${n.w})`);
+          }
+        });
+      }
+    }
+  }
+  const centre = n => { const b = svgNodeBox(n); return [b.x + b.w / 2, b.y + b.h / 2]; };
+  const edgePt = (n, [x, y], [tx, ty]) => {
+    const b = svgNodeBox(n), dx = tx - x, dy = ty - y, t = Math.min(1, dx ? b.w / 2 / Math.abs(dx) : Infinity, dy ? b.h / 2 / Math.abs(dy) : Infinity);
+    return [x + dx * t, y + dy * t];
+  };
+  for (const l of p.scene.links || []) {
+    if (!l.label) continue;
+    const a = nodes.get(l.from), z = nodes.get(l.to), ca = centre(a), cz = centre(z);
+    const [x1, y1] = edgePt(a, ca, cz), [x2, y2] = edgePt(z, cz, ca);
+    const t = l.labelAt ?? 0.5, px = x1 + (x2 - x1) * t, py = y1 + (y2 - y1) * t, len = Math.hypot(x2 - x1, y2 - y1) || 1;
+    let nx = -(y2 - y1) / len, ny = (x2 - x1) / len;
+    if (ny > 0.05 || (Math.abs(ny) <= 0.05 && nx < 0)) [nx, ny] = [-nx, -ny];
+    const w = textW(l.label), hw = w * 0.58, hh = 6, base = l.kind === 'trunk' ? 20 : carried.has(l.id) ? 17 : l.kind === 'cable' ? 14 : 11;
+    const d = l.kind === 'trunk' && Math.abs(ny) > 0.9 ? base : Math.max(base, hw * Math.abs(nx) + hh * Math.abs(ny) + 4 + base - 11);
+    const out = s => { const cx = px + s * nx * d, cy = py + s * ny * d; return Math.max(0, 4 - (cx - hw)) + Math.max(0, cx + hw - (VIEW.w - 4)) + Math.max(0, 4 - (cy - hh)) + Math.max(0, cy + hh - (VIEW.h - 4)); };
+    if (out(-1) < out(1)) [nx, ny] = [-nx, -ny];
+    const lx = Math.round(px + nx * d), ly = Math.round(py + ny * d + 4), wd = w * 0.88;
+    labelRects.push({ kind: 'link-label', id: l.id, ownerId: null, text: l.label, x0: lx - wd / 2, y0: ly - 10, x1: lx + wd / 2, y1: ly + 2, phoneX0: lx - w / 2, phoneX1: lx + w / 2 });
+  }
+  for (const g of p.scene.groups || []) {
+    const bs = g.members.map(id => nodes.get(id)).filter(Boolean).map(n => {
+      const b = svgNodeBox(n), lw = textW(n.label);
+      return lw > b.w && !SVG_BOXES.has(n.type) ? { ...b, x: n.x - lw / 2, w: lw } : b;
+    });
+    if (!bs.length) { fail(`${sFile}: ${entryId} SVG group "${g.id}" has no node members`); continue; }
+    const x = Math.min(...bs.map(b => b.x)) - 10, y = Math.min(...bs.map(b => b.y)) - 18;
+    const r = Math.max(Math.max(...bs.map(b => b.x + b.w)) + 10, Math.min(...bs.map(b => b.x)) - 4 + textW(g.label) * 1.05 + 4);
+    const bt = Math.max(...bs.map(b => b.y + b.h)) + 22;
+    groupRects.push({ id: g.id, text: g.label, x0: x, y0: y, x1: r, y1: bt });
+    const gw = textW(g.label);
+    labelRects.push({ kind: 'group-label', id: g.id, ownerId: null, text: g.label, x0: x + 6, y0: y + 1, x1: x + 6 + gw * 0.88, y1: y + 13, phoneX0: x + 6, phoneX1: x + 6 + gw });
+  }
+  const phoneRect = r => r.phoneX0 !== undefined ? { ...r, x0: r.phoneX0, x1: r.phoneX1 } : r;
+  const oob = (r, desc) => { if (r.x0 < 0 || r.x1 > VIEW.w || r.y0 < 0 || r.y1 > VIEW.h) fail(`${sFile}: ${entryId} SVG out-of-bounds ${desc} "${r.text || r.id}"`); };
+  for (const r of iconRects) oob(r, r.kind);
+  for (const r of groupRects) oob(r, `group(${r.id})`);
+  for (const r of labelRects) {
+    oob(r, `${r.kind}(${r.id})`);
+    if (r.phoneX0 !== undefined && (r.phoneX0 < 0 || r.phoneX1 > VIEW.w)) fail(`${sFile}: ${entryId} SVG phone-width out-of-bounds ${r.kind} "${r.text}"`);
+  }
+  const pb = packetBounds(p);
+  if (pb && (pb.x < 0 || pb.r > VIEW.w || pb.y < 0 || pb.b > VIEW.h)) fail(`${sFile}: ${entryId} SVG packetBounds out-of-bounds`);
+  for (let i = 0; i < labelRects.length; i++) {
+    for (let j = i + 1; j < labelRects.length; j++) {
+      const a = labelRects[i], b = labelRects[j];
+      if (svgOverlap(phoneRect(a), phoneRect(b)) > 4) fail(`${sFile}: ${entryId} SVG label overlap "${a.text}" <-> "${b.text}"`);
+    }
+  }
+  for (const lr of labelRects) {
+    const plr = phoneRect(lr);
+    for (const ir of iconRects) {
+      if (lr.ownerId === ir.id) continue;
+      if (svgOverlap(plr, ir) > 4) fail(`${sFile}: ${entryId} SVG label "${lr.text}" hits ${ir.kind}(${ir.id})`);
+    }
+  }
+  for (let i = 0; i < iconRects.length; i++) {
+    for (let j = i + 1; j < iconRects.length; j++) {
+      if (svgOverlap(iconRects[i], iconRects[j]) > 4) fail(`${sFile}: ${entryId} SVG node overlap ${iconRects[i].id} <-> ${iconRects[j].id}`);
+    }
+  }
+}
+
 for (const b of BLOCKS) {
   const sFile = `content/scholar/B${b}.json`;
   const sData = readJson(sFile);
@@ -300,7 +411,7 @@ for (const b of BLOCKS) {
       }
     }
 
-    // Picture SVG & animation checks (exact runtime validator + directional arrow & glide checks)
+    // Picture SVG & animation checks (exact runtime validator + geometry + directional arrow & glide checks)
     const pic = item.picture;
     if (!pic || typeof pic !== 'object') {
       fail(`${sFile}: ${item.entry} missing picture`);
@@ -311,6 +422,7 @@ for (const b of BLOCKS) {
       fail(`${sFile}: ${item.entry} picture invalid: ${picErr}`);
       continue;
     }
+    checkPictureGeometry(pic, sFile, item.entry);
     const scene = pic.scene || {};
     const links = Array.isArray(scene.links) ? scene.links : [];
     const linkMap = new Map(links.map(l => [l.id, l]));

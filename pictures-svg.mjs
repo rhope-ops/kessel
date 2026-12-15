@@ -20,7 +20,7 @@ export const LINK_KINDS = ['trunk', 'access', 'plain', 'cable'];
 const BOXES = ['frame', 'panel', 'stack', 'timeline'];
 export const BAND_H = 22;
 // ---- Drawing ----
-const SIZE = {
+export const SIZE = {
   pc: [30, 30], switch: [60, 20], router: [30, 30], server: [24, 34], text: [0, 0], person: [26, 30], doc: [22, 28], lock: [22, 28],
   alert: [30, 26], envelope: [30, 20], shield: [24, 30], cloud: [34, 22], clock: [28, 28], building: [32, 32], disk: [28, 30], chip: [30, 30],
   antenna: [30, 32], radio: [32, 28], battery: [32, 24], resistor: [36, 22], capacitor: [32, 24], inductor: [36, 22], fuse: [34, 22],
