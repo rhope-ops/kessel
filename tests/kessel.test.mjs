@@ -170,7 +170,8 @@ test('Scholar RF and electronics SVG icons render cleanly and Block 1 uses zero 
     assert.match(svg, /class="pic-shape"/, `Icon ${t} must draw a .pic-shape element`);
   }
   const s1 = JSON.parse(fs.readFileSync(path.join(ROOT, 'scholar-B1.json'), 'utf8'));
-  const items = Object.values(s1.units).flat();
+  const s2 = JSON.parse(fs.readFileSync(path.join(ROOT, 'scholar-B2.json'), 'utf8'));
+  const items = [...Object.values(s1.units).flat(), ...Object.values(s2.units).flat()];
   const legacyIt = new Set(['pc', 'router', 'server', 'switch', 'cloud']);
   for (const item of items) {
     for (const n of item.picture.scene.nodes) {
@@ -178,4 +179,36 @@ test('Scholar RF and electronics SVG icons render cleanly and Block 1 uses zero 
     }
   }
 });
+
+test('built Block 2 bank, excerpts, glossary, Scholar, and psychometrics pass invariants', async () => {
+  const blocks = discoverBlocks(path.join(ROOT, 'content'));
+  assert.ok(blocks.includes(2), 'Block 2 should be discovered');
+  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, 'questions.json'), 'utf8'));
+  assert.ok(catalog.blocks.some(b => b.id === 2 && b.title === 'Specialized Circuits'), 'Catalog must include Block 2');
+  const b2 = JSON.parse(fs.readFileSync(path.join(ROOT, 'questions-B2.json'), 'utf8'));
+  assert.ok(b2.questions.length >= 240, `Expected >=240 active B2 questions, got ${b2.questions.length}`);
+  assert.equal(b2.examForms.forms.A.length, 30);
+  assert.equal(b2.examForms.forms.B.length, 30);
+  for (const q of b2.questions) {
+    assert.doesNotMatch(q.stem, /Table\s+\d|Unit\s+\d|Figure\s+\d/i, `Self-referential stem in ${q.id}`);
+    const c = q.answers.find(a => a.id === q.correctAnswerId).text;
+    const dists = q.answers.filter(a => a.id !== q.correctAnswerId).map(a => a.text);
+    const avgD = dists.reduce((s, t) => s + t.length, 0) / dists.length;
+    assert.ok(c.length / Math.max(1, avgD) < 1.8, `Length ratio >= 1.8x in ${q.id}`);
+  }
+  const s2 = JSON.parse(fs.readFileSync(path.join(ROOT, 'scholar-B2.json'), 'utf8'));
+  const sIdx = JSON.parse(fs.readFileSync(path.join(ROOT, 'scholar.json'), 'utf8'));
+  const { restoreScholar, addScholarBlock } = await import('../scholar-data.mjs');
+  const restored = restoreScholar(sIdx);
+  assert.ok(restored, 'scholar.json must pass restoreScholar()');
+  const merged = addScholarBlock(restored, s2);
+  assert.ok(merged, 'scholar-B2.json must pass addScholarBlock()');
+  assert.equal(Object.keys(merged.blocks['2']).length, 5, 'All 5 Block 2 units must load in Scholar');
+  const items = Object.values(s2.units).flat();
+  assert.ok(items.length >= 35, `Expected >=35 Block 2 Scholar items, got ${items.length}`);
+  for (const item of items) {
+    assert.equal(pictureProblem(item.picture), null, `Invalid picture for ${item.entry}`);
+  }
+});
+
 

@@ -1,6 +1,7 @@
 {
   "docs": {
-    "B1-TEXT": "Study Guide"
+    "B1-TEXT": "Study Guide",
+    "B2-TEXT": "Study Guide"
   },
   "generic": [],
   "entries": [
@@ -2471,6 +2472,2507 @@
         "B1-H-U6-Q005",
         "B1-H-U6-Q009",
         "B1-H-U6-Q010"
+      ]
+    },
+    {
+      "id": "schematic-symbols-and-wires",
+      "term": "Schematic Symbols and Wires",
+      "aliases": [
+        "Schematic Diagram",
+        "Wire Junction Dot",
+        "Signal Flow Indicators"
+      ],
+      "short": "Standardized blueprint symbols representing physical components, conductors, junction dots for connected wires, humps or dotless crossings for unconnected wires, and arrows for signal flow.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 4,
+          "text": "Electronic symbols show how components wire together and function; connected wires use a junction dot, unconnected crossings use no dot or a hump, and wire arrows indicate signal flow."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "meters-lamps-and-terminals",
+        "switches-pole-and-throw"
+      ],
+      "sourceId": "B2-U1-Q001",
+      "questionIds": [
+        "B2-U1-Q001",
+        "B2-U1-Q002",
+        "B2-X-U1-Q001",
+        "B2-X-U1-Q011"
+      ]
+    },
+    {
+      "id": "meters-lamps-and-terminals",
+      "term": "Lamps, Meters, and Terminal Strips",
+      "aliases": [
+        "Voltmeter",
+        "Ammeter",
+        "Ohmmeter",
+        "Multimeter",
+        "Terminal Strip"
+      ],
+      "short": "Supporting schematic devices: lamps visually indicate current; voltmeters, ammeters (inserted in series by breaking the circuit), and ohmmeters measure circuit values; terminal strips join wires via bolts and optional shorting bars.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 7,
+          "text": "Lamps provide visual indication of current; voltmeters, ammeters (requiring the circuit to be broken), and ohmmeters combine in multimeters; terminal strips attach wires to isolated or shorted screw terminals."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "schematic-symbols-and-wires",
+        "electrical-ground-types"
+      ],
+      "sourceId": "B2-U1-Q003",
+      "questionIds": [
+        "B2-U1-Q003"
+      ]
+    },
+    {
+      "id": "switches-pole-and-throw",
+      "term": "Switches (Pole and Throw)",
+      "aliases": [
+        "Toggle Switch",
+        "Spring-Loaded Switch",
+        "Pole",
+        "Throw"
+      ],
+      "short": "Control devices with open or closed contacts actuated by continuous toggles or momentary push buttons, classified by pole (isolated circuits controlled) and throw (closed contact positions per pole).",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 5,
+          "text": "Toggle switches hold a continuous open or closed state while spring-loaded switches provide a momentary state; pole is the number of isolated circuits controlled and throw is the closed positions per pole."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "spst-spdt-dpdt-switches",
+        "electromechanical-relays"
+      ],
+      "sourceId": "B2-U1-Q004",
+      "questionIds": [
+        "B2-U1-Q004",
+        "B2-U1-Q005"
+      ]
+    },
+    {
+      "id": "spst-spdt-dpdt-switches",
+      "term": "SPST, SPDT, and DPDT Switches",
+      "aliases": [
+        "SPST",
+        "SPDT",
+        "DPDT",
+        "Mechanically Tied Poles"
+      ],
+      "short": "Common switch contact combinations: SPST (simple on/off), SPDT (one input to either of two outputs, e.g., AM/FM), and DPDT (two mechanically linked poles via a dashed schematic line).",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 6,
+          "text": "SPST switches open or close one circuit, SPDT routes one input to either of two outputs, and DPDT mechanically ties two isolated poles together with a dashed schematic line."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "switches-pole-and-throw",
+        "electromechanical-relays"
+      ],
+      "sourceId": "B2-U1-Q006",
+      "questionIds": [
+        "B2-U1-Q006",
+        "B2-X-U1-Q002",
+        "B2-X-U1-Q012"
+      ]
+    },
+    {
+      "id": "fuses-and-circuit-breakers",
+      "term": "Fuses and Circuit Breakers",
+      "aliases": [
+        "Fuse",
+        "Circuit Breaker",
+        "Overcurrent Protection"
+      ],
+      "short": "Circuit protection devices rated by maximum current and voltage that open on excessive current: a fuse melts an internal element (\"blown\") and must be replaced, while a breaker trips an electromagnet switch and can be reset.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 6,
+          "text": "Fuses and circuit breakers protect circuits from excessive current; a fuse element melts and must be replaced, whereas a circuit breaker uses an electromagnet to trip a resettable internal switch."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "overload-relay-protection",
+        "switches-pole-and-throw"
+      ],
+      "sourceId": "B2-U1-Q007",
+      "questionIds": [
+        "B2-U1-Q007",
+        "B2-U1-Q008",
+        "B2-X-U1-Q003"
+      ]
+    },
+    {
+      "id": "overload-relay-protection",
+      "term": "Overload Relay Protection",
+      "aliases": [
+        "Overload Relay",
+        "Manual Reset Latch"
+      ],
+      "short": "A normally closed protective relay whose electromagnet trips the contacts open when current exceeds a threshold and locks them with a mechanical latch until manually reset.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 31,
+          "text": "An overload relay stays normally closed at normal current but trips open under excess current, latching mechanically until the fault is cleared and the manual reset button is pushed."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "fuses-and-circuit-breakers",
+        "electromechanical-relays"
+      ],
+      "sourceId": "B2-H-U1-Q008",
+      "questionIds": [
+        "B2-H-U1-Q008"
+      ]
+    },
+    {
+      "id": "dc-batteries-and-ac-generators",
+      "term": "DC Batteries and AC Generators",
+      "aliases": [
+        "Multi-Cell Battery",
+        "Alternator",
+        "AC Generator"
+      ],
+      "short": "Primary electrical power sources: batteries convert chemical energy to DC voltage (long line positive, short line negative, cells in series), while AC generators (alternators) convert mechanical energy into pure sine-wave AC.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 8,
+          "text": "Batteries convert chemical energy into DC voltage using series cells (long line positive, short line negative), whereas AC generators (alternators) convert mechanical energy into sine-wave AC."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "electrical-ground-types",
+        "transformers-and-mutual-induction"
+      ],
+      "sourceId": "B2-U1-Q009",
+      "questionIds": [
+        "B2-U1-Q009",
+        "B2-U1-Q010",
+        "B2-X-U1-Q013"
+      ]
+    },
+    {
+      "id": "electrical-ground-types",
+      "term": "Electrical Ground Types",
+      "aliases": [
+        "Earth Ground",
+        "Chassis Ground",
+        "Digital Ground",
+        "Reference Ground"
+      ],
+      "short": "A common zero-potential reference point and current return path symbolized as earth, chassis/circuit, or digital/common ground; used for safety on aircraft/vehicles and single-point noise reduction in audio systems.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 10,
+          "text": "Ground serves as both a zero-potential voltage reference and a current return path, using distinct symbols for earth, chassis/circuit, and digital/common grounds, and reducing audio stray noise via single-point wiring."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "dc-batteries-and-ac-generators",
+        "voltage-divider-networks"
+      ],
+      "sourceId": "B2-U1-Q011",
+      "questionIds": [
+        "B2-U1-Q011",
+        "B2-X-U1-Q004"
+      ]
+    },
+    {
+      "id": "resistor-factors-and-types",
+      "term": "Resistor Factors and Types",
+      "aliases": [
+        "Fixed Resistor",
+        "Tapped Resistor",
+        "Temperature Coefficient"
+      ],
+      "short": "Passive two-terminal components (R in Ohms) governed by material resistivity, length (direct), cross-sectional area (inverse), and temperature coefficient; built as fixed, tapped (remove power before moving taps), or variable.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 12,
+          "text": "Resistance depends on material, length (directly), cross-sectional area (inversely), and temperature coefficient; basic resistor types are fixed, tapped (requiring power off before adjustment), and variable."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "rheostats-and-potentiometers",
+        "voltage-divider-networks"
+      ],
+      "sourceId": "B2-U1-Q012",
+      "questionIds": [
+        "B2-U1-Q012",
+        "B2-U1-Q013",
+        "B2-U1-Q014",
+        "B2-X-U1-Q005"
+      ]
+    },
+    {
+      "id": "rheostats-and-potentiometers",
+      "term": "Rheostats and Potentiometers",
+      "aliases": [
+        "Rheostat",
+        "Potentiometer",
+        "Variable Resistor"
+      ],
+      "short": "Variable resistors adjusted with power on via a sliding contact arm: rheostats adjust current/resistance (metallic, carbon, or electrolytic elements), while three-terminal potentiometers vary voltage (such as audio volume).",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 15,
+          "text": "Rheostats adjust circuit current or resistance (using carbon for tiny, metallic for average, and electrolytic for large currents), while three-terminal potentiometers vary available voltage while energized."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "resistor-factors-and-types",
+        "variable-voltage-dividers"
+      ],
+      "sourceId": "B2-U1-Q015",
+      "questionIds": [
+        "B2-U1-Q015",
+        "B2-X-U1-Q014"
+      ]
+    },
+    {
+      "id": "voltage-divider-networks",
+      "term": "Voltage Divider Networks",
+      "aliases": [
+        "Unloaded Voltage Divider",
+        "With Respect to Ground"
+      ],
+      "short": "Series resistor networks across a single higher source that supply multiple voltages and polarities; taps between ground and positive read positive, while taps between ground and negative read negative.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 16,
+          "text": "An unloaded voltage divider uses series resistors across one source to produce multiple voltages; any tap toward the positive terminal reads positive with respect to ground and toward negative reads negative."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "variable-voltage-dividers",
+        "electrical-ground-types"
+      ],
+      "sourceId": "B2-U1-Q016",
+      "questionIds": [
+        "B2-U1-Q016",
+        "B2-U1-Q017",
+        "B2-U1-Q018",
+        "B2-H-U1-Q001",
+        "B2-H-U1-Q002"
+      ]
+    },
+    {
+      "id": "variable-voltage-dividers",
+      "term": "Variable Voltage Dividers",
+      "aliases": [
+        "Rheostat Divider",
+        "Potentiometer Divider"
+      ],
+      "short": "Dividers incorporating variable resistors: a series rheostat changes total circuit resistance and current to dim a lamp, whereas a potentiometer varies output tap voltage to a speaker without changing total basic circuit resistance or current.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 18,
+          "text": "A rheostat voltage divider changes total series resistance and current to control brightness, while a potentiometer divider varies output voltage without altering basic circuit resistance or current."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "voltage-divider-networks",
+        "rheostats-and-potentiometers"
+      ],
+      "sourceId": "B2-H-U1-Q003",
+      "questionIds": [
+        "B2-H-U1-Q003"
+      ]
+    },
+    {
+      "id": "inductors-and-magnetic-fields",
+      "term": "Inductors and Magnetic Fields",
+      "aliases": [
+        "Choke",
+        "Coil",
+        "Magnetic Flux",
+        "Soft Iron Core"
+      ],
+      "short": "Reactive components (L, Henries) storing energy in an electromagnetic field to oppose current changes, pass DC, and block AC; air cores serve RF while iron cores (high permeability, low retentivity) serve AF and power.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 19,
+          "text": "Inductors (coils or chokes, labeled L in Henries) store electromagnetic energy and oppose current changes; magnetic flux forms closed non-crossing loops concentrated by high-permeability, low-retentivity soft iron cores."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "inductance-physical-factors",
+        "self-induction-and-cemf"
+      ],
+      "sourceId": "B2-U1-Q019",
+      "questionIds": [
+        "B2-U1-Q019",
+        "B2-U1-Q020",
+        "B2-U1-Q021",
+        "B2-X-U1-Q015"
+      ]
+    },
+    {
+      "id": "inductance-physical-factors",
+      "term": "Physical Factors of Inductance",
+      "aliases": [
+        "Turns Squared",
+        "Core Permeability",
+        "Coil Spacing"
+      ],
+      "short": "Four physical factors governing single-layer coil inductance: proportional to the square of turns (N²), core cross-sectional area (A), and core permeability (μ), and inversely proportional to coil length/spacing (l).",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 22,
+          "text": "Single-layer coil inductance varies directly with turns squared (N²), core diameter/area, and core permeability, and inversely with coil length or spacing between turns."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "inductors-and-magnetic-fields",
+        "self-induction-and-cemf"
+      ],
+      "sourceId": "B2-H-U1-Q004",
+      "questionIds": [
+        "B2-H-U1-Q004"
+      ]
+    },
+    {
+      "id": "self-induction-and-cemf",
+      "term": "Self-Induction and CEMF",
+      "aliases": [
+        "Electromagnetic Induction",
+        "CEMF",
+        "Counter-Electromotive Force"
+      ],
+      "short": "Requires a conductor, magnetic field, and relative motion; expanding or collapsing coil flux induces opposing counter-electromotive force (CEMF), making a DC inductor act like an open at turn-on and nearly a short at steady state.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 24,
+          "text": "Electromagnetic induction requires a conductor, magnetic field, and relative motion; self-induction creates counter-electromotive force (CEMF) opposing current buildup and collapse."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "inductive-reactance-ac",
+        "inductors-and-magnetic-fields"
+      ],
+      "sourceId": "B2-H-U1-Q006",
+      "questionIds": [
+        "B2-H-U1-Q006",
+        "B2-R-U1-Q002"
+      ]
+    },
+    {
+      "id": "inductive-reactance-ac",
+      "term": "Inductive Reactance in AC Circuits",
+      "aliases": [
+        "Inductive Reactance",
+        "XL = 2πfL"
+      ],
+      "short": "Continuous AC opposition of an inductor in Ohms (XL = 2πfL), directly proportional to frequency and inductance; cannot be measured with an ohmmeter and limits current in AC coils and motors via Ohm's Law.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 25,
+          "text": "Inductive reactance (XL = 2πfL) is an inductor's continuous opposition to AC in Ohms, proportional to frequency and inductance, unmeasurable by an ohmmeter, and used in Ohm's Law to limit AC current."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "self-induction-and-cemf",
+        "transformers-and-mutual-induction"
+      ],
+      "sourceId": "B2-U1-Q022",
+      "questionIds": [
+        "B2-U1-Q022",
+        "B2-H-U1-Q005",
+        "B2-X-U1-Q006"
+      ]
+    },
+    {
+      "id": "electromechanical-relays",
+      "term": "Electromechanical Relays",
+      "aliases": [
+        "Relay",
+        "Normally Open (NO)",
+        "Normally Closed (NC)",
+        "Reed Relay"
+      ],
+      "short": "Remote electromagnetic switches (designator K, drawn de-energized) with a primary circuit (coil and core) and secondary circuit (armature, spring, NO/NC contacts) whose contact ratings prevent arcing and pitting.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 27,
+          "text": "Relays (labeled K, always drawn de-energized) use a primary coil/core electromagnet to actuate a secondary armature, spring, and NO or NC contacts rated to avoid arcing and pitting."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "solenoid-and-holding-relays",
+        "overload-relay-protection"
+      ],
+      "sourceId": "B2-U1-Q023",
+      "questionIds": [
+        "B2-U1-Q023",
+        "B2-U1-Q024",
+        "B2-U1-Q025",
+        "B2-X-U1-Q007"
+      ]
+    },
+    {
+      "id": "solenoid-and-holding-relays",
+      "term": "Solenoid, Starting, and Holding Relays",
+      "aliases": [
+        "Solenoid Relay",
+        "Starting Relay",
+        "Holding Relay"
+      ],
+      "short": "Specialized relay applications: solenoids draw a plunger into a hollow coil for high-current or mechanical work, starting relays switch heavy starter current with low ignition current, and holding relays latch via their own contact.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 29,
+          "text": "Solenoids pull a plunger into a hollow coil for rugged high-current switching or mechanical motion, starting relays control heavy starter current, and holding relays stay latched via their own contact."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "electromechanical-relays",
+        "overload-relay-protection"
+      ],
+      "sourceId": "B2-U1-Q026",
+      "questionIds": [
+        "B2-U1-Q026",
+        "B2-H-U1-Q007",
+        "B2-X-U1-Q016"
+      ]
+    },
+    {
+      "id": "transformers-and-mutual-induction",
+      "term": "Transformers and Mutual Induction",
+      "aliases": [
+        "Mutual Induction",
+        "Autotransformer",
+        "Center-Tapped Transformer",
+        "Phase Dots"
+      ],
+      "short": "AC devices (designator T) coupling primary and secondary windings via mutual induction; includes laminated iron AF/power, powdered-iron/air RF, variable slug, center-tapped (180° split), and single-winding DC-passing autotransformers.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 33,
+          "text": "Transformers (T) transfer AC power by mutual induction; phase dots show in-phase (across) or 180-degree shift (opposite or omitted), center taps split secondary phase 180 degrees, and autotransformers alone pass DC."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "turns-ratio-and-impedance-matching",
+        "self-induction-and-cemf"
+      ],
+      "sourceId": "B2-U1-Q027",
+      "questionIds": [
+        "B2-U1-Q027",
+        "B2-U1-Q028",
+        "B2-U1-Q029",
+        "B2-U1-Q030",
+        "B2-X-U1-Q017"
+      ]
+    },
+    {
+      "id": "turns-ratio-and-impedance-matching",
+      "term": "Turns Ratio, Impedance Matching, and Three-Phase",
+      "aliases": [
+        "Step-Up Transformer",
+        "Step-Down Transformer",
+        "Impedance Matching",
+        "Three-Phase Transformer"
+      ],
+      "short": "Ideal transformers obey NP/NS = EP/ES = IS/IP (Pin = Pout), match high-Z sources to low-Z loads for maximum power transfer, and in three-phase units provide 120°-spaced delta/wye power in one compact core.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 38,
+          "text": "Turns ratio sets step-up or step-down voltage and inverse current while conserving power; audio transformers match impedances for maximum power transfer, and three-phase transformers provide 120-degree-spaced outputs."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "transformers-and-mutual-induction",
+        "inductive-reactance-ac"
+      ],
+      "sourceId": "B2-H-U1-Q009",
+      "questionIds": [
+        "B2-H-U1-Q009",
+        "B2-H-U1-Q010",
+        "B2-H-U1-Q011",
+        "B2-H-U1-Q012",
+        "B2-X-U1-Q008",
+        "B2-R-U1-Q003"
+      ]
+    },
+    {
+      "id": "capacitors-and-dielectrics",
+      "term": "Capacitors and Dielectrics",
+      "aliases": [
+        "Dielectric",
+        "Electrolytic Capacitor",
+        "Rotor-Stator",
+        "Compression Capacitor"
+      ],
+      "short": "Reactive components (C, Farads) storing electrostatic energy between two plates separated by a dielectric (C = kA/d); includes polarity-sensitive electrolytic filters and variable rotor-stator (area) and compression (distance) tuners.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 43,
+          "text": "Capacitors (C, Farads) store electrostatic energy across two plates and a dielectric (C = kA/d); electrolytic types offer high polarity-sensitive capacitance, while rotor-stator and compression types vary area or spacing."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "rc-time-constant-operation",
+        "inductors-and-magnetic-fields"
+      ],
+      "sourceId": "B2-U1-Q031",
+      "questionIds": [
+        "B2-U1-Q031",
+        "B2-U1-Q032",
+        "B2-U1-Q033",
+        "B2-H-U1-Q013"
+      ]
+    },
+    {
+      "id": "rc-time-constant-operation",
+      "term": "RC Time Constant and Operation",
+      "aliases": [
+        "Time Constant",
+        "TC = R × C",
+        "Five Time Constants"
+      ],
+      "short": "Series RC charging and discharging timing governed by TC = R × C (seconds), requiring 5 time constants for full charge or discharge; blocks steady DC once charged while continuously passing AC.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 45,
+          "text": "An RC time constant (TC = R × C) determines charge and discharge speed, with 5 time constants required for full charge; capacitors block steady DC once charged and continuously charge/discharge on AC."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "capacitors-and-dielectrics",
+        "resistor-factors-and-types"
+      ],
+      "sourceId": "B2-H-U1-Q014",
+      "questionIds": [
+        "B2-H-U1-Q014",
+        "B2-X-U1-Q009"
+      ]
+    },
+    {
+      "id": "pn-junction-diodes",
+      "term": "PN Junction Diodes",
+      "aliases": [
+        "Anode and Cathode",
+        "Depletion Region",
+        "Forward Bias",
+        "Reverse Bias",
+        "Thermal Runaway"
+      ],
+      "short": "Non-linear one-way semiconductors (CR or D, never mixed) formed by doping P and N regions to create a depletion barrier; forward bias (+ to P) conducts against the arrow, reverse bias blocks, and excessive bias causes thermal runaway or avalanche.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 49,
+          "text": "PN junction diodes (CR or D) conduct forward electron current cathode-to-anode against the arrow, block in reverse bias, have a negative temperature coefficient, and require a series current-limiting resistor."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "zener-and-led-diodes",
+        "bipolar-junction-transistors"
+      ],
+      "sourceId": "B2-U1-Q034",
+      "questionIds": [
+        "B2-U1-Q034",
+        "B2-H-U1-Q015",
+        "B2-X-U1-Q010",
+        "B2-X-U1-Q018",
+        "B2-R-U1-Q001",
+        "B2-R-U1-Q004"
+      ]
+    },
+    {
+      "id": "zener-and-led-diodes",
+      "term": "Zener Diodes and LEDs",
+      "aliases": [
+        "Zener Diode",
+        "BVR",
+        "Light Emitting Diode",
+        "Seven-Segment Display",
+        "Dot Matrix Display"
+      ],
+      "short": "Special-purpose diodes requiring series current-limiting resistors: Zeners regulate voltage in reverse-bias avalanche (at BVR, current with arrow), while forward-biased LEDs emit doping-determined light colors for indicators and displays.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 53,
+          "text": "Zener diodes regulate voltage in the reverse-bias avalanche region (BVR), whereas forward-biased LEDs emit photons whose color depends on doping and drive seven-segment or 5x7 dot matrix displays."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "pn-junction-diodes",
+        "resistor-factors-and-types"
+      ],
+      "sourceId": "B2-U1-Q035",
+      "questionIds": [
+        "B2-U1-Q035",
+        "B2-U1-Q036",
+        "B2-H-U1-Q016",
+        "B2-X-U1-Q019"
+      ]
+    },
+    {
+      "id": "bipolar-junction-transistors",
+      "term": "Bipolar Junction Transistors (BJT)",
+      "aliases": [
+        "BJT",
+        "NPN and PNP",
+        "Saturation and Cutoff",
+        "Emitter-Base Junction"
+      ],
+      "short": "Three-layer semiconductors (Q: Emitter, thin Base, Collector) acting as variable resistors, switches, or amplifiers; emitter arrow points toward N-type, normal bias is EB forward / CB reverse, and extremes are saturation (closed) and cutoff (open).",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 58,
+          "text": "BJTs (Q) use a thin base between emitter and collector with EB forward biased and CB reverse biased for normal operation, operating between cutoff (open) and saturation (closed) with a negative temperature coefficient."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "pn-junction-diodes",
+        "integrated-circuits-and-scales"
+      ],
+      "sourceId": "B2-U1-Q037",
+      "questionIds": [
+        "B2-U1-Q037",
+        "B2-U1-Q038",
+        "B2-H-U1-Q017",
+        "B2-X-U1-Q020"
+      ]
+    },
+    {
+      "id": "integrated-circuits-and-scales",
+      "term": "Integrated Circuits and Integration Scales",
+      "aliases": [
+        "Integrated Circuit (IC)",
+        "Linear Digital Mixed IC",
+        "SSI MSI LSI VLSI ULSI"
+      ],
+      "short": "Microscopic silicon chips integrating transistors, diodes, resistors, and small capacitors for small size, low cost, high reliability, and replace-not-repair troubleshooting; classified as linear, digital, or mixed across SSI to ULSI scales.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 61,
+          "text": "Integrated circuits pack complex linear, digital, or mixed circuitry onto silicon chips from SSI (<=100) through ULSI (>1 million components), with power, voltage, and non-integrable component limitations."
+        }
+      ],
+      "unit": 1,
+      "block": 2,
+      "related": [
+        "bipolar-junction-transistors",
+        "pn-junction-diodes"
+      ],
+      "sourceId": "B2-U1-Q039",
+      "questionIds": [
+        "B2-U1-Q039",
+        "B2-U1-Q040",
+        "B2-H-U1-Q018"
+      ]
+    },
+    {
+      "id": "electrical-power-systems",
+      "term": "Electrical Power Systems",
+      "aliases": [
+        "Primary Power",
+        "Redundant Power",
+        "Backup Power"
+      ],
+      "short": "A network of electrical components that supplies, transmits, and uses electric power, pairing primary commercial or facility power with redundant backup sources.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 63,
+          "text": "An electrical power system supplies, transmits, and uses power, often pairing primary commercial or base power with redundant batteries, automatic switches, and UPS units."
+        }
+      ],
+      "unit": 2,
+      "block": 2,
+      "related": [
+        "battery-cells-and-schematics",
+        "automatic-transfer-switch",
+        "uninterruptible-power-supply"
+      ],
+      "sourceId": "B2-U2-Q001",
+      "questionIds": [
+        "B2-U2-Q001"
+      ]
+    },
+    {
+      "id": "battery-cells-and-schematics",
+      "term": "Battery Cells and Schematic Symbols",
+      "aliases": [
+        "Single-Cell Battery",
+        "Multi-Cell Battery",
+        "Battery Lifespan"
+      ],
+      "short": "Devices that convert chemical energy into DC electrical energy, drawn with a short negative line and long positive line, and wired in series to sum cell voltages.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 63,
+          "text": "Batteries convert chemical energy into DC; schematic symbols use a shorter negative line and longer positive line, and series-connected cells add their voltages."
+        }
+      ],
+      "unit": 2,
+      "block": 2,
+      "related": [
+        "electrical-power-systems",
+        "primary-battery-cells",
+        "secondary-battery-cells"
+      ],
+      "sourceId": "B2-U2-Q002",
+      "questionIds": [
+        "B2-U2-Q002",
+        "B2-U2-Q003",
+        "B2-X-U2-Q007",
+        "B2-R-U2-Q001"
+      ]
+    },
+    {
+      "id": "primary-battery-cells",
+      "term": "Primary Cells (Carbon Zinc and Alkaline)",
+      "aliases": [
+        "Dry Cell",
+        "Carbon Zinc",
+        "Leclanché Cell",
+        "Alkaline Battery"
+      ],
+      "short": "Non-rechargeable dry cells using a moist paste electrolyte (1.5V nominal); carbon zinc is economical for moderate drain while alkaline excels at high current drain.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 64,
+          "text": "Carbon zinc (Leclanché) and alkaline are 1.5V primary dry cells discarded after discharge; alkaline has very low internal resistance for high drain but contains corrosive electrolyte."
+        }
+      ],
+      "unit": 2,
+      "block": 2,
+      "related": [
+        "battery-cells-and-schematics",
+        "secondary-battery-cells"
+      ],
+      "sourceId": "B2-U2-Q004",
+      "questionIds": [
+        "B2-U2-Q004",
+        "B2-U2-Q005",
+        "B2-U2-Q006",
+        "B2-H-U2-Q002"
+      ]
+    },
+    {
+      "id": "secondary-battery-cells",
+      "term": "Secondary Cells (Lead-Acid and Lithium-Ion)",
+      "aliases": [
+        "Rechargeable Battery",
+        "Lead-Acid",
+        "Lithium-Ion",
+        "Ni-Cd"
+      ],
+      "short": "Rechargeable cells restored by passing current opposite to discharge flow, including vented 2.0V lead-acid cells and lightweight ~3.0V lithium-ion cells with no memory effect.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 65,
+          "text": "Secondary cells recharge by reversing current; lead-acid (2.0V/cell) must be vented and cannot freeze discharged, while lithium-ion (~3.0V/cell) is lightweight with no memory effect."
+        }
+      ],
+      "unit": 2,
+      "block": 2,
+      "related": [
+        "battery-cells-and-schematics",
+        "primary-battery-cells",
+        "uninterruptible-power-supply"
+      ],
+      "sourceId": "B2-U2-Q007",
+      "questionIds": [
+        "B2-U2-Q007",
+        "B2-U2-Q008",
+        "B2-U2-Q009",
+        "B2-H-U2-Q001",
+        "B2-X-U2-Q001"
+      ]
+    },
+    {
+      "id": "ac-generator-phases",
+      "term": "Single-Phase and Three-Phase Generators",
+      "aliases": [
+        "AC Generator",
+        "Single-Phase",
+        "Three-Phase"
+      ],
+      "short": "Machines converting mechanical energy into sinusoidal AC; single-phase (120/240V) dips during each cycle, whereas three-phase (120/208V or 277/480V) delivers continuous power 120° apart.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 70,
+          "text": "Single-phase generators produce one alternating wave with cyclic power drops, whereas three-phase generators produce three sequential waves 120° apart for continuous, higher-efficiency power."
+        }
+      ],
+      "unit": 2,
+      "block": 2,
+      "related": [
+        "alternator-assemblies",
+        "alternator-parameters",
+        "automatic-transfer-switch"
+      ],
+      "sourceId": "B2-U2-Q010",
+      "questionIds": [
+        "B2-U2-Q010",
+        "B2-U2-Q011",
+        "B2-X-U2-Q008"
+      ]
+    },
+    {
+      "id": "alternator-assemblies",
+      "term": "Alternator Construction (Stator, Rotor, and Brushes)",
+      "aliases": [
+        "Stator",
+        "Rotor",
+        "Brush Assembly",
+        "Armature",
+        "Exciter Current"
+      ],
+      "short": "The three major alternator assemblies—stator (frame, poles, coils), rotor (shaft, core, coils, slip rings), and brushes (carbon-graphite, springs, holders)—where armature always means the output coils.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 71,
+          "text": "Alternators combine a stator, rotor, and brush assembly; DC exciter current establishes the magnetic field, and the armature always denotes whichever coils supply output voltage."
+        }
+      ],
+      "unit": 2,
+      "block": 2,
+      "related": [
+        "ac-generator-phases",
+        "rotating-armature-and-field",
+        "alternator-parameters"
+      ],
+      "sourceId": "B2-U2-Q012",
+      "questionIds": [
+        "B2-U2-Q012",
+        "B2-U2-Q013"
+      ]
+    },
+    {
+      "id": "rotating-armature-and-field",
+      "term": "Rotating Armature vs. Rotating Field Alternators",
+      "aliases": [
+        "Rotating Armature",
+        "Rotating Field"
+      ],
+      "short": "Rotating-armature alternators draw output through slip rings and brushes (low-voltage due to arcing), while rotating-field alternators draw output from the stationary stator for high-power loads.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 72,
+          "text": "Rotating-armature alternators suffer brush arcing under heavy load, whereas rotating-field alternators take output from the stationary stator to eliminate arcing in high-voltage, high-current applications."
+        }
+      ],
+      "unit": 2,
+      "block": 2,
+      "related": [
+        "alternator-assemblies",
+        "alternator-parameters"
+      ],
+      "sourceId": "B2-U2-Q014",
+      "questionIds": [
+        "B2-U2-Q014",
+        "B2-H-U2-Q003",
+        "B2-X-U2-Q002"
+      ]
+    },
+    {
+      "id": "alternator-parameters",
+      "term": "Alternator Operational Parameters and Ratings",
+      "aliases": [
+        "kVA Rating",
+        "Alternator Frequency",
+        "Alternator Voltage"
+      ],
+      "short": "Frequency depends on prime mover speed and armature coil pairs; voltage scales with speed, total coils, and magnetic field strength; output is typically rated in kVA, kW, volts, amps, and power factor.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 74,
+          "text": "Alternator frequency depends on prime mover speed and coil pairs; voltage scales with speed, total coils, and field strength; generators are usually rated in kVA."
+        }
+      ],
+      "unit": 2,
+      "block": 2,
+      "related": [
+        "ac-generator-phases",
+        "alternator-assemblies",
+        "rotating-armature-and-field"
+      ],
+      "sourceId": "B2-U2-Q015",
+      "questionIds": [
+        "B2-U2-Q015",
+        "B2-H-U2-Q004",
+        "B2-X-U2-Q008"
+      ]
+    },
+    {
+      "id": "automatic-transfer-switch",
+      "term": "Automatic Transfer Switch (ATS)",
+      "aliases": [
+        "ATS",
+        "Transfer Switch"
+      ],
+      "short": "Switches loads automatically between utility and generator power in 5–10 seconds while maintaining source isolation (preventing utility backfeed), synchronizing sources, and managing generator cool-down.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 75,
+          "text": "An ATS senses utility loss, starts the generator, transfers the load in 5–10 seconds while isolating and synchronizing sources, and returns the load to utility before generator cool-down."
+        }
+      ],
+      "unit": 2,
+      "block": 2,
+      "related": [
+        "electrical-power-systems",
+        "ac-generator-phases",
+        "uninterruptible-power-supply"
+      ],
+      "sourceId": "B2-U2-Q016",
+      "questionIds": [
+        "B2-U2-Q016",
+        "B2-H-U2-Q005",
+        "B2-H-U2-Q006",
+        "B2-X-U2-Q003"
+      ]
+    },
+    {
+      "id": "uninterruptible-power-supply",
+      "term": "Uninterruptible Power Supply (UPS) and Inverters",
+      "aliases": [
+        "UPS",
+        "Inverter",
+        "Battery Charger"
+      ],
+      "short": "A backup system combining a battery, embedded AC-to-DC charger, and DC-to-AC inverter to deliver instant, clean, surge-protected AC power with zero downtime during outages or generator transfer.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 75,
+          "text": "A UPS combines a battery, charger, and DC-to-AC inverter to supply instant clean AC power, masking 5–15 minute outages, supporting orderly shutdowns, or bridging generator transfer."
+        }
+      ],
+      "unit": 2,
+      "block": 2,
+      "related": [
+        "electrical-power-systems",
+        "automatic-transfer-switch",
+        "secondary-battery-cells"
+      ],
+      "sourceId": "B2-U2-Q017",
+      "questionIds": [
+        "B2-U2-Q017",
+        "B2-U2-Q018",
+        "B2-H-U2-Q005",
+        "B2-X-U2-Q009"
+      ]
+    },
+    {
+      "id": "dc-power-supply-stages",
+      "term": "DC Power Supply Stages and Transformer",
+      "aliases": [
+        "Power Supply",
+        "Power Supply Block Diagram",
+        "Transformer Stage"
+      ],
+      "short": "A four-stage conversion chain—transformer (scales AC voltage), rectifier (AC to pulsating DC), filter (smooths ripple), and voltage regulator (holds DC steady)—powering DC electronic circuits from AC mains.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 78,
+          "text": "A DC power supply converts AC (such as 120V/60 Hz) to steady DC through four stages: transformer, rectifier, filter, and voltage regulator."
+        }
+      ],
+      "unit": 2,
+      "block": 2,
+      "related": [
+        "half-wave-rectifier",
+        "full-wave-bridge-rectifier",
+        "ripple-and-capacitor-filters",
+        "shunt-voltage-regulator"
+      ],
+      "sourceId": "B2-U2-Q019",
+      "questionIds": [
+        "B2-U2-Q019"
+      ]
+    },
+    {
+      "id": "half-wave-rectifier",
+      "term": "Half-Wave Rectifier",
+      "aliases": [
+        "Single-Diode Rectifier",
+        "Rectification"
+      ],
+      "short": "A single-diode rectifier that passes only one alternation of each AC cycle, producing full secondary peak voltage at 1x input frequency but zero output half the time.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 79,
+          "text": "A half-wave rectifier uses one diode to pass half of each AC cycle, yielding full secondary peak voltage at the input frequency while blocking the other alternation."
+        }
+      ],
+      "unit": 2,
+      "block": 2,
+      "related": [
+        "dc-power-supply-stages",
+        "full-wave-bridge-rectifier"
+      ],
+      "sourceId": "B2-U2-Q020",
+      "questionIds": [
+        "B2-U2-Q020",
+        "B2-X-U2-Q010",
+        "B2-R-U2-Q002"
+      ]
+    },
+    {
+      "id": "full-wave-bridge-rectifier",
+      "term": "Full-Wave Bridge Rectifier and Polarity",
+      "aliases": [
+        "Bridge Rectifier",
+        "Polarity Determination"
+      ],
+      "short": "A four-diode rectifier where two diodes conduct per AC alternation, delivering full secondary voltage at twice the input frequency; reversing all four diodes inverts DC output polarity.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 80,
+          "text": "A full-wave bridge rectifier conducts two of four diodes on each AC alternation to produce twice the input pulse frequency; all four diodes must be reversed to invert output polarity."
+        }
+      ],
+      "unit": 2,
+      "block": 2,
+      "related": [
+        "dc-power-supply-stages",
+        "half-wave-rectifier",
+        "ripple-and-capacitor-filters"
+      ],
+      "sourceId": "B2-U2-Q021",
+      "questionIds": [
+        "B2-U2-Q021",
+        "B2-H-U2-Q008",
+        "B2-H-U2-Q009",
+        "B2-X-U2-Q004"
+      ]
+    },
+    {
+      "id": "ripple-and-capacitor-filters",
+      "term": "Ripple Amplitude and Capacitor Filters",
+      "aliases": [
+        "Ripple",
+        "Ripple Amplitude",
+        "Capacitor Filter"
+      ],
+      "short": "Ripple is unwanted AC variation on converted DC that degrades audio, video, and test gear; a parallel capacitor charges on peaks and discharges on dips so larger capacitance lowers ripple amplitude.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 81,
+          "text": "Ripple amplitude is the difference between maximum and minimum filtered DC voltage; a larger filter capacitor stores more energy and reduces ripple toward flat DC."
+        }
+      ],
+      "unit": 2,
+      "block": 2,
+      "related": [
+        "full-wave-bridge-rectifier",
+        "rc-and-lc-filters",
+        "dc-power-supply-stages"
+      ],
+      "sourceId": "B2-U2-Q022",
+      "questionIds": [
+        "B2-U2-Q022",
+        "B2-H-U2-Q007",
+        "B2-H-U2-Q009",
+        "B2-X-U2-Q011"
+      ]
+    },
+    {
+      "id": "rc-and-lc-filters",
+      "term": "RC and LC Power Supply Filters",
+      "aliases": [
+        "RC Filter",
+        "LC Filter",
+        "Inductor-Capacitor Filter"
+      ],
+      "short": "Multi-component filter networks that shrink ripple amplitude beyond a single capacitor; RC filters allow smaller capacitors but drop DC voltage, whereas LC filters avoid DC drop and yield the smallest ripple.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 82,
+          "text": "RC filters reduce ripple with smaller capacitors but drop DC voltage across the resistor; LC filters avoid significant DC voltage drop and deliver the smallest ripple."
+        }
+      ],
+      "unit": 2,
+      "block": 2,
+      "related": [
+        "ripple-and-capacitor-filters",
+        "shunt-voltage-regulator"
+      ],
+      "sourceId": "B2-U2-Q023",
+      "questionIds": [
+        "B2-U2-Q023",
+        "B2-H-U2-Q010",
+        "B2-X-U2-Q005"
+      ]
+    },
+    {
+      "id": "shunt-voltage-regulator",
+      "term": "Shunt (Zener Diode) Voltage Regulator",
+      "aliases": [
+        "Voltage Regulator",
+        "Zener Diode Regulator",
+        "Shunt Regulator"
+      ],
+      "short": "A Zener diode wired in parallel with the load and in series with resistor R1, using reverse-bias conduction to divert excess current through R1 and keep DC load voltage steady within rated limits.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 83,
+          "text": "A shunt voltage regulator places a reverse-biased Zener diode in parallel with the load and in series with R1, absorbing input or load variations within its rated range."
+        }
+      ],
+      "unit": 2,
+      "block": 2,
+      "related": [
+        "dc-power-supply-stages",
+        "rc-and-lc-filters"
+      ],
+      "sourceId": "B2-U2-Q024",
+      "questionIds": [
+        "B2-U2-Q024",
+        "B2-H-U2-Q011",
+        "B2-H-U2-Q012",
+        "B2-X-U2-Q006",
+        "B2-X-U2-Q012"
+      ]
+    },
+    {
+      "id": "transistor-bias-operating-conditions",
+      "term": "Transistor Bias & Operating Conditions",
+      "aliases": [
+        "Static Condition",
+        "Quiescent Condition",
+        "Dynamic Condition",
+        "Forward Bias Control"
+      ],
+      "short": "Average DC voltage setting a transistor static (quiescent) operating point before an input signal shifts it into the varying dynamic condition.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 85,
+          "text": "Bias is the average DC voltage establishing the static (quiescent) operating point; applying an input signal varies bias and places the amplifier in its dynamic operating condition."
+        }
+      ],
+      "unit": 3,
+      "block": 2,
+      "related": [
+        "voltage-divider-biasing",
+        "amplifier-gain",
+        "common-emitter-amplifier"
+      ],
+      "sourceId": "B2-U3-Q002",
+      "questionIds": [
+        "B2-U3-Q001",
+        "B2-U3-Q002",
+        "B2-U3-Q003",
+        "B2-U3-Q004",
+        "B2-X-U3-Q001"
+      ]
+    },
+    {
+      "id": "voltage-divider-biasing",
+      "term": "Voltage Divider Biasing (RD, RB, RL)",
+      "aliases": [
+        "Single-Supply Biasing",
+        "Dropping Resistor RD",
+        "Load Resistor RL"
+      ],
+      "short": "Single-VCC biasing network using mandatory RD with REB (and optional parallel RB) to set 0.6 V forward bias while series RL develops the output voltage.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 87,
+          "text": "A single VCC supply uses mandatory resistor RD and emitter-base resistance REB as a voltage divider to set 0.6 V forward bias, optional parallel RB for stability, and series RL to develop output voltage."
+        }
+      ],
+      "unit": 3,
+      "block": 2,
+      "related": [
+        "transistor-bias-operating-conditions",
+        "temperature-stabilization"
+      ],
+      "sourceId": "B2-U3-Q005",
+      "questionIds": [
+        "B2-U3-Q005",
+        "B2-U3-Q006",
+        "B2-U3-Q007",
+        "B2-H-U3-Q001",
+        "B2-X-U3-Q007"
+      ]
+    },
+    {
+      "id": "amplifier-gain",
+      "term": "Amplifier Gain (A)",
+      "aliases": [
+        "Voltage Gain",
+        "Current Gain",
+        "Power Gain",
+        "AV"
+      ],
+      "short": "Dimensionless ratio of output change to input change (A = ΔOutput / ΔInput), expressed as a plain number where values greater than 1 indicate an increase.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 88,
+          "text": "Amplifier gain (A) is the output-to-input change ratio (ΔOutput / ΔInput) expressed as a plain unitless number for voltage, current, or power."
+        }
+      ],
+      "unit": 3,
+      "block": 2,
+      "related": [
+        "transistor-bias-operating-conditions",
+        "cascade-amplifier",
+        "fidelity-efficiency-distortion"
+      ],
+      "sourceId": "B2-U3-Q008",
+      "questionIds": [
+        "B2-U3-Q008",
+        "B2-H-U3-Q002",
+        "B2-X-U3-Q002"
+      ]
+    },
+    {
+      "id": "fidelity-efficiency-distortion",
+      "term": "Fidelity, Efficiency, and Distortion",
+      "aliases": [
+        "Amplitude Distortion",
+        "Signal Fidelity",
+        "Amplifier Efficiency"
+      ],
+      "short": "Core amplifier metrics: fidelity measures waveform accuracy, efficiency compares output power to total input power, and distortion alters amplitude proportionality.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 89,
+          "text": "Fidelity measures accurate reproduction, efficiency is the ratio of output signal power to total input power, and amplitude distortion occurs when operation approaches cutoff or saturation."
+        }
+      ],
+      "unit": 3,
+      "block": 2,
+      "related": [
+        "amplifier-classes-of-operation",
+        "overdriven-amplifier",
+        "amplifier-gain"
+      ],
+      "sourceId": "B2-U3-Q009",
+      "questionIds": [
+        "B2-U3-Q009",
+        "B2-U3-Q010",
+        "B2-X-U3-Q008"
+      ]
+    },
+    {
+      "id": "amplifier-classes-of-operation",
+      "term": "Amplifier Classes of Operation (A, AB, B, C)",
+      "aliases": [
+        "Class A",
+        "Class AB",
+        "Class B",
+        "Class C"
+      ],
+      "short": "Classification by collector conduction angle: Class A (360°), Class AB (51%–99%), Class B (180°), and Class C (<180°), trading fidelity for efficiency.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 90,
+          "text": "Amplifier classes are defined by conduction angle—Class A (360°), AB (>180° to <360°), B (180°), and C (<180°)—moving from highest fidelity in Class A to highest efficiency in Class C."
+        }
+      ],
+      "unit": 3,
+      "block": 2,
+      "related": [
+        "fidelity-efficiency-distortion",
+        "overdriven-amplifier"
+      ],
+      "sourceId": "B2-U3-Q011",
+      "questionIds": [
+        "B2-U3-Q011",
+        "B2-U3-Q012",
+        "B2-U3-Q013",
+        "B2-U3-Q014",
+        "B2-X-U3-Q003",
+        "B2-X-U3-Q009"
+      ]
+    },
+    {
+      "id": "overdriven-amplifier",
+      "term": "Overdriven Amplifier",
+      "aliases": [
+        "Overdrive Clipping",
+        "Saturation and Cutoff Clipping"
+      ],
+      "short": "An amplifier stage—not an operating class—driven into both saturation and cutoff by an excessive input signal, clipping both waveform peaks with poor fidelity and efficiency.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 92,
+          "text": "An overdriven amplifier is a stage driven into saturation on one alternation and cutoff on the other by an excessive input signal, chopping both peaks until input amplitude is reduced."
+        }
+      ],
+      "unit": 3,
+      "block": 2,
+      "related": [
+        "amplifier-classes-of-operation",
+        "fidelity-efficiency-distortion"
+      ],
+      "sourceId": "B2-U3-Q015",
+      "questionIds": [
+        "B2-U3-Q015",
+        "B2-H-U3-Q003"
+      ]
+    },
+    {
+      "id": "amplifier-configurations",
+      "term": "Amplifier Configurations Identification",
+      "aliases": [
+        "Common Element",
+        "Grounded Element",
+        "Three-Step Identification"
+      ],
+      "short": "Three basic transistor hookups (CE, CB, CC) identified by locating input (emitter or base, never collector), output (collector or emitter, never base), and the remaining DC-steady common element.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 93,
+          "text": "The common element is shared by input and output paths and held at a steady DC level; input is never applied to the collector and output is never taken from the base."
+        }
+      ],
+      "unit": 3,
+      "block": 2,
+      "related": [
+        "common-emitter-amplifier",
+        "common-base-amplifier",
+        "common-collector-amplifier"
+      ],
+      "sourceId": "B2-U3-Q016",
+      "questionIds": [
+        "B2-U3-Q016",
+        "B2-X-U3-Q004"
+      ]
+    },
+    {
+      "id": "common-emitter-amplifier",
+      "term": "Common Emitter (CE) Amplifier",
+      "aliases": [
+        "Grounded Emitter",
+        "CE Amplifier"
+      ],
+      "short": "Versatile general-purpose configuration (base in, collector out, emitter common) providing voltage, current, and power gains above 1 with a 180-degree phase shift.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 94,
+          "text": "The Common Emitter amplifier delivers both voltage and current gains greater than 1 for high power gain, producing an amplified collector output 180 degrees out of phase with the base input."
+        }
+      ],
+      "unit": 3,
+      "block": 2,
+      "related": [
+        "amplifier-configurations",
+        "common-base-amplifier",
+        "common-collector-amplifier"
+      ],
+      "sourceId": "B2-U3-Q017",
+      "questionIds": [
+        "B2-U3-Q017",
+        "B2-H-U3-Q004"
+      ]
+    },
+    {
+      "id": "common-base-amplifier",
+      "term": "Common Base (CB) Amplifier",
+      "aliases": [
+        "Grounded Base",
+        "CB Amplifier"
+      ],
+      "short": "Voltage-gain specialist (emitter in, collector out, base at AC ground via C1) offering Av > 1, Ai < 1, and 0° phase shift for mic preamps and UHF/VHF impedance matching.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 95,
+          "text": "The Common Base amplifier holds the base at steady DC through capacitor C1, delivering high voltage gain (>1), current gain <1, and zero phase shift for microphone preamps and UHF/VHF stages."
+        }
+      ],
+      "unit": 3,
+      "block": 2,
+      "related": [
+        "amplifier-configurations",
+        "common-emitter-amplifier",
+        "common-collector-amplifier"
+      ],
+      "sourceId": "B2-U3-Q018",
+      "questionIds": [
+        "B2-U3-Q018",
+        "B2-H-U3-Q005",
+        "B2-X-U3-Q004"
+      ]
+    },
+    {
+      "id": "common-collector-amplifier",
+      "term": "Common Collector (CC) Amplifier",
+      "aliases": [
+        "Emitter Follower",
+        "Grounded Collector",
+        "CC Amplifier"
+      ],
+      "short": "Current-gain specialist (base in, emitter out, collector common) delivering Ai > 1, high power gain, Av < 1, excellent stability, and an in-phase output.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 96,
+          "text": "The Common Collector (emitter follower) amplifier specializes in current and power amplification with voltage gain always less than 1, strong stability, and an in-phase output across the emitter resistor."
+        }
+      ],
+      "unit": 3,
+      "block": 2,
+      "related": [
+        "amplifier-configurations",
+        "common-emitter-amplifier",
+        "common-base-amplifier"
+      ],
+      "sourceId": "B2-U3-Q019",
+      "questionIds": [
+        "B2-U3-Q019",
+        "B2-H-U3-Q006",
+        "B2-X-U3-Q010"
+      ]
+    },
+    {
+      "id": "cascade-amplifier",
+      "term": "Multistage (Cascade) Amplifier",
+      "aliases": [
+        "Cascade Amplifier",
+        "Series Amplifier Stages",
+        "Total Voltage Gain"
+      ],
+      "short": "Multiple low-gain (~10) amplifier stages wired in series via coupling circuits so total voltage gain multiplies (AV(TOTAL) = AV1 × AV2 × AV3) without instability.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 97,
+          "text": "Cascading series amplifier stages keeps each stage near a stable gain of 10 while multiplying individual gains together (AV1 × AV2 × AV3) to achieve high overall amplification."
+        }
+      ],
+      "unit": 3,
+      "block": 2,
+      "related": [
+        "amplifier-coupling-types",
+        "amplifier-gain"
+      ],
+      "sourceId": "B2-U3-Q020",
+      "questionIds": [
+        "B2-U3-Q020",
+        "B2-H-U3-Q007"
+      ]
+    },
+    {
+      "id": "amplifier-coupling-types",
+      "term": "Amplifier Coupling Types",
+      "aliases": [
+        "Direct Coupling",
+        "RC Coupling",
+        "LC Coupling",
+        "Transformer Coupling"
+      ],
+      "short": "Four interstage link methods: Direct (DC/AC, low efficiency), RC (most common, audio), LC (higher frequencies), and Transformer (RF tuning, isolation, impedance matching).",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 98,
+          "text": "Cascade stages connect via Direct coupling (DC and AC, lossy), RC coupling (most common, audio), LC coupling (high frequency), or Transformer coupling (RF tuning, isolation, and impedance matching)."
+        }
+      ],
+      "unit": 3,
+      "block": 2,
+      "related": [
+        "cascade-amplifier",
+        "common-base-amplifier"
+      ],
+      "sourceId": "B2-U3-Q021",
+      "questionIds": [
+        "B2-U3-Q021",
+        "B2-U3-Q022",
+        "B2-H-U3-Q008",
+        "B2-X-U3-Q005",
+        "B2-R-U3-Q001"
+      ]
+    },
+    {
+      "id": "temperature-stabilization",
+      "term": "Temperature Stabilization",
+      "aliases": [
+        "Thermal Stabilization",
+        "Transistor NTC Compensation"
+      ],
+      "short": "Circuit method that counters a transistor negative temperature coefficient by reducing forward bias as heat rises, raising resistance to curb collector current.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 99,
+          "text": "Temperature stabilization offsets a transistor negative temperature coefficient by reducing forward bias as heat increases, increasing resistance so collector current falls and voltage drop rises."
+        }
+      ],
+      "unit": 3,
+      "block": 2,
+      "related": [
+        "heat-sinks-and-cooling-fans",
+        "voltage-divider-biasing"
+      ],
+      "sourceId": "B2-U3-Q023",
+      "questionIds": [
+        "B2-U3-Q023",
+        "B2-H-U3-Q009"
+      ]
+    },
+    {
+      "id": "heat-sinks-and-cooling-fans",
+      "term": "Heat Sinks and Cooling Fans",
+      "aliases": [
+        "Heat Sink",
+        "Cooling Fan",
+        "Thermal Dissipation"
+      ],
+      "short": "Hardware cooling methods: finned metal heat sinks conduct junction heat from transistor cases to air, while cooling fans (rated by max airflow and motor power) cool larger areas.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 99,
+          "text": "Heat sinks attach directly to transistor metal cases to dissipate junction heat into air, while cooling fans move air across larger components and are specified by maximum airflow and motor power."
+        }
+      ],
+      "unit": 3,
+      "block": 2,
+      "related": [
+        "temperature-stabilization"
+      ],
+      "sourceId": "B2-X-U3-Q011",
+      "questionIds": [
+        "B2-X-U3-Q011"
+      ]
+    },
+    {
+      "id": "field-effect-transistor",
+      "term": "Field-Effect Transistor (FET, JFET, MOSFET)",
+      "aliases": [
+        "FET",
+        "JFET",
+        "MOSFET",
+        "Source Drain Gate"
+      ],
+      "short": "Voltage-controlled three-terminal transistor (Source, Drain, Gate) with high input resistance and low noise; JFETs use an uninterrupted channel while MOSFETs use an ESD-sensitive SiO2-insulated gate.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 100,
+          "text": "FETs use gate voltage to control channel current between source and drain, offering high input resistance and low noise; JFETs use an uninterrupted channel while MOSFETs insulate the gate with fragile silicon dioxide."
+        }
+      ],
+      "unit": 3,
+      "block": 2,
+      "related": [
+        "solid-state-relay",
+        "temperature-stabilization"
+      ],
+      "sourceId": "B2-U3-Q024",
+      "questionIds": [
+        "B2-U3-Q024",
+        "B2-H-U3-Q010",
+        "B2-H-U3-Q011",
+        "B2-X-U3-Q012"
+      ]
+    },
+    {
+      "id": "solid-state-relay",
+      "term": "Solid-State Relay (SSR)",
+      "aliases": [
+        "SSR",
+        "Optically Coupled Relay",
+        "Back-to-Back MOSFET Switch"
+      ],
+      "short": "Purely electronic relay with no moving parts using an LED optically coupled to a photodiode array (PDA) driving back-to-back MOSFETs; long life, higher cost, single-pole NO only.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 103,
+          "text": "A solid-state relay optically couples a primary LED to a photodiode array driving back-to-back source-tied MOSFETs for AC switching, delivering long life without moving parts at higher cost and single-pole NO limits."
+        }
+      ],
+      "unit": 3,
+      "block": 2,
+      "related": [
+        "field-effect-transistor"
+      ],
+      "sourceId": "B2-H-U3-Q012",
+      "questionIds": [
+        "B2-H-U3-Q012",
+        "B2-X-U3-Q006",
+        "B2-R-U3-Q002"
+      ]
+    },
+    {
+      "id": "oscillator-fundamentals",
+      "term": "Oscillator Fundamentals and Stability",
+      "aliases": [
+        "Wave Generator",
+        "Relaxation Oscillator",
+        "Amplitude Stability",
+        "Frequency Stability"
+      ],
+      "short": "An oscillator converts DC power into a repetitive AC waveform (sinusoidal or non-sinusoidal) while maintaining amplitude and frequency stability.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 105,
+          "text": "Oscillators convert DC into repetitive sinusoidal or non-sinusoidal (relaxation) AC waveforms and require both amplitude stability (preventing damaging spikes) and frequency stability."
+        }
+      ],
+      "unit": 4,
+      "block": 2,
+      "related": [
+        "oscillator-requirements",
+        "crystal-oscillator",
+        "astable-multivibrator"
+      ],
+      "sourceId": "B2-U4-Q001",
+      "questionIds": [
+        "B2-U4-Q001",
+        "B2-U4-Q002",
+        "B2-U4-Q003"
+      ]
+    },
+    {
+      "id": "oscillator-requirements",
+      "term": "Four Requirements for Oscillation",
+      "aliases": [
+        "Frequency Determining Device",
+        "FDD",
+        "Regenerative Feedback",
+        "Damping"
+      ],
+      "short": "Sustaining constant oscillation requires a DC power source, a Frequency Determining Device (FDD), an amplifier for gain, and regenerative feedback to overcome damping.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 106,
+          "text": "Every self-sustaining oscillator needs a DC power source, a Frequency Determining Device (crystal, tank circuit, or RC network), an amplifier, and regenerative feedback to counteract internal-resistance damping."
+        }
+      ],
+      "unit": 4,
+      "block": 2,
+      "related": [
+        "oscillator-fundamentals",
+        "crystal-oscillator",
+        "voltage-controlled-oscillator"
+      ],
+      "sourceId": "B2-U4-Q004",
+      "questionIds": [
+        "B2-U4-Q004",
+        "B2-U4-Q005",
+        "B2-X-U4-Q001"
+      ]
+    },
+    {
+      "id": "crystal-oscillator",
+      "term": "Quartz Crystal Oscillator",
+      "aliases": [
+        "Crystal Oscillator",
+        "Piezoelectric Effect",
+        "Crystal Holder",
+        "TCXO"
+      ],
+      "short": "The most widely used oscillator, employing a quartz crystal resonator via the piezoelectric effect for high frequency, load stability, and low cost.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 107,
+          "text": "Quartz crystal oscillators exploit the piezoelectric effect inside a protective holder that allows vibration; ovens or temperature compensation counter thermal shift while aging causes near-linear drift."
+        }
+      ],
+      "unit": 4,
+      "block": 2,
+      "related": [
+        "oscillator-requirements",
+        "timing-sources-and-standards",
+        "atomic-oscillators"
+      ],
+      "sourceId": "B2-U4-Q006",
+      "questionIds": [
+        "B2-U4-Q006",
+        "B2-U4-Q007",
+        "B2-U4-Q008",
+        "B2-H-U4-Q001",
+        "B2-X-U4-Q002"
+      ]
+    },
+    {
+      "id": "voltage-controlled-oscillator",
+      "term": "Voltage Controlled Oscillator (VCO)",
+      "aliases": [
+        "VCO",
+        "Tank Circuit",
+        "Flywheel Effect",
+        "Varactor",
+        "FM Modulator"
+      ],
+      "short": "An oscillator whose output frequency varies with an input control voltage, using an LC tank circuit (flywheel effect) and a varactor diode.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 108,
+          "text": "A VCO raises or lowers frequency as control voltage changes, using a varactor diode in an LC tank circuit (flywheel effect); driving a VCO with audio directly creates an FM signal."
+        }
+      ],
+      "unit": 4,
+      "block": 2,
+      "related": [
+        "phase-lock-loop",
+        "oscillator-requirements",
+        "crystal-oscillator"
+      ],
+      "sourceId": "B2-U4-Q009",
+      "questionIds": [
+        "B2-U4-Q009",
+        "B2-U4-Q010",
+        "B2-U4-Q011",
+        "B2-H-U4-Q002"
+      ]
+    },
+    {
+      "id": "phase-lock-loop",
+      "term": "Phase Lock Loop (PLL)",
+      "aliases": [
+        "PLL",
+        "Error Voltage",
+        "Tuning Voltage"
+      ],
+      "short": "A feedback stabilization circuit that compares actual VCO frequency against a computer command and outputs an error/tuning voltage to correct mismatch.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 109,
+          "text": "A Phase Lock Loop compares a computer’s commanded operational frequency with the VCO output and sends an error/tuning voltage whenever they differ to lock the oscillator on frequency."
+        }
+      ],
+      "unit": 4,
+      "block": 2,
+      "related": [
+        "voltage-controlled-oscillator",
+        "oscillator-requirements"
+      ],
+      "sourceId": "B2-U4-Q012",
+      "questionIds": [
+        "B2-U4-Q012",
+        "B2-X-U4-Q006"
+      ]
+    },
+    {
+      "id": "audio-frequency-generator",
+      "term": "Audio Frequency Generator",
+      "aliases": [
+        "Audio Oscillator",
+        "Sine-Wave Audio Generator",
+        "Square-Wave Audio Generator"
+      ],
+      "short": "A test oscillator generating clean, low-harmonic sine or square waves across 20 Hz to 20 kHz (some up to 200 kHz) to test audio equipment and radio receivers.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 110,
+          "text": "Audio frequency generators supply stable, low-harmonic 20 Hz to 20 kHz signals for testing audio gear and modulating RF carriers to check radio receiver demodulation across the 300 Hz to 3.5 kHz voice band."
+        }
+      ],
+      "unit": 4,
+      "block": 2,
+      "related": [
+        "oscillator-fundamentals",
+        "sweep-generator"
+      ],
+      "sourceId": "B2-U4-Q013",
+      "questionIds": [
+        "B2-U4-Q013",
+        "B2-H-U4-Q006",
+        "B2-X-U4-Q003"
+      ]
+    },
+    {
+      "id": "timing-sources-and-standards",
+      "term": "Timing Sources and Frequency Standards",
+      "aliases": [
+        "Primary Frequency Standard",
+        "Secondary Frequency Standard",
+        "Frequency Drift"
+      ],
+      "short": "Synchronizing clocks whose accuracy depends on frequency resolution and drift, classified as primary or secondary strictly by how they are used in calibration.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 110,
+          "text": "Timing accuracy improves with higher oscillator frequency and lower drift; any clock used as the sole calibration reference is a primary standard, while one calibrated to a primary is a secondary standard."
+        }
+      ],
+      "unit": 4,
+      "block": 2,
+      "related": [
+        "atomic-oscillators",
+        "crystal-oscillator"
+      ],
+      "sourceId": "B2-U4-Q014",
+      "questionIds": [
+        "B2-U4-Q014",
+        "B2-H-U4-Q003",
+        "B2-H-U4-Q004"
+      ]
+    },
+    {
+      "id": "atomic-oscillators",
+      "term": "Atomic Time and Atomic Oscillators",
+      "aliases": [
+        "Atomic Time",
+        "Rubidium Gas Cell Oscillator",
+        "Cesium Beam Oscillator",
+        "GMT"
+      ],
+      "short": "Ultra-stable timekeepers counting atomic vibrations (rubidium at 6.83 GHz, 1 µs/24h drift; cesium at 9.19 GHz, 200 ns/24h drift) referenced to GMT.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 111,
+          "text": "Atomic Time uses GMT as its starting point and relies on rubidium gas cell (6,834,682,608 Hz; 1 µs/24h drift) and cesium beam (9,192,631,770 Hz; 200 ns/24h drift) oscillators for global digital synchronization."
+        }
+      ],
+      "unit": 4,
+      "block": 2,
+      "related": [
+        "timing-sources-and-standards",
+        "crystal-oscillator"
+      ],
+      "sourceId": "B2-U4-Q015",
+      "questionIds": [
+        "B2-U4-Q015",
+        "B2-U4-Q016",
+        "B2-H-U4-Q005",
+        "B2-X-U4-Q007"
+      ]
+    },
+    {
+      "id": "astable-multivibrator",
+      "term": "Astable Multivibrator",
+      "aliases": [
+        "Free-Running Multivibrator",
+        "Square Wave",
+        "Rectangular Wave"
+      ],
+      "short": "A free-running relaxation oscillator with no stable states that uses RC timing to generate two 180-degree out-of-phase square or rectangular collector outputs.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 113,
+          "text": "An astable multivibrator has no stable states, switches continuously via capacitor charge/discharge cycles, and outputs 180-degree out-of-phase square or rectangular waves from its two collectors."
+        }
+      ],
+      "unit": 4,
+      "block": 2,
+      "related": [
+        "monostable-multivibrator",
+        "bistable-multivibrator",
+        "oscillator-fundamentals"
+      ],
+      "sourceId": "B2-U4-Q017",
+      "questionIds": [
+        "B2-U4-Q017",
+        "B2-H-U4-Q007",
+        "B2-X-U4-Q005",
+        "B2-R-U4-Q001"
+      ]
+    },
+    {
+      "id": "monostable-multivibrator",
+      "term": "Monostable Multivibrator",
+      "aliases": [
+        "Start-Stop Multivibrator",
+        "One-Shot Multivibrator"
+      ],
+      "short": "A triggered multivibrator with one stable state that outputs one calibrated pulse per trigger at the same frequency as the input triggers.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 114,
+          "text": "A monostable (start-stop or one-shot) multivibrator has one stable state, fires one pulse per trigger with variable-resistor width control, and serves in radar timing, delay, and gated circuits."
+        }
+      ],
+      "unit": 4,
+      "block": 2,
+      "related": [
+        "astable-multivibrator",
+        "bistable-multivibrator"
+      ],
+      "sourceId": "B2-U4-Q018",
+      "questionIds": [
+        "B2-U4-Q018",
+        "B2-H-U4-Q009",
+        "B2-X-U4-Q004"
+      ]
+    },
+    {
+      "id": "bistable-multivibrator",
+      "term": "Bistable Multivibrator (Flip-Flop)",
+      "aliases": [
+        "Flip-Flop",
+        "Frequency Divider",
+        "Pulse Recurring Frequency",
+        "PRF"
+      ],
+      "short": "A direct-coupled multivibrator with two stable states that requires two triggers per full cycle, acting as a 2:1 frequency divider and binary counter element.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 115,
+          "text": "A bistable multivibrator (flip-flop) holds two stable states, divides input PRF by two, produces 180-degree out-of-phase square waves, and underpins binary counting in digital computers."
+        }
+      ],
+      "unit": 4,
+      "block": 2,
+      "related": [
+        "astable-multivibrator",
+        "monostable-multivibrator"
+      ],
+      "sourceId": "B2-U4-Q019",
+      "questionIds": [
+        "B2-U4-Q019",
+        "B2-H-U4-Q008",
+        "B2-X-U4-Q008"
+      ]
+    },
+    {
+      "id": "sweep-generator",
+      "term": "Sweep Generator and Sawtooth Linearity",
+      "aliases": [
+        "Time Base Generator",
+        "Ramp Generator",
+        "Sawtooth Waveform",
+        "Sweep Voltage",
+        "Time Constant"
+      ],
+      "short": "An RC wave-shaping circuit that produces a linear-rise sawtooth waveform using no more than 10% of one time constant to sweep oscilloscope beams and test frequency response.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 116,
+          "text": "A sweep (time base or ramp) generator uses an RC network and negative gate limited to 10% (one-tenth) of one time constant to create a linear sawtooth for oscilloscope deflection and frequency-response testing."
+        }
+      ],
+      "unit": 4,
+      "block": 2,
+      "related": [
+        "audio-frequency-generator",
+        "oscillator-fundamentals"
+      ],
+      "sourceId": "B2-U4-Q020",
+      "questionIds": [
+        "B2-U4-Q020",
+        "B2-H-U4-Q010",
+        "B2-R-U4-Q002"
+      ]
+    },
+    {
+      "id": "digital-logic-levels",
+      "term": "Digital Logic Levels",
+      "aliases": [
+        "Logic Level",
+        "High and Low",
+        "Binary Voltage States"
+      ],
+      "short": "Two distinct DC voltage values representing binary 1 (High, most positive, commonly +5V) and binary 0 (Low, least positive, commonly 0V).",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 119,
+          "text": "A logic level is a voltage representing binary 1 or 0, where High (1) is the most positive voltage (+5V) and Low (0) is the least positive voltage (0V)."
+        }
+      ],
+      "unit": 5,
+      "block": 2,
+      "related": [
+        "logic-gate-fundamentals",
+        "truth-tables"
+      ],
+      "sourceId": "B2-U5-Q001",
+      "questionIds": [
+        "B2-U5-Q001",
+        "B2-U5-Q004",
+        "B2-X-U5-Q001"
+      ]
+    },
+    {
+      "id": "logic-gate-fundamentals",
+      "term": "Logic Gate, Function, and Symbol",
+      "aliases": [
+        "Logic Gate",
+        "Logic Function",
+        "Logic Symbol"
+      ],
+      "short": "Elementary digital building block with at least two inputs and one output; represented pictorially by a logic symbol showing function without internal parts.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 118,
+          "text": "A logic gate has at least two inputs, only one output, and performs a logic function represented by a pictorial logic symbol rather than specific components."
+        }
+      ],
+      "unit": 5,
+      "block": 2,
+      "related": [
+        "digital-logic-levels",
+        "and-gate",
+        "or-gate",
+        "xor-gate"
+      ],
+      "sourceId": "B2-U5-Q002",
+      "questionIds": [
+        "B2-U5-Q002",
+        "B2-U5-Q003"
+      ]
+    },
+    {
+      "id": "truth-tables",
+      "term": "Truth Table",
+      "aliases": [
+        "2^n Combinations",
+        "Input-Output Table"
+      ],
+      "short": "Table showing all 2^n possible logic input combinations and resulting outputs using either 0/1 or L/H notation consistently.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 119,
+          "text": "A truth table lists all 2^n input combinations and resulting outputs using 0 and 1 or L and H, never mixing both notations at the same time."
+        }
+      ],
+      "unit": 5,
+      "block": 2,
+      "related": [
+        "digital-logic-levels",
+        "negation-indicators"
+      ],
+      "sourceId": "B2-U5-Q005",
+      "questionIds": [
+        "B2-U5-Q005",
+        "B2-U5-Q006",
+        "B2-H-U5-Q001",
+        "B2-X-U5-Q005"
+      ]
+    },
+    {
+      "id": "negation-indicators",
+      "term": "Negation Indicator (Inhibited and Negated Gates)",
+      "aliases": [
+        "Negation Circle",
+        "Inhibited Gate",
+        "Negated Gate"
+      ],
+      "short": "A circle on a gate input (Inhibited Gate, satisfied by Low/0) or on a gate output (Negated Gate, produces Low/0 when satisfied).",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 119,
+          "text": "A negation circle on an input requires Low (0) to satisfy it (Inhibited Gate), while a circle on the output yields Low (0) when satisfied (Negated Gate)."
+        }
+      ],
+      "unit": 5,
+      "block": 2,
+      "related": [
+        "truth-tables",
+        "nand-gate",
+        "nor-gate",
+        "logic-inverter"
+      ],
+      "sourceId": "B2-U5-Q007",
+      "questionIds": [
+        "B2-U5-Q007",
+        "B2-U5-Q008",
+        "B2-X-U5-Q002"
+      ]
+    },
+    {
+      "id": "and-gate",
+      "term": "AND Gate",
+      "aliases": [
+        "AND Function",
+        "Inhibited AND Gate"
+      ],
+      "short": "Logic gate that outputs High (1) only when all input conditions are simultaneously satisfied; outputs Low (0) if any input is unsatisfied.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 120,
+          "text": "An AND gate requires all inputs to be satisfied simultaneously to produce a logic level High output; any unsatisfied input yields a Low output."
+        }
+      ],
+      "unit": 5,
+      "block": 2,
+      "related": [
+        "nand-gate",
+        "logic-gate-fundamentals",
+        "digital-waveform-analysis"
+      ],
+      "sourceId": "B2-U5-Q009",
+      "questionIds": [
+        "B2-U5-Q009",
+        "B2-H-U5-Q001",
+        "B2-H-U5-Q006",
+        "B2-X-U5-Q004"
+      ]
+    },
+    {
+      "id": "nand-gate",
+      "term": "Negated AND (NAND) Gate",
+      "aliases": [
+        "NAND",
+        "Inhibited NAND Gate"
+      ],
+      "short": "AND gate with an output negation indicator; outputs Low (0) only when all inputs are satisfied, producing the exact inverse of an AND gate.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 121,
+          "text": "A Negated AND (NAND) gate produces a logic level Low when all inputs are satisfied and High otherwise, inverting the output of a standard AND gate."
+        }
+      ],
+      "unit": 5,
+      "block": 2,
+      "related": [
+        "and-gate",
+        "negation-indicators",
+        "digital-waveform-analysis"
+      ],
+      "sourceId": "B2-U5-Q010",
+      "questionIds": [
+        "B2-U5-Q010",
+        "B2-U5-Q011",
+        "B2-H-U5-Q002",
+        "B2-H-U5-Q007",
+        "B2-X-U5-Q003"
+      ]
+    },
+    {
+      "id": "or-gate",
+      "term": "OR Gate",
+      "aliases": [
+        "OR Function",
+        "Inhibited OR Gate"
+      ],
+      "short": "Logic gate that outputs High (1) whenever any one or more inputs are satisfied; outputs Low (0) only when no inputs are satisfied.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 122,
+          "text": "An OR gate produces a logic level High whenever any single input or multiple inputs are satisfied, outputting Low only when none are satisfied."
+        }
+      ],
+      "unit": 5,
+      "block": 2,
+      "related": [
+        "nor-gate",
+        "logic-gate-fundamentals",
+        "cascaded-logic-applications"
+      ],
+      "sourceId": "B2-U5-Q012",
+      "questionIds": [
+        "B2-U5-Q012",
+        "B2-H-U5-Q008",
+        "B2-R-U5-Q001"
+      ]
+    },
+    {
+      "id": "nor-gate",
+      "term": "Negated OR (NOR) Gate",
+      "aliases": [
+        "NOR",
+        "Inhibited NOR Gate"
+      ],
+      "short": "OR gate with an output negation indicator; outputs Low (0) anytime one or more inputs are satisfied and High (1) only when none are satisfied.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 122,
+          "text": "A Negated OR (NOR) gate produces a logic level 0 whenever one or more inputs are satisfied and outputs 1 only when no inputs are satisfied."
+        }
+      ],
+      "unit": 5,
+      "block": 2,
+      "related": [
+        "or-gate",
+        "negation-indicators",
+        "digital-waveform-analysis"
+      ],
+      "sourceId": "B2-U5-Q013",
+      "questionIds": [
+        "B2-U5-Q013",
+        "B2-U5-Q014",
+        "B2-H-U5-Q003",
+        "B2-H-U5-Q009",
+        "B2-R-U5-Q001"
+      ]
+    },
+    {
+      "id": "xor-gate",
+      "term": "Exclusive OR (XOR) Gate",
+      "aliases": [
+        "XOR"
+      ],
+      "short": "Two-input-only logic gate that outputs High (1) when its two inputs are at different logic levels and Low (0) when they are the same.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 123,
+          "text": "An Exclusive OR (XOR) gate never has more than two inputs and produces a High output only when the two inputs are at opposite logic levels."
+        }
+      ],
+      "unit": 5,
+      "block": 2,
+      "related": [
+        "xnor-gate",
+        "or-gate",
+        "logic-gate-fundamentals"
+      ],
+      "sourceId": "B2-U5-Q015",
+      "questionIds": [
+        "B2-U5-Q015",
+        "B2-H-U5-Q004",
+        "B2-X-U5-Q006"
+      ]
+    },
+    {
+      "id": "xnor-gate",
+      "term": "Exclusive NOR (XNOR) Gate",
+      "aliases": [
+        "XNOR",
+        "Exclusive Negated OR"
+      ],
+      "short": "Two-input-only logic gate with an output negation indicator; outputs Low (0) when inputs differ and High (1) when both inputs are identical.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 124,
+          "text": "An Exclusive NOR (XNOR) gate has two inputs and outputs logic level 0 when inputs are different, yielding logic level 1 when both inputs are the same."
+        }
+      ],
+      "unit": 5,
+      "block": 2,
+      "related": [
+        "xor-gate",
+        "negation-indicators"
+      ],
+      "sourceId": "B2-U5-Q016",
+      "questionIds": [
+        "B2-U5-Q016",
+        "B2-H-U5-Q004",
+        "B2-R-U5-Q002"
+      ]
+    },
+    {
+      "id": "digital-buffer",
+      "term": "Buffer Circuit",
+      "aliases": [
+        "Buffer",
+        "Logic Buffer"
+      ],
+      "short": "Single-input logic element that isolates gates from downstream circuits and amplifies the signal without loading the input or changing logic state.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 124,
+          "text": "A buffer isolates conventional gates from downstream circuits and amplifies the applied signal without altering its logic state or loading down the input."
+        }
+      ],
+      "unit": 5,
+      "block": 2,
+      "related": [
+        "logic-inverter",
+        "logic-gate-fundamentals"
+      ],
+      "sourceId": "B2-U5-Q017",
+      "questionIds": [
+        "B2-U5-Q017",
+        "B2-H-U5-Q005",
+        "B2-X-U5-Q007"
+      ]
+    },
+    {
+      "id": "logic-inverter",
+      "term": "Inverter (NOT) Circuit",
+      "aliases": [
+        "Inverter",
+        "NOT Gate"
+      ],
+      "short": "Buffer symbol with a negation indicator on the input or output that complements the logic state by 180 degrees (High to Low, Low to High).",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 124,
+          "text": "An inverter resembles a buffer with a negation indicator on either the input or output and complements the input logic level by 180 degrees."
+        }
+      ],
+      "unit": 5,
+      "block": 2,
+      "related": [
+        "digital-buffer",
+        "negation-indicators"
+      ],
+      "sourceId": "B2-U5-Q018",
+      "questionIds": [
+        "B2-U5-Q018",
+        "B2-X-U5-Q007"
+      ]
+    },
+    {
+      "id": "digital-waveform-analysis",
+      "term": "Digital Waveform Analysis",
+      "aliases": [
+        "Waveform Characteristics",
+        "Common Point of Reference"
+      ],
+      "short": "Evaluating changing two-state input signals across aligned time intervals using a common point of reference to determine a gate output waveform.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 125,
+          "text": "Comparing two or more changing digital waveforms requires a common point of reference so each time frame can be checked against the gate logic function."
+        }
+      ],
+      "unit": 5,
+      "block": 2,
+      "related": [
+        "and-gate",
+        "nand-gate",
+        "nor-gate",
+        "xor-gate"
+      ],
+      "sourceId": "B2-U5-Q019",
+      "questionIds": [
+        "B2-U5-Q019",
+        "B2-H-U5-Q006",
+        "B2-H-U5-Q007",
+        "B2-H-U5-Q008",
+        "B2-H-U5-Q009",
+        "B2-X-U5-Q004"
+      ]
+    },
+    {
+      "id": "cascaded-logic-applications",
+      "term": "Cascaded Logic Circuits and Applications",
+      "aliases": [
+        "Fan-In",
+        "Cascaded Gates",
+        "Digital Applications"
+      ],
+      "short": "Connecting the output of one logic gate to the input of the next (fan-in) to build practical circuits such as alarm systems, adders, and RAM memory.",
+      "excerpts": [
+        {
+          "doc": "B2-TEXT",
+          "page": 128,
+          "text": "Logic gates cascade (fan in) by feeding one gate output into the next gate input to build alarm systems, adders, RAM memory, and other digital circuits."
+        }
+      ],
+      "unit": 5,
+      "block": 2,
+      "related": [
+        "or-gate",
+        "logic-gate-fundamentals"
+      ],
+      "sourceId": "B2-U5-Q020",
+      "questionIds": [
+        "B2-U5-Q020",
+        "B2-H-U5-Q010",
+        "B2-X-U5-Q008"
       ]
     }
   ],

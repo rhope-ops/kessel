@@ -5,6 +5,13 @@
       "1": {
         "entry": "alternating-current-and-generators",
         "see": []
+      },
+      "2": {
+        "entry": "ac-generator-phases",
+        "see": [
+          "dc-power-supply-stages",
+          "uninterruptible-power-supply"
+        ]
       }
     }
   },
@@ -65,6 +72,30 @@
       }
     }
   },
+  "ATS": {
+    "expansion": "Automatic Transfer Switch",
+    "blocks": {
+      "2": {
+        "entry": "automatic-transfer-switch",
+        "see": [
+          "ac-generator-phases",
+          "uninterruptible-power-supply"
+        ]
+      }
+    }
+  },
+  "AV": {
+    "expansion": "Voltage Gain",
+    "blocks": {
+      "2": {
+        "entry": "amplifier-gain",
+        "see": [
+          "ac-generator-phases",
+          "bipolar-junction-transistors"
+        ]
+      }
+    }
+  },
   "BE": {
     "expansion": "Bioenvironmental Engineering",
     "blocks": {
@@ -72,6 +103,29 @@
         "entry": "emrh-program",
         "see": [
           "af-form-457"
+        ]
+      }
+    }
+  },
+  "BJT": {
+    "expansion": "Bipolar Junction Transistor",
+    "blocks": {
+      "2": {
+        "entry": "bipolar-junction-transistors",
+        "see": [
+          "pn-junction-diodes",
+          "field-effect-transistor"
+        ]
+      }
+    }
+  },
+  "BVR": {
+    "expansion": "Breakdown Voltage – Reverse",
+    "blocks": {
+      "2": {
+        "entry": "zener-and-led-diodes",
+        "see": [
+          "pn-junction-diodes"
         ]
       }
     }
@@ -87,6 +141,46 @@
       }
     }
   },
+  "CB": {
+    "expansion": "Collector-Base",
+    "blocks": {
+      "2": {
+        "entry": "bipolar-junction-transistors",
+        "see": [
+          "pn-junction-diodes",
+          "common-base-amplifier",
+          "ac-generator-phases",
+          "common-collector-amplifier"
+        ]
+      }
+    }
+  },
+  "CC": {
+    "expansion": "Common Collector",
+    "blocks": {
+      "2": {
+        "entry": "common-collector-amplifier",
+        "see": [
+          "ac-generator-phases",
+          "bipolar-junction-transistors"
+        ]
+      }
+    }
+  },
+  "CE": {
+    "expansion": "Civil Engineering / Common Emitter",
+    "blocks": {
+      "2": {
+        "entry": "ac-generator-phases",
+        "see": [
+          "automatic-transfer-switch",
+          "common-emitter-amplifier",
+          "bipolar-junction-transistors",
+          "common-collector-amplifier"
+        ]
+      }
+    }
+  },
   "CEM": {
     "expansion": "Chief Enlisted Manager",
     "blocks": {
@@ -94,6 +188,17 @@
         "entry": "skill-levels",
         "see": [
           "afsc"
+        ]
+      }
+    }
+  },
+  "CEMF": {
+    "expansion": "Counter-Electromotive Force",
+    "blocks": {
+      "2": {
+        "entry": "self-induction-and-cemf",
+        "see": [
+          "inductive-reactance-ac"
         ]
       }
     }
@@ -142,6 +247,17 @@
       }
     }
   },
+  "CR": {
+    "expansion": "Crystal Rectifier",
+    "blocks": {
+      "2": {
+        "entry": "pn-junction-diodes",
+        "see": [
+          "zener-and-led-diodes"
+        ]
+      }
+    }
+  },
   "DAFECD": {
     "expansion": "Department of the Air Force Enlisted Classification Directory",
     "blocks": {
@@ -168,6 +284,13 @@
       "1": {
         "entry": "direct-current-dc",
         "see": []
+      },
+      "2": {
+        "entry": "battery-cells-and-schematics",
+        "see": [
+          "dc-power-supply-stages",
+          "shunt-voltage-regulator"
+        ]
       }
     }
   },
@@ -188,6 +311,30 @@
       "1": {
         "entry": "digital-multimeter-dmm",
         "see": []
+      }
+    }
+  },
+  "DPDT": {
+    "expansion": "Double-Pole, Double-Throw",
+    "blocks": {
+      "2": {
+        "entry": "spst-spdt-dpdt-switches",
+        "see": [
+          "switches-pole-and-throw"
+        ]
+      }
+    }
+  },
+  "EB": {
+    "expansion": "Emitter-Base",
+    "blocks": {
+      "2": {
+        "entry": "bipolar-junction-transistors",
+        "see": [
+          "pn-junction-diodes",
+          "transistor-bias-operating-conditions",
+          "voltage-divider-biasing"
+        ]
       }
     }
   },
@@ -244,6 +391,49 @@
       }
     }
   },
+  "FDD": {
+    "expansion": "Frequency Determining Device",
+    "blocks": {
+      "2": {
+        "entry": "oscillator-requirements",
+        "see": [
+          "crystal-oscillator",
+          "voltage-controlled-oscillator"
+        ]
+      }
+    }
+  },
+  "FET": {
+    "expansion": "Field-Effect Transistor",
+    "blocks": {
+      "2": {
+        "entry": "field-effect-transistor",
+        "see": [
+          "bipolar-junction-transistors"
+        ]
+      }
+    }
+  },
+  "FM": {
+    "expansion": "Frequency Modulation",
+    "blocks": {
+      "2": {
+        "entry": "voltage-controlled-oscillator",
+        "see": []
+      }
+    }
+  },
+  "GMT": {
+    "expansion": "Greenwich Mean Time",
+    "blocks": {
+      "2": {
+        "entry": "atomic-oscillators",
+        "see": [
+          "timing-sources-and-standards"
+        ]
+      }
+    }
+  },
   "HF": {
     "expansion": "High Frequency",
     "blocks": {
@@ -280,6 +470,26 @@
       }
     }
   },
+  "IC": {
+    "expansion": "Integrated Circuit",
+    "blocks": {
+      "2": {
+        "entry": "integrated-circuits-and-scales",
+        "see": [
+          "bipolar-junction-transistors"
+        ]
+      }
+    }
+  },
+  "JFET": {
+    "expansion": "Junction Field-Effect Transistor",
+    "blocks": {
+      "2": {
+        "entry": "field-effect-transistor",
+        "see": []
+      }
+    }
+  },
   "KCL": {
     "expansion": "Kirchhoff's Current Law",
     "blocks": {
@@ -289,12 +499,58 @@
       }
     }
   },
+  "kVA": {
+    "expansion": "Kilovolt-Amperes",
+    "blocks": {
+      "2": {
+        "entry": "alternator-parameters",
+        "see": [
+          "ac-generator-phases"
+        ]
+      }
+    }
+  },
   "KVL": {
     "expansion": "Kirchhoff's Voltage Law",
     "blocks": {
       "1": {
         "entry": "kirchhoffs-laws",
         "see": []
+      }
+    }
+  },
+  "kW": {
+    "expansion": "Kilowatts",
+    "blocks": {
+      "2": {
+        "entry": "alternator-parameters",
+        "see": [
+          "ac-generator-phases"
+        ]
+      }
+    }
+  },
+  "LC": {
+    "expansion": "Inductive-Capacitor",
+    "blocks": {
+      "2": {
+        "entry": "rc-and-lc-filters",
+        "see": [
+          "ripple-and-capacitor-filters",
+          "amplifier-coupling-types"
+        ]
+      }
+    }
+  },
+  "LED": {
+    "expansion": "Light Emitting Diode",
+    "blocks": {
+      "2": {
+        "entry": "zener-and-led-diodes",
+        "see": [
+          "pn-junction-diodes",
+          "solid-state-relay"
+        ]
       }
     }
   },
@@ -318,11 +574,40 @@
       }
     }
   },
+  "LSI": {
+    "expansion": "Large-Scale Integration",
+    "blocks": {
+      "2": {
+        "entry": "integrated-circuits-and-scales",
+        "see": []
+      }
+    }
+  },
   "MAJCOM": {
     "expansion": "Major Command",
     "blocks": {
       "1": {
         "entry": "cfetp",
+        "see": []
+      }
+    }
+  },
+  "MOSFET": {
+    "expansion": "Metal Oxide Semiconductor Field-Effect Transistor",
+    "blocks": {
+      "2": {
+        "entry": "field-effect-transistor",
+        "see": [
+          "solid-state-relay"
+        ]
+      }
+    }
+  },
+  "MP3": {
+    "expansion": "Moving Picture Experts Group Layer-3",
+    "blocks": {
+      "2": {
+        "entry": "secondary-battery-cells",
         "see": []
       }
     }
@@ -333,6 +618,96 @@
       "1": {
         "entry": "skill-levels",
         "see": []
+      }
+    }
+  },
+  "MSI": {
+    "expansion": "Medium-Scale Integration",
+    "blocks": {
+      "2": {
+        "entry": "integrated-circuits-and-scales",
+        "see": []
+      }
+    }
+  },
+  "NAND": {
+    "expansion": "Negated AND",
+    "blocks": {
+      "2": {
+        "entry": "nand-gate",
+        "see": [
+          "and-gate",
+          "negation-indicators"
+        ]
+      }
+    }
+  },
+  "NC": {
+    "expansion": "Normally Closed",
+    "blocks": {
+      "2": {
+        "entry": "electromechanical-relays",
+        "see": [
+          "overload-relay-protection"
+        ]
+      }
+    }
+  },
+  "Ni-Cd": {
+    "expansion": "Nickel-Cadmium",
+    "blocks": {
+      "2": {
+        "entry": "secondary-battery-cells",
+        "see": [
+          "primary-battery-cells"
+        ]
+      }
+    }
+  },
+  "NO": {
+    "expansion": "Normally Open",
+    "blocks": {
+      "2": {
+        "entry": "electromechanical-relays",
+        "see": [
+          "solenoid-and-holding-relays",
+          "solid-state-relay"
+        ]
+      }
+    }
+  },
+  "NOR": {
+    "expansion": "Negated OR",
+    "blocks": {
+      "2": {
+        "entry": "nor-gate",
+        "see": [
+          "or-gate",
+          "negation-indicators"
+        ]
+      }
+    }
+  },
+  "NOT": {
+    "expansion": "Inverter (Logical Negation)",
+    "blocks": {
+      "2": {
+        "entry": "logic-inverter",
+        "see": [
+          "digital-buffer",
+          "negation-indicators"
+        ]
+      }
+    }
+  },
+  "NPN": {
+    "expansion": "Negative-Positive-Negative",
+    "blocks": {
+      "2": {
+        "entry": "bipolar-junction-transistors",
+        "see": [
+          "pn-junction-diodes"
+        ]
       }
     }
   },
@@ -358,6 +733,17 @@
       }
     }
   },
+  "PDA": {
+    "expansion": "Photodiode Array",
+    "blocks": {
+      "2": {
+        "entry": "solid-state-relay",
+        "see": [
+          "zener-and-led-diodes"
+        ]
+      }
+    }
+  },
   "PEL": {
     "expansion": "Permissible Exposure Level",
     "blocks": {
@@ -365,6 +751,50 @@
         "entry": "emrh-program",
         "see": [
           "non-ionizing-radiation"
+        ]
+      }
+    }
+  },
+  "pf": {
+    "expansion": "Power Factor",
+    "blocks": {
+      "2": {
+        "entry": "alternator-parameters",
+        "see": [
+          "ac-generator-phases"
+        ]
+      }
+    }
+  },
+  "PLL": {
+    "expansion": "Phase Lock Loop",
+    "blocks": {
+      "2": {
+        "entry": "phase-lock-loop",
+        "see": [
+          "voltage-controlled-oscillator"
+        ]
+      }
+    }
+  },
+  "PN": {
+    "expansion": "Positive-Negative",
+    "blocks": {
+      "2": {
+        "entry": "pn-junction-diodes",
+        "see": [
+          "bipolar-junction-transistors"
+        ]
+      }
+    }
+  },
+  "PNP": {
+    "expansion": "Positive-Negative-Positive",
+    "blocks": {
+      "2": {
+        "entry": "bipolar-junction-transistors",
+        "see": [
+          "pn-junction-diodes"
         ]
       }
     }
@@ -377,6 +807,43 @@
         "see": [
           "dafman-91-203",
           "energized-equipment"
+        ]
+      }
+    }
+  },
+  "PRF": {
+    "expansion": "Pulse Recurring Frequency",
+    "blocks": {
+      "2": {
+        "entry": "bistable-multivibrator",
+        "see": [
+          "monostable-multivibrator"
+        ]
+      }
+    }
+  },
+  "RAM": {
+    "expansion": "Random Access Memory",
+    "blocks": {
+      "2": {
+        "entry": "cascaded-logic-applications",
+        "see": [
+          "logic-gate-fundamentals"
+        ]
+      }
+    }
+  },
+  "RC": {
+    "expansion": "Resistive Capacitive",
+    "blocks": {
+      "2": {
+        "entry": "rc-and-lc-filters",
+        "see": [
+          "ripple-and-capacitor-filters",
+          "amplifier-coupling-types",
+          "sweep-generator",
+          "oscillator-requirements",
+          "astable-multivibrator"
         ]
       }
     }
@@ -440,12 +907,55 @@
       }
     }
   },
+  "SPDT": {
+    "expansion": "Single-Pole, Double-Throw",
+    "blocks": {
+      "2": {
+        "entry": "spst-spdt-dpdt-switches",
+        "see": [
+          "switches-pole-and-throw"
+        ]
+      }
+    }
+  },
+  "SPST": {
+    "expansion": "Single-Pole, Single-Throw",
+    "blocks": {
+      "2": {
+        "entry": "spst-spdt-dpdt-switches",
+        "see": [
+          "switches-pole-and-throw"
+        ]
+      }
+    }
+  },
   "SSgt": {
     "expansion": "Staff Sergeant",
     "blocks": {
       "1": {
         "entry": "skill-levels",
         "see": []
+      }
+    }
+  },
+  "SSI": {
+    "expansion": "Small-Scale Integration",
+    "blocks": {
+      "2": {
+        "entry": "integrated-circuits-and-scales",
+        "see": []
+      }
+    }
+  },
+  "SSR": {
+    "expansion": "Solid-State Relay",
+    "blocks": {
+      "2": {
+        "entry": "solid-state-relay",
+        "see": [
+          "zener-and-led-diodes",
+          "field-effect-transistor"
+        ]
       }
     }
   },
@@ -457,6 +967,19 @@
         "see": [
           "cfetp",
           "col"
+        ]
+      }
+    }
+  },
+  "TC": {
+    "expansion": "Time Constant",
+    "blocks": {
+      "2": {
+        "entry": "rc-time-constant-operation",
+        "see": [
+          "capacitors-and-dielectrics",
+          "sweep-generator",
+          "astable-multivibrator"
         ]
       }
     }
@@ -483,6 +1006,39 @@
       }
     }
   },
+  "UHF": {
+    "expansion": "Ultra High Frequency",
+    "blocks": {
+      "2": {
+        "entry": "transformers-and-mutual-induction",
+        "see": [
+          "turns-ratio-and-impedance-matching",
+          "common-base-amplifier"
+        ]
+      }
+    }
+  },
+  "ULSI": {
+    "expansion": "Ultra Large-Scale Integration",
+    "blocks": {
+      "2": {
+        "entry": "integrated-circuits-and-scales",
+        "see": []
+      }
+    }
+  },
+  "UPS": {
+    "expansion": "Uninterruptible Power Supply",
+    "blocks": {
+      "2": {
+        "entry": "uninterruptible-power-supply",
+        "see": [
+          "electrical-power-systems",
+          "automatic-transfer-switch"
+        ]
+      }
+    }
+  },
   "UV": {
     "expansion": "Ultraviolet",
     "blocks": {
@@ -501,11 +1057,62 @@
       }
     }
   },
+  "VCC": {
+    "expansion": "Collector Supply Voltage",
+    "blocks": {
+      "2": {
+        "entry": "voltage-divider-biasing",
+        "see": [
+          "bipolar-junction-transistors"
+        ]
+      }
+    }
+  },
+  "VCO": {
+    "expansion": "Voltage Controlled Oscillator",
+    "blocks": {
+      "2": {
+        "entry": "voltage-controlled-oscillator",
+        "see": [
+          "phase-lock-loop"
+        ]
+      }
+    }
+  },
   "VDC": {
     "expansion": "Volts Direct Current",
     "blocks": {
       "1": {
         "entry": "direct-current-dc",
+        "see": []
+      }
+    }
+  },
+  "VEE": {
+    "expansion": "Emitter Supply Voltage",
+    "blocks": {
+      "2": {
+        "entry": "voltage-divider-biasing",
+        "see": []
+      }
+    }
+  },
+  "VHF": {
+    "expansion": "Very High Frequency",
+    "blocks": {
+      "2": {
+        "entry": "common-base-amplifier",
+        "see": [
+          "transformers-and-mutual-induction"
+        ]
+      }
+    }
+  },
+  "VLSI": {
+    "expansion": "Very Large-Scale Integration",
+    "blocks": {
+      "2": {
+        "entry": "integrated-circuits-and-scales",
         "see": []
       }
     }
@@ -525,6 +1132,30 @@
       "1": {
         "entry": "inductive-and-capacitive-reactance",
         "see": []
+      }
+    }
+  },
+  "XNOR": {
+    "expansion": "Exclusive Negated OR",
+    "blocks": {
+      "2": {
+        "entry": "xnor-gate",
+        "see": [
+          "xor-gate",
+          "negation-indicators"
+        ]
+      }
+    }
+  },
+  "XOR": {
+    "expansion": "Exclusive OR",
+    "blocks": {
+      "2": {
+        "entry": "xor-gate",
+        "see": [
+          "xnor-gate",
+          "or-gate"
+        ]
       }
     }
   }

@@ -78,9 +78,19 @@ if (!acronyms || typeof acronyms !== 'object' || Array.isArray(acronyms)) {
   for (const [acr, rec] of Object.entries(acronyms)) {
     if (!rec || typeof rec.expansion !== 'string' || !rec.expansion.trim() || typeof rec.blocks !== 'object') {
       fail(`content/acronyms.json: invalid record for "${acr}"`);
+      continue;
+    }
+    for (const [bKey, bRec] of Object.entries(rec.blocks)) {
+      if (bRec?.entry && !entryById.has(bRec.entry)) {
+        fail(`content/acronyms.json: "${acr}" block ${bKey} references unknown entry "${bRec.entry}"`);
+      }
+      for (const sId of bRec?.see || []) {
+        if (!entryById.has(sId)) {
+          fail(`content/acronyms.json: "${acr}" block ${bKey} see references unknown glossary entry "${sId}"`);
+        }
+      }
     }
   }
-  // Block-scoped acronyms validated generically above.
 }
 
 // 4. Questions, Reserves, Excerpts, and 30+30 Exam Forms (B1..B5)
@@ -332,7 +342,7 @@ const FORBIDDEN_PATTERNS = [
   { name: 'icf-companion reference', rx: /\bicf-companion\b/i },
   { name: 'CUI banner', rx: /\bCUI\b/ },
   { name: 'OPR 338TRS reference', rx: /338\s*TRS/i },
-  { name: 'AETC course code', rx: /E3ABR1D732R01AD/i },
+  { name: 'AETC course code', rx: /E3ABR1D73[12]R01AD/i },
 ];
 
 const scanDirs = ['config', 'content', 'scripts', 'styles', '.github'];
