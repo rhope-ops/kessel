@@ -11,7 +11,8 @@ export const VIEW = { w: 400, h: 240 };
 // like a panel or frame, is not a drawn shape.
 export const ICONS = [
   'pc', 'switch', 'router', 'server', 'person', 'doc', 'lock', 'alert', 'envelope', 'shield', 'cloud', 'clock', 'building', 'disk', 'chip',
-  'antenna', 'radio', 'battery', 'resistor', 'capacitor', 'inductor', 'fuse', 'breaker', 'wave', 'meter', 'scope', 'atom', 'bolt', 'generator', 'calc'
+  'antenna', 'radio', 'battery', 'resistor', 'capacitor', 'inductor', 'fuse', 'breaker', 'wave', 'meter', 'scope', 'atom', 'bolt', 'generator', 'calc',
+  'diode', 'transistor', 'amplifier', 'transformer', 'relay', 'crystal', 'gate', 'lamp', 'ground'
 ];
 export const NODE_TYPES = [...ICONS, 'frame', 'text', 'panel', 'stack', 'timeline'];
 export const LINK_KINDS = ['trunk', 'access', 'plain', 'cable'];
@@ -23,7 +24,9 @@ const SIZE = {
   pc: [30, 30], switch: [60, 20], router: [30, 30], server: [24, 34], text: [0, 0], person: [26, 30], doc: [22, 28], lock: [22, 28],
   alert: [30, 26], envelope: [30, 20], shield: [24, 30], cloud: [34, 22], clock: [28, 28], building: [32, 32], disk: [28, 30], chip: [30, 30],
   antenna: [30, 32], radio: [32, 28], battery: [32, 24], resistor: [36, 22], capacitor: [32, 24], inductor: [36, 22], fuse: [34, 22],
-  breaker: [34, 24], wave: [34, 24], meter: [26, 32], scope: [36, 26], atom: [30, 30], bolt: [28, 30], generator: [30, 30], calc: [26, 30]
+  breaker: [34, 24], wave: [34, 24], meter: [26, 32], scope: [36, 26], atom: [30, 30], bolt: [28, 30], generator: [30, 30], calc: [26, 30],
+  diode: [32, 22], transistor: [30, 30], amplifier: [34, 26], transformer: [36, 24], relay: [34, 24], crystal: [32, 24], gate: [34, 24],
+  lamp: [30, 30], ground: [28, 28]
 };
 // Label width estimate: capitals are wider, so a capital name fits its group box on phones.
 export const textW = t => [...(t || '')].reduce((a, c) => a + (/[A-Z0-9]/.test(c) ? 8 : 6.5), 0);
@@ -98,6 +101,16 @@ function icon(n) {
   if (n.type === 'bolt') return `<circle class="pic-shape" cx="${x}" cy="${y}" r="14"/><path class="pic-line" d="M${x + 2} ${y - 9}l-7 10h6l-3 8 8-11h-6z" stroke-linejoin="round"/>`;
   if (n.type === 'generator') return `<circle class="pic-shape" cx="${x}" cy="${y}" r="14"/><path class="pic-line" d="M${x - 8} ${y}c2-6 6-6 8 0s6 6 8 0"/>`;
   if (n.type === 'calc') return `<rect class="pic-shape" x="${x - 11}" y="${y - 14}" width="22" height="28" rx="2"/><rect class="pic-line" x="${x - 7}" y="${y - 10}" width="14" height="6" rx="1"/><path class="pic-line" d="M${x - 6} ${y}h3M${x - 1.5} ${y}h3M${x + 3} ${y}h3M${x - 6} ${y + 4.5}h3M${x - 1.5} ${y + 4.5}h3M${x + 3} ${y + 4.5}h3M${x - 6} ${y + 9}h3M${x - 1.5} ${y + 9}h3M${x + 3} ${y + 9}h3"/>`;
+  // Block 2 specialized circuit icons (diode, transistor, amplifier, transformer, relay, crystal, gate, lamp, ground).
+  if (n.type === 'diode') return `<rect class="pic-shape" x="${x - 15}" y="${y - 10}" width="30" height="20" rx="3"/><path class="pic-line" d="M${x - 12} ${y}h6M${x + 6} ${y}h6M${x - 6} ${y - 6}v12l11-6zM${x + 5} ${y - 6}v12" stroke-linejoin="round"/>`;
+  if (n.type === 'transistor') return `<circle class="pic-shape" cx="${x}" cy="${y}" r="14"/><path class="pic-line" d="M${x - 11} ${y}h7M${x - 4} ${y - 7}v14M${x - 4} ${y - 3}l9-6M${x - 4} ${y + 3}l9 6M${x + 2} ${y + 5}l3 4-5-1" stroke-linejoin="round"/>`;
+  if (n.type === 'amplifier') return `<path class="pic-shape" d="M${x - 12} ${y - 12}v24l24-12z" stroke-linejoin="round"/><path class="pic-line" d="M${x - 17} ${y}h5M${x + 12} ${y}h5M${x - 8} ${y - 3}h4M${x - 6} ${y - 5}v4"/>`;
+  if (n.type === 'transformer') return `<rect class="pic-shape" x="${x - 17}" y="${y - 11}" width="34" height="22" rx="3"/><path class="pic-line" d="M${x - 12} ${y - 7}a3 2.5 0 0 1 0 5a3 2.5 0 0 1 0 5a3 2.5 0 0 1 0 5M${x + 12} ${y - 7}a3 2.5 0 0 0 0 5a3 2.5 0 0 0 0 5a3 2.5 0 0 0 0 5M${x - 2} ${y - 8}v16M${x + 2} ${y - 8}v16"/>`;
+  if (n.type === 'relay') return `<rect class="pic-shape" x="${x - 16}" y="${y - 11}" width="32" height="22" rx="3"/><path class="pic-line" d="M${x - 11} ${y - 6}v12M${x - 13} ${y - 4}h4v8h-4zM${x - 3} ${y}h4M${x + 4} ${y + 4}l7-8M${x + 4} ${y + 4}h8" stroke-linejoin="round"/>`;
+  if (n.type === 'crystal') return `<rect class="pic-shape" x="${x - 15}" y="${y - 11}" width="30" height="22" rx="3"/><path class="pic-line" d="M${x - 12} ${y}h5M${x + 7} ${y}h5M${x - 7} ${y - 6}v12M${x + 7} ${y - 6}v12"/><rect class="pic-line" x="${x - 4}" y="${y - 6}" width="8" height="12"/>`;
+  if (n.type === 'gate') return `<path class="pic-shape" d="M${x - 11} ${y - 11}h10a11 11 0 0 1 0 22h-10z" stroke-linejoin="round"/><path class="pic-line" d="M${x - 17} ${y - 5}h6M${x - 17} ${y + 5}h6M${x + 10} ${y}h7"/>`;
+  if (n.type === 'lamp') return `<circle class="pic-shape" cx="${x}" cy="${y}" r="13"/><path class="pic-line" d="M${x - 6} ${y - 6}l12 12M${x + 6} ${y - 6}l-12 12"/>`;
+  if (n.type === 'ground') return `<circle class="pic-shape" cx="${x}" cy="${y}" r="13"/><path class="pic-line" d="M${x} ${y - 8}v8M${x - 8} ${y}h16M${x - 5} ${y + 4}h10M${x - 2} ${y + 8}h4"/>`;
   return '';
 }
 

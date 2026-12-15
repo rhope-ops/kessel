@@ -69,7 +69,7 @@
             },
             {
               "id": "lamp",
-              "type": "radio",
+              "type": "lamp",
               "x": 342,
               "y": 74,
               "label": "Load / Lamp"
@@ -534,7 +534,7 @@
             },
             {
               "id": "ovl",
-              "type": "shield",
+              "type": "relay",
               "x": 186,
               "y": 184,
               "label": "Overload Relay"
@@ -770,7 +770,7 @@
             },
             {
               "id": "gnd",
-              "type": "shield",
+              "type": "ground",
               "x": 342,
               "y": 120,
               "label": "Ground (0 V)"
@@ -1883,7 +1883,7 @@
             },
             {
               "id": "pri",
-              "type": "inductor",
+              "type": "transformer",
               "x": 162,
               "y": 120,
               "label": "Primary Coil (K1)"
@@ -1897,7 +1897,7 @@
             },
             {
               "id": "sol",
-              "type": "shield",
+              "type": "relay",
               "x": 266,
               "y": 170,
               "label": "Solenoid / Latch"
@@ -2596,21 +2596,21 @@
             },
             {
               "id": "pn",
-              "type": "chip",
+              "type": "diode",
               "x": 266,
               "y": 60,
               "label": "PN Diode (Fwd)"
             },
             {
               "id": "zen",
-              "type": "shield",
+              "type": "diode",
               "x": 266,
               "y": 120,
               "label": "Zener (Rev BVR)"
             },
             {
               "id": "led",
-              "type": "wave",
+              "type": "diode",
               "x": 266,
               "y": 180,
               "label": "LED (Photons)"
@@ -3920,7 +3920,7 @@
             },
             {
               "id": "ats",
-              "type": "breaker",
+              "type": "relay",
               "x": 162,
               "y": 120,
               "label": "ATS"
@@ -4162,7 +4162,7 @@
           "nodes": [
             {
               "id": "xfmr",
-              "type": "inductor",
+              "type": "transformer",
               "x": 58,
               "y": 120,
               "label": "Transformer"
@@ -4392,7 +4392,7 @@
             },
             {
               "id": "brg",
-              "type": "chip",
+              "type": "diode",
               "x": 154,
               "y": 120,
               "label": "4-Diode Bridge"
@@ -4607,7 +4607,7 @@
             },
             {
               "id": "zener",
-              "type": "shield",
+              "type": "diode",
               "x": 262,
               "y": 182,
               "label": "Shunt Zener"
@@ -4846,7 +4846,7 @@
             },
             {
               "id": "q1",
-              "type": "chip",
+              "type": "transistor",
               "x": 255,
               "y": 115,
               "label": "Q1 (NPN)"
@@ -5117,7 +5117,7 @@
             },
             {
               "id": "amp",
-              "type": "chip",
+              "type": "amplifier",
               "x": 175,
               "y": 120,
               "label": "Amplifier"
@@ -5628,7 +5628,7 @@
             },
             {
               "id": "ce_q1",
-              "type": "chip",
+              "type": "transistor",
               "x": 185,
               "y": 115,
               "label": "CE Q1"
@@ -5865,7 +5865,7 @@
             },
             {
               "id": "c1",
-              "type": "capacitor",
+              "type": "ground",
               "x": 175,
               "y": 125,
               "label": "C1 AC Gnd"
@@ -6106,7 +6106,7 @@
           "nodes": [
             {
               "id": "s1",
-              "type": "chip",
+              "type": "amplifier",
               "x": 58,
               "y": 52,
               "label": "Stage 1 (10x)"
@@ -6120,21 +6120,21 @@
             },
             {
               "id": "s2",
-              "type": "chip",
+              "type": "amplifier",
               "x": 204,
               "y": 52,
               "label": "Stage 2 (10x)"
             },
             {
               "id": "c_xfmr",
-              "type": "inductor",
+              "type": "transformer",
               "x": 274,
               "y": 108,
               "label": "Xfmr (RF)"
             },
             {
               "id": "s3",
-              "type": "chip",
+              "type": "amplifier",
               "x": 346,
               "y": 52,
               "label": "Stage 3 (10x)"
@@ -6368,7 +6368,7 @@
             },
             {
               "id": "q1",
-              "type": "chip",
+              "type": "transistor",
               "x": 185,
               "y": 65,
               "label": "NTC Transistor"
@@ -6606,7 +6606,7 @@
             },
             {
               "id": "fet",
-              "type": "chip",
+              "type": "transistor",
               "x": 185,
               "y": 55,
               "label": "JFET / MOSFET"
@@ -6620,7 +6620,7 @@
             },
             {
               "id": "led",
-              "type": "bolt",
+              "type": "diode",
               "x": 60,
               "y": 170,
               "label": "SSR LED"
@@ -6854,7 +6854,7 @@
             },
             {
               "id": "amp",
-              "type": "chip",
+              "type": "amplifier",
               "x": 278,
               "y": 54,
               "label": "Amplifier"
@@ -7092,21 +7092,21 @@
             },
             {
               "id": "y1",
-              "type": "capacitor",
+              "type": "crystal",
               "x": 154,
               "y": 120,
               "label": "Crystal Y1"
             },
             {
               "id": "q2",
-              "type": "chip",
+              "type": "transistor",
               "x": 262,
               "y": 62,
               "label": "Q2 Output"
             },
             {
               "id": "q1",
-              "type": "chip",
+              "type": "transistor",
               "x": 262,
               "y": 182,
               "label": "Q1 Feedback"
@@ -7344,7 +7344,7 @@
             },
             {
               "id": "tank",
-              "type": "inductor",
+              "type": "diode",
               "x": 176,
               "y": 66,
               "label": "Tank+Varactor"
@@ -7590,7 +7590,7 @@
             },
             {
               "id": "qtz",
-              "type": "clock",
+              "type": "crystal",
               "x": 332,
               "y": 64,
               "label": "Quartz Clock"
@@ -8312,7 +8312,7 @@
             },
             {
               "id": "gate",
-              "type": "chip",
+              "type": "transistor",
               "x": 204,
               "y": 118,
               "label": "Logic Gate"
@@ -8789,14 +8789,14 @@
             },
             {
               "id": "andg",
-              "type": "chip",
+              "type": "transistor",
               "x": 204,
               "y": 68,
               "label": "AND Gate"
             },
             {
               "id": "nandg",
-              "type": "chip",
+              "type": "transistor",
               "x": 204,
               "y": 172,
               "label": "NAND Gate"
@@ -9049,14 +9049,14 @@
             },
             {
               "id": "org",
-              "type": "chip",
+              "type": "transistor",
               "x": 204,
               "y": 68,
               "label": "OR Gate"
             },
             {
               "id": "norg",
-              "type": "chip",
+              "type": "transistor",
               "x": 204,
               "y": 172,
               "label": "NOR Gate"
@@ -9302,14 +9302,14 @@
             },
             {
               "id": "xorg",
-              "type": "chip",
+              "type": "gate",
               "x": 204,
               "y": 68,
               "label": "XOR (2-In Only)"
             },
             {
               "id": "xnorg",
-              "type": "chip",
+              "type": "gate",
               "x": 204,
               "y": 172,
               "label": "XNOR (2-In Only)"
@@ -9554,7 +9554,7 @@
             },
             {
               "id": "inv",
-              "type": "chip",
+              "type": "gate",
               "x": 204,
               "y": 172,
               "label": "Inverter (NOT)"
@@ -9804,14 +9804,14 @@
             },
             {
               "id": "gb",
-              "type": "chip",
+              "type": "transistor",
               "x": 162,
               "y": 150,
               "label": "Gate B"
             },
             {
               "id": "ge",
-              "type": "chip",
+              "type": "transistor",
               "x": 256,
               "y": 150,
               "label": "Gate E"

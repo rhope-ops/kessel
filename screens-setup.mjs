@@ -48,26 +48,32 @@ const TILES = [
   ['flagged', 'Flagged Items', 'Review saved flags and personal study notes.'],
 ];
 
+// Compact Block switcher shown on Practice, Learn, and Exam hubs when 2+ blocks exist.
+export function blockSwitcherHtml(blocks = [], activeId = null) {
+  if (!Array.isArray(blocks) || blocks.length < 2) return '';
+  return `<fieldset class="block-switcher"><legend class="sr-only">Choose ${LABEL.group}</legend><div class="seg" role="radiogroup" aria-label="Active ${LABEL.group}">${blocks.map(b => `<label><input type="radio" name="active-block" value="${b.id}" data-switch-block="${b.id}" ${b.id === activeId ? 'checked' : ''}>${LABEL.Group} ${b.id}</label>`).join('')}</div></fieldset>`;
+}
+
 // The Practice pillar hub screen.
-export function studyHubHtml({block, missedCount = 0, flaggedCount = 0, srsDueCount = 0}) {
+export function studyHubHtml({block, blocks = [], missedCount = 0, flaggedCount = 0, srsDueCount = 0}) {
   const badge = v => v === 'missed' && missedCount ? ` <span class="tag">${missedCount}</span>`
     : v === 'flagged' && flaggedCount ? ` <span class="tag">${flaggedCount}</span>`
     : v === 'drill' && srsDueCount ? ` <span class="tag due">${srsDueCount} due</span>` : '';
   const tile = ([v, t, d]) => `<button type="button" class="card" data-study="${v}"><strong>${t}${badge(v)}</strong><span>${d}</span></button>`;
-  return `<div class="page-head"><p class="label">${LABEL.Group} ${block.id} · ${escape(block.title)}</p><h1>Practice</h1></div>
+  return `<div class="page-head"><p class="label">${LABEL.Group} ${block.id} · ${escape(block.title)}</p><h1>Practice</h1>${blockSwitcherHtml(blocks, block.id)}</div>
     <div class="type-grid study-tiles" role="group" aria-label="Practice modes">${TILES.filter(([v]) => (v !== 'cards' && v !== 'drill') || FEATURES.cardCatalog).map(tile).join('')}</div>`;
 }
 
 // The Learn pillar hub screen (Scholar lessons + Glossary).
-export function learnHubHtml({block, scholar = false, glossaryCount = 0}) {
-  return `<div class="page-head"><p class="label">${LABEL.Group} ${block.id} · ${escape(block.title)}</p><h1>Learn</h1></div>
+export function learnHubHtml({block, blocks = [], scholar = false, glossaryCount = 0}) {
+  return `<div class="page-head"><p class="label">${LABEL.Group} ${block.id} · ${escape(block.title)}</p><h1>Learn</h1>${blockSwitcherHtml(blocks, block.id)}</div>
     ${scholar ? `<section class="card exam-entry scholar-entry" data-tone="scholar" aria-labelledby="scholar-entry-title"><div class="exam-entry-text"><h2 id="scholar-entry-title">Scholar</h2><p class="exam-entry-sub">Interactive lessons, animated diagrams, and guided checks covering every term.</p></div><button id="scholar-open" class="primary" data-tone="scholar">${nextLabel('Open Scholar')}</button></section>` : ''}
     <section class="card exam-entry" data-tone="blue" aria-labelledby="glossary-entry-title"><div class="exam-entry-text"><h2 id="glossary-entry-title">Glossary</h2><p class="exam-entry-sub">${glossaryCount ? `${glossaryCount} searchable terms with definitions and study notes.` : 'Searchable course terms with definitions and study notes.'}</p></div><button id="glossary-open" class="primary" data-tone="blue">${nextLabel('Open Glossary')}</button></section>`;
 }
 
 // The Exam pillar hub screen.
-export function examHubHtml({block, examSetup, hasExamResults = false}) {
-  return `<div class="page-head"><p class="label">${LABEL.Group} ${block.id} · ${escape(block.title)}</p><h1>Exam</h1></div>
+export function examHubHtml({block, blocks = [], examSetup, hasExamResults = false}) {
+  return `<div class="page-head"><p class="label">${LABEL.Group} ${block.id} · ${escape(block.title)}</p><h1>Exam</h1>${blockSwitcherHtml(blocks, block.id)}</div>
     ${examSetup}
     <p id="mode-availability" class="status" role="status"></p>
     <div class="navrow actions">

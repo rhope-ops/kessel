@@ -405,6 +405,12 @@ header .screens button[data-tone="violet"][aria-current="page"]:hover {
   }
 }
 
+.block-switcher {
+  border: 0;
+  margin: 8px 0 0;
+  padding: 0;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .srs-bar span,
   .tutorial-dots .dot {
